@@ -23,13 +23,13 @@ unsigned short tfbPortalAlgorithms_UpdateCcittCrc16(unsigned short crc16, unsign
 
 	unsigned int i;
 
-	unsigned short crc = byte << 8;
+	unsigned short val = byte << 8;
 
 	for(i = 0; i < 8; i++)
 	{
-		crc16 = (unsigned short)(crc16 << 1) ^ (((crc16 ^ crc) > 0x7FFF) * 0x1021);
+		crc16 = (unsigned short)(crc16 << 1) ^ (((crc16 ^ val) > 0x7FFF) * 0x1021);
 
-		crc <<= 1;
+		val <<= 1;
 	}
 
 	return crc16;
@@ -37,16 +37,16 @@ unsigned short tfbPortalAlgorithms_UpdateCcittCrc16(unsigned short crc16, unsign
 
 unsigned short tfbPortalAlgorithms_ComputeCcittCrc16(void* data, unsigned int bytes)
 {
-	unsigned short result = 0xFFFF;
-	char* buf = (char*)data;
-	int i = 0;
+	unsigned int i;
+	unsigned short crc16 = 0xFFFF;
+	char* p = (char*)data;
 
-	for(; i < bytes; i++)
+	for(i = 0; i < bytes; i++)
 	{
-		result = tfbPortalAlgorithms_UpdateCcittCrc16(result & 0xFFFF, buf[i]);
+		crc16 = tfbPortalAlgorithms_UpdateCcittCrc16(crc16 & 0xFFFF, p[i]);
 	}
 
-	return result;
+	return crc16;
 }
 
 bool tfbPortalAlgorithms_IsAccessControlBlock(unsigned int blockIndex)
@@ -69,17 +69,17 @@ static void tfbPortalAlgorithms_ComputeEncryptionKey(unsigned char* keyOut, cons
 {
 	static const char text[] = " Copyright (C) 2010 Activision. All Rights Reserved. ";
 
-	unsigned char input[0x56];
+	unsigned char buf[0x56];
 
-	unsigned char* cur = input;
+	unsigned char* p = buf;
 
-	memcpy(cur, tagBlocks0and1, 0x20);
-	cur += 0x20;
-	*cur = blockIndex;
-	cur += 1;
-	memcpy(cur, text, 0x35);
+	memcpy(p, tagBlocks0and1, 0x20);
+	p += 0x20;
+	*p = blockIndex;
+	p += 1;
+	memcpy(p, text, 0x35);
 
-	tfbPortalAlgorithms_ComputeMD5(keyOut, input, 0x56);
+	tfbPortalAlgorithms_ComputeMD5(keyOut, buf, 0x56);
 }
 
 void tfbPortalAlgorithms_EncryptTagBlock(unsigned char* blockData, unsigned int blockIndex, const unsigned char* tagBlocks0and1)
@@ -88,9 +88,9 @@ void tfbPortalAlgorithms_EncryptTagBlock(unsigned char* blockData, unsigned int 
 	{
 		unsigned char key[0x10];
 		tfbPortalAlgorithms_ComputeEncryptionKey(key, tagBlocks0and1, blockIndex);
-		unsigned char block[0x10];
-		tfbPortalAlgorithms_EncryptAES128ECB(key, blockData, block);
-		memcpy(blockData, block, 0x10);
+		unsigned char ct[0x10];
+		tfbPortalAlgorithms_EncryptAES128ECB(key, blockData, ct);
+		memcpy(blockData, ct, 0x10);
 	}
 }
 
@@ -100,9 +100,9 @@ void tfbPortalAlgorithms_DecryptTagBlock(unsigned char* blockData, unsigned int 
 	{
 		unsigned char key[0x10];
 		tfbPortalAlgorithms_ComputeEncryptionKey(key, tagBlocks0and1, blockIndex);
-		unsigned char block[0x10];
-		tfbPortalAlgorithms_DecryptAES128ECB(key, blockData, block);
-		memcpy(blockData, block, 0x10);
+		unsigned char pt[0x10];
+		tfbPortalAlgorithms_DecryptAES128ECB(key, blockData, pt);
+		memcpy(blockData, pt, 0x10);
 	}
 }
 
@@ -129,6 +129,22 @@ static void tfbPortalAlgorithms_AccumulateMD5(unsigned int* md5, const unsigned 
 	static const unsigned char sTable[] = {
 		0x07, 0x16, 0x11, 0x0c, 0x05, 0x14, 0x0e, 0x09, 0x04, 0x17, 0x10, 0x0b, 0x06, 0x15, 0x0f, 0x0a
 	};
+
+	unsigned int round;
+	unsigned int i;
+	unsigned int v[4];
+	unsigned int chunk[0x10];
+
+	{
+		unsigned int a;
+		{
+			unsigned int s;
+			unsigned int t;
+			unsigned int X;
+			unsigned int Y;
+			unsigned int Z;
+		}
+	}
 }
 
 void tfbPortalAlgorithms_ComputeMD5(unsigned char* md5out, void* bytesIn, unsigned int size)
@@ -136,6 +152,13 @@ void tfbPortalAlgorithms_ComputeMD5(unsigned char* md5out, void* bytesIn, unsign
 	char md5[] = {
 		0x67, 0x45, 0x23, 0x01, 0xef, 0xcd, 0xab, 0x89, 0x98, 0xba, 0xdc, 0xfe, 0x10, 0x32, 0x54, 0x76,
 	};
+
+	unsigned int i;
+	unsigned char* bytes;
+	unsigned int md5[4];
+	unsigned char chunk[0x40];
+	unsigned int chunkCount;
+	unsigned int bytesLeft;
 }
 
 static const unsigned long Te0[256] =
