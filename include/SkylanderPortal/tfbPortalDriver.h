@@ -23,6 +23,9 @@ private:
     static Platform _platform;
     static void* _bufferList;
     static void* _memory;
+
+public:
+    lerpRGBf(unsigned int color1, unsigned int color2, float t);
 };
 
 class tfbRfidTag : public tfbPortalDebug  {

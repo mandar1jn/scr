@@ -13,9 +13,11 @@ namespace {
     
     bool isSoftTimeoutFailureState(int state)
     {
-        if(state != 0x15)
+        if(state == 0x15)
             return true;
-        return false;
+        else {
+            return false;
+        }
     }
 }
 
@@ -30,9 +32,24 @@ static const unsigned int autoColorTable[0x18] = {
     COLOR(0, 0xFF, 0),
     COLOR(0xFF, 0xFF, 0),
     COLOR(0xFF, 0, 0),
-    // COLOR(0, 0xFF, 0xFF),
-    // COLOR(0, 0xFF, 0xFF),
-    // COLOR(0, 0xFF, 0xFF),
-    // COLOR(0, 0xFF, 0xFF),
-    // COLOR(0, 0xFF, 0xFF),
+    COLOR(0xFF, 0, 0xFF),
+    COLOR(0, 0, 0xFF),
+    COLOR(0, 0xFF, 0xFF),
+    COLOR(0xFF, 0, 0),
+    COLOR(0xFF, 0xFF, 0),
+    COLOR(0, 0, 0xFF),
+    COLOR(0xFF, 0, 0xFF),
+    COLOR(0, 0xFF, 0),
+    COLOR(0, 0xFF, 0xFF),
+    COLOR(0, 0xFF, 0),
+    COLOR(0xFF, 0, 0xFF),
+    COLOR(0, 0, 0xFF),
+    COLOR(0xFF, 0xFF, 0),
+    COLOR(0xFF, 0, 0),
+    COLOR(0, 0xFF, 0xFF),
+    COLOR(0, 0, 0xFF),
+    COLOR(0xFF, 0, 0xFF),
+    COLOR(0xFF, 0, 0),
+    COLOR(0xFF, 0xFF, 0),
+    COLOR(0, 0xFF, 0),
 };
