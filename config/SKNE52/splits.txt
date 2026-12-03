@@ -1678,7 +1678,7 @@ MSL_C/MSL_Common/qsort.c:
 
 MSL_C/MSL_Common/rand.c:
 	.text       start:0x80291384 end:0x802913AC
-	.sdata      start:0x80896920 end:0x80896928
+	.sdata      start:0x80896920 end:0x80896924
 
 MSL_C/MSL_Common/scanf.c:
 	.text       start:0x802913AC end:0x80292890
@@ -5605,20 +5605,6 @@ LibTom/Math/bn_mp_get_int.c:
 LibTom/Math/bn_mp_invmod_slow.c:
 	.text       start:0x80575B14 end:0x8057605C
 
-SkylanderPortal/tfbPortalDriver.cpp:
-	.text       start:0x8057605C end:0x8057B528
-
-SkylanderPortal/tfbSpyroTag.cpp:
-	.text       start:0x8057B528 end:0x80583928
-	.bss        start:0x8077D1E8 end:0x8077D228
-
-SkylanderPortal/tfbSpyroTagCustomize.cpp:
-	.text       start:0x80583928 end:0x80583930
-
-SkylanderPortal/tfbPortalAlgorithms.c:
-	.text       start:0x80583930 end:0x805854F4
-	.rodata     start:0x805BDFC0 end:0x805C0A90
-
 RVL_SDK/os/__start.c:
 	.init       start:0x800062C0 end:0x80006620
 	.sbss       start:0x80898D58 end:0x80898D60
@@ -5640,3 +5626,28 @@ BitDemon/Platform/bdPlatformSocket.cpp:
 
 BitDemon/Platform/bdPlatformStreamSocket.cpp:
 	.sbss       start:0x80899698 end:0x808996A8
+
+SkylanderPortal/tfbPortalDriver.cpp:
+	.text       start:0x8057605C end:0x8057B528
+	.rodata     start:0x805BD6F0 end:0x805BDF9F
+	.data       start:0x80610CF8 end:0x80610E38
+	.sdata      start:0x808983C8 end:0x808983D8
+	.sbss       start:0x808996C0 end:0x808996D4
+	.sdata2     start:0x8089D430 end:0x8089D464
+
+SkylanderPortal/tfbSpyroTag.cpp:
+	.text       start:0x8057B528 end:0x80583928
+	.rodata     start:0x805BDFA0 end:0x805BDFAC
+	.data       start:0x80610E38 end:0x80610F7C
+	.bss        start:0x8077D1E8 end:0x8077D228
+	.sbss       start:0x808996D8 end:0x808996E8
+
+SkylanderPortal/tfbSpyroTagCustomize.cpp:
+	.text       start:0x80583928 end:0x80583930
+	.rodata     start:0x805BDFB0 end:0x805BDFC0
+	.bss        start:0x80895F78 end:0x80895FA8
+
+SkylanderPortal/tfbPortalAlgorithms.c:
+	.init       start:0x80006684 end:0x80006684
+	.text       start:0x80583930 end:0x805854F4
+	.rodata     start:0x805BDFC0 end:0x805C0A90

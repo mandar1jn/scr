@@ -367,7 +367,7 @@ def SkylanderPortalLib(lib_name: str, objects: List[Object]) -> Dict[str, Any]:
     return {
         "lib": lib_name,
         "mw_version": "Wii/1.7",
-        "cflags": [*cflags_base, "-Iinclude/SkylanderPortal/", "-O0"],
+        "cflags": [*cflags_base, "-Iinclude/SkylanderPortal", "-O0"],
         "progress_category": "portal",
         "objects": objects,
     }
