@@ -7,7 +7,7 @@ Sections:
 	.dtors      type:rodata align:32
 	.rodata     type:rodata align:64
 	.data       type:data align:32
-	wii_embedded type:rodata align:32
+	wii_embedded type:data align:32
 	.bss        type:bss align:64
 	.sdata      type:data align:32
 	.sbss       type:bss align:32
@@ -19,7 +19,6 @@ Game/GE/GEEmbeddedPak_wii.cpp:
 
 Game/API/APIBaseObject.cpp:
 	.text       start:0x8001ADE0 end:0x8001B800
-	.rodata     start:0x805857C0 end:0x80585820
 	.data       start:0x805C0AA0 end:0x805C0AD4
 
 Game/PF/PFProfileCounters.cpp:
@@ -5611,9 +5610,14 @@ SkylanderPortal/tfbPortalDriver.cpp:
 
 SkylanderPortal/tfbSpyroTag.cpp:
 	.text       start:0x8057B528 end:0x80583928
+	.bss        start:0x8077D1E8 end:0x8077D228
 
 SkylanderPortal/tfbSpyroTagCustomize.cpp:
 	.text       start:0x80583928 end:0x80583930
+
+SkylanderPortal/tfbPortalAlgorithms.c:
+	.text       start:0x80583930 end:0x805854F4
+	.rodata     start:0x805BDFC0 end:0x805C0A90
 
 RVL_SDK/os/__start.c:
 	.init       start:0x800062C0 end:0x80006620
@@ -5636,7 +5640,3 @@ BitDemon/Platform/bdPlatformSocket.cpp:
 
 BitDemon/Platform/bdPlatformStreamSocket.cpp:
 	.sbss       start:0x80899698 end:0x808996A8
-
-SkylanderPortal/tfbPortalAlgorithms.c:
-	.init       start:0x80006684 end:0x80006684
-	.text       start:0x80583930 end:0x805854F4

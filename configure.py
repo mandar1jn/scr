@@ -182,7 +182,7 @@ if version_num == 0:
     args.debug = True
 
 if args.debug:
-    config.ldflags.append("-g")  # Or -gdwarf-2 for Wii linkers
+    config.ldflags.append("-gdwarf-2")  # Or -gdwarf-2 for Wii linkers
 if args.map:
     config.ldflags.append("-mapunused")
     # config.ldflags.append("-listclosure") # For Wii linkers
@@ -367,7 +367,7 @@ def SkylanderPortalLib(lib_name: str, objects: List[Object]) -> Dict[str, Any]:
     return {
         "lib": lib_name,
         "mw_version": "Wii/1.7",
-        "cflags": cflags_base,
+        "cflags": [*cflags_base, "-Iinclude/SkylanderPortal/", "-O0"],
         "progress_category": "portal",
         "objects": objects,
     }
@@ -3588,7 +3588,7 @@ config.libs = [
         [
             Object(NonMatching, "SkylanderPortal/tfbSpyroTagCustomize.cpp"),
             Object(NonMatching, "SkylanderPortal/tfbPortalDriver.cpp"),
-            Object(NonMatching, "SkylanderPortal/tfbPortalAlgorithms.c"),
+            Object(NonMatching, "SkylanderPortal/tfbPortalAlgorithms.c", extra_cflags=["-lang c++"]),
             Object(NonMatching, "SkylanderPortal/tfbSpyroTag.cpp"),
         ],
     ),
