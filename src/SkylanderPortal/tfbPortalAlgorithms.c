@@ -1,22 +1,14 @@
 #include "tfbPortalAlgorithms.h"
 
-// TODO: Make these function disappear without removing the static vars
-static void tfbPortalAlgorithms_CardCodeToInteger(const char*, unsigned int*, unsigned int*)
-{
-	static const char table[] = {
-		0, 1, 2, 3, 4, 5, 6, 7,
-		-1, -1, -1, -1, -1, -1, -1, -1,
-		8, 9, 10, -1, 11, 12, 13, -1,
-		14, 15, 16, 17, 18, -1, 19, 20,
-		21, 22, 23, -1, 24, 25, 26, 27, 28
-	};
-}
+static const char UNUSED_tfbPortalAlgorithms_CardCodeToInteger_table[] = {
+	0, 1, 2, 3, 4, 5, 6, 7,
+	-1, -1, -1, -1, -1, -1, -1, -1,
+	8, 9, 10, -1, 11, 12, 13, -1,
+	14, 15, 16, 17, 18, -1, 19, 20,
+	21, 22, 23, -1, 24, 25, 26, 27, 28
+};
 
-static void tfbPortalAlgorithms_IntegerToCardCode(char*, unsigned int, unsigned int, unsigned int) __attribute__((unused))
-{
-	static const char table[] = "23456789BCDFGHJKLMNPQRSTVWXYZ";
-}
-
+static const char UNUSED_tfbPortalAlgorithms_IntegerToCardCode_table[] = "23456789BCDFGHJKLMNPQRSTVWXYZ";
 
 unsigned short tfbPortalAlgorithms_UpdateCcittCrc16(unsigned short crc16, unsigned char byte)
 {
@@ -108,23 +100,31 @@ void tfbPortalAlgorithms_DecryptTagBlock(unsigned char* blockData, unsigned int 
 
 static void tfbPortalAlgorithms_AccumulateMD5(unsigned int* md5, const unsigned char* chunkIn)
 {
-	static const tfbPortalAlgorithms_MD5Action acts[] = {
-		{ 0, 0xd76aa478}, { 1, 0xe8c7b756}, { 2, 0x242070db}, { 3, 0xc1bdceee},
-		{ 4, 0xf57c0faf}, { 5, 0x4787c62a}, { 6, 0xa8304613}, { 7, 0xfd469501},
-		{ 8, 0x698098d8}, { 9, 0x8b44f7af}, { 10, 0xffff5bb1}, { 11, 0x895cd7be},
-		{ 12, 0x6b901122}, { 13, 0xfd987193}, { 14, 0xa679438e}, { 15, 0x49b40821},
-		{ 1, 0xf61e2562}, { 6, 0xc040b340}, { 11, 0x265e5a51}, { 0, 0xe9b6c7aa},
-		{ 5, 0xd62f105d}, { 10, 0x02441453}, { 15, 0xd8a1e681}, { 4, 0xe7d3fbc8},
-		{ 9, 0x21e1cde6}, { 14, 0xc33707d6}, { 3, 0xf4d50d87}, { 8, 0x455a14ed},
-		{ 13, 0xa9e3e905}, { 2, 0xfcefa3f8}, { 7, 0x676f02d9}, { 12, 0x8d2a4c8a},
-		{ 5, 0xfffa3942}, { 8, 0x8771f681}, { 11, 0x6d9d6122}, { 14, 0xfde5380c},
-		{ 1, 0xa4beea44}, { 4, 0x4bdecfa9}, { 7, 0xf6bb4b60}, { 10, 0xbebfbc70},
-		{ 13, 0x289b7ec6}, { 0, 0xeaa127fa}, { 3, 0xd4ef3085}, { 6, 0x04881d05},
-		{ 9, 0xd9d4d039}, { 12, 0xe6db99e5}, { 15, 0x1fa27cf8}, { 2, 0xc4ac5665},
-		{ 0, 0xf4292244}, { 7, 0x432aff97}, { 14, 0xab9423a7}, { 5, 0xfc93a039},
-		{ 12, 0x655b59c3}, { 3, 0x8f0ccc92}, { 10, 0xffeff47d}, { 1, 0x85845dd1},
-		{ 8, 0x6fa87e4f}, { 15, 0xfe2ce6e0}, { 6, 0xa3014314}, { 13, 0x4e0811a1},
-		{ 4, 0xf7537e82}, { 11, 0xbd3af235}, { 2, 0x2ad7d2bb}, { 9, 0xeb86d391}
+	static const tfbPortalAlgorithms_MD5Action acts[4][16] = {
+		{
+			{ 0, 0xd76aa478}, { 1, 0xe8c7b756}, { 2, 0x242070db}, { 3, 0xc1bdceee},
+			{ 4, 0xf57c0faf}, { 5, 0x4787c62a}, { 6, 0xa8304613}, { 7, 0xfd469501},
+			{ 8, 0x698098d8}, { 9, 0x8b44f7af}, { 10, 0xffff5bb1}, { 11, 0x895cd7be},
+			{ 12, 0x6b901122}, { 13, 0xfd987193}, { 14, 0xa679438e}, { 15, 0x49b40821},
+		},
+		{
+			{ 1, 0xf61e2562}, { 6, 0xc040b340}, { 11, 0x265e5a51}, { 0, 0xe9b6c7aa},
+			{ 5, 0xd62f105d}, { 10, 0x02441453}, { 15, 0xd8a1e681}, { 4, 0xe7d3fbc8},
+			{ 9, 0x21e1cde6}, { 14, 0xc33707d6}, { 3, 0xf4d50d87}, { 8, 0x455a14ed},
+			{ 13, 0xa9e3e905}, { 2, 0xfcefa3f8}, { 7, 0x676f02d9}, { 12, 0x8d2a4c8a},
+		},
+		{
+			{ 5, 0xfffa3942}, { 8, 0x8771f681}, { 11, 0x6d9d6122}, { 14, 0xfde5380c},
+			{ 1, 0xa4beea44}, { 4, 0x4bdecfa9}, { 7, 0xf6bb4b60}, { 10, 0xbebfbc70},
+			{ 13, 0x289b7ec6}, { 0, 0xeaa127fa}, { 3, 0xd4ef3085}, { 6, 0x04881d05},
+			{ 9, 0xd9d4d039}, { 12, 0xe6db99e5}, { 15, 0x1fa27cf8}, { 2, 0xc4ac5665},
+		},
+		{
+			{ 0, 0xf4292244}, { 7, 0x432aff97}, { 14, 0xab9423a7}, { 5, 0xfc93a039},
+			{ 12, 0x655b59c3}, { 3, 0x8f0ccc92}, { 10, 0xffeff47d}, { 1, 0x85845dd1},
+			{ 8, 0x6fa87e4f}, { 15, 0xfe2ce6e0}, { 6, 0xa3014314}, { 13, 0x4e0811a1},
+			{ 4, 0xf7537e82}, { 11, 0xbd3af235}, { 2, 0x2ad7d2bb}, { 9, 0xeb86d391}
+		},
 	};
 	static const unsigned char sTable[] = {
 		0x07, 0x16, 0x11, 0x0c, 0x05, 0x14, 0x0e, 0x09, 0x04, 0x17, 0x10, 0x0b, 0x06, 0x15, 0x0f, 0x0a
@@ -132,33 +132,103 @@ static void tfbPortalAlgorithms_AccumulateMD5(unsigned int* md5, const unsigned 
 
 	unsigned int round;
 	unsigned int i;
-	unsigned int v[4];
+	unsigned int v[4] = {
+		md5[0],
+		md5[1],
+		md5[2],
+		md5[3],
+	};
 	unsigned int chunk[0x10];
 
+	for(i = 0; i < 0x10; i++)
 	{
-		unsigned int a;
+		chunk[i] = chunkIn[i * 4] | chunkIn[i * 4 + 1] << 8 | chunkIn[i * 4 + 2] << 0x10 | chunkIn[i * 4 + 3] << 0x18;
+	}
+
+	for(round = 0; round < 4; round++)
+	{
+		unsigned int a = 0;
+
+		for(i = 0; i < 0x10; i++)
 		{
-			unsigned int s;
-			unsigned int t;
-			unsigned int X;
-			unsigned int Y;
-			unsigned int Z;
+			unsigned int s = *(sTable + round * 4 + a);
+			unsigned int t = chunk[acts[round][i].k] + v[a] + acts[round][i].i;
+			unsigned int X = v[(a + 1) % 4];
+			unsigned int Y = v[(a + 2) % 4];
+			unsigned int Z = v[(a + 3) % 4];
+
+			switch(round)
+			{
+                default:
+				case 0:
+					t += (X & Y) | (~X & Z);
+					break;
+				case 1:
+					t += (X & Z) | (Y & ~Z);
+					break;
+				case 2:
+					t += X ^ Y ^ Z;
+					break;
+				case 3:
+					t += Y ^ (X | ~Z);
+					break;
+			}
+
+			v[a] = X + (t << s | t >> (0x20 - s));
+			a = (a + 3) % 4;
 		}
 	}
+
+	md5[0] += v[0];
+	md5[1] += v[1];
+	md5[2] += v[2];
+	md5[3] += v[3];
 }
 
 void tfbPortalAlgorithms_ComputeMD5(unsigned char* md5out, void* bytesIn, unsigned int size)
 {
-	char md5[] = {
-		0x67, 0x45, 0x23, 0x01, 0xef, 0xcd, 0xab, 0x89, 0x98, 0xba, 0xdc, 0xfe, 0x10, 0x32, 0x54, 0x76,
-	};
-
 	unsigned int i;
-	unsigned char* bytes;
-	unsigned int md5[4];
+	unsigned char* bytes = (unsigned char*)bytesIn;
+	unsigned int md5[4] = {
+		0x67452301,
+		0xEFCDAB89,
+		0x98BADCFE,
+		0x10325476
+	};
 	unsigned char chunk[0x40];
-	unsigned int chunkCount;
-	unsigned int bytesLeft;
+	unsigned int chunkCount = size / 0x40;
+	unsigned int bytesLeft = size % 0x40;
+
+	while(chunkCount-- != 0)
+	{
+		tfbPortalAlgorithms_AccumulateMD5(md5, bytes);
+		bytes += 0x40;
+	}
+
+	memcpy(chunk, bytes, bytesLeft);
+	chunk[bytesLeft] = 0x80;
+	memset(chunk + bytesLeft + 1, 0, 0x3F - bytesLeft);
+
+	if(bytesLeft > 0x37)
+	{
+		tfbPortalAlgorithms_AccumulateMD5(md5, chunk);
+		memset(chunk, 0, 0x40);
+	}
+
+	size *= 8;
+	chunk[0x38] = size & 0xFF;
+	chunk[0x39] = (size >> 8) & 0xFF;
+	chunk[0x3A] = (size >> 0x10) & 0xFF;
+	chunk[0x3B] = size >> 0x18;
+	tfbPortalAlgorithms_AccumulateMD5(md5, chunk);
+
+	for(i = 0; i < 4; i++)
+	{
+		md5out[i * 4] = md5[i] & 0xFF;
+		md5out[i * 4 + 1] = (md5[i] >> 8) & 0xFF;
+		md5out[i * 4 + 2] = (md5[i] >> 0x10) & 0xFF;
+		md5out[i * 4 + 3] = (md5[i] >> 0x18) & 0xFF;
+	}
 }
 
 static const unsigned long Te0[256] =
@@ -1034,7 +1104,7 @@ static void rijndaelEncrypt(const unsigned int* rk, const unsigned char* plainte
 	PUTU32(ciphertext + 12, s3);
 }
 
-static unsigned int* rijndaelDecrypt(const unsigned int* rk, const unsigned char* ciphertext, unsigned char* plaintext)
+static void rijndaelDecrypt(const unsigned int* rk, const unsigned char* ciphertext, unsigned char* plaintext)
 {
 	unsigned int s0, s1, s2, s3, t0, t1, t2, t3;
     int r;
@@ -1148,9 +1218,9 @@ void tfbPortalAlgorithms_EncryptAES128ECB(const unsigned char* key, const unsign
 	rijndaelEncrypt(rk, plainTextIn, cipherTextOut);
 }
 
-unsigned int* tfbPortalAlgorithms_DecryptAES128ECB(const unsigned char* key, const unsigned char* cipherTextIn, unsigned char* plainTextOut)
+void tfbPortalAlgorithms_DecryptAES128ECB(const unsigned char* key, const unsigned char* cipherTextIn, unsigned char* plainTextOut)
 {
 	unsigned int rk[0x2E];
 	rijndaelSetupDecrypt(rk, key);
-	return rijndaelDecrypt(rk, cipherTextIn, plainTextOut);
+	rijndaelDecrypt(rk, cipherTextIn, plainTextOut);
 }

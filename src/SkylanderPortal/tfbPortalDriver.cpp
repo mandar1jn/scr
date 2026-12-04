@@ -8,16 +8,18 @@ namespace {
 
     bool isStatusState(int state)
     {
-        return state >> 0x1F;
+        return state % 0x10;
     }
     
     bool isSoftTimeoutFailureState(int state)
     {
-        if(state == 0x15)
-            return true;
-        else {
-            return false;
-        }
+        switch(state)
+		{
+			case 0x15:
+				return true;
+			default:
+				return false;
+		}
     }
 }
 
@@ -53,3 +55,25 @@ static const unsigned int autoColorTable[0x18] = {
     COLOR(0xFF, 0xFF, 0),
     COLOR(0, 0xFF, 0),
 };
+
+unsigned int tfbPortalDriver_V2::lerpRGBf(unsigned int color1, unsigned int color2, float t)
+{
+	unsigned int out;
+	unsigned char c1, c2;
+
+	return out;
+}
+
+void tfbPortalDebug::print(const char* str, ...)
+{
+	{
+		// va_list args[1];
+	}
+}
+
+void tfbPortalDebug::important_print(const char* str, ...)
+{
+	{
+		// va_list args[1];
+	}
+}

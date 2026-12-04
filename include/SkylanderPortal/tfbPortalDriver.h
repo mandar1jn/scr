@@ -1,7 +1,9 @@
 #pragma once
 
 class tfbPortalDebug {
-
+public:
+	void print(const char* str, ...);
+	void important_print(const char* str, ...);
 };
 
 enum Platform {
@@ -18,14 +20,36 @@ enum Platform {
     kPlatformAndroid = 0xa
 };
 
+class Configuration {
+public:
+	unsigned int sIdleTimeout;
+	unsigned int msStatusPollPeriod;
+	unsigned int msBatteryTestDuration;
+	unsigned int msWirelessDisconnectTolerance;
+	unsigned int msLEDSettleTime;
+	unsigned int msResponseTimeout;
+	unsigned int msWriteVerifyDelay;
+	bool sendExtraColorCommands;
+	unsigned int msCommandDelay;
+	bool delayAfterCommands;
+};
+
 class tfbPortalDriver_V2 {
 private:
     static Platform _platform;
     static void* _bufferList;
     static void* _memory;
+	Configuration _config;
 
 public:
-    lerpRGBf(unsigned int color1, unsigned int color2, float t);
+    unsigned int lerpRGBf(unsigned int color1, unsigned int color2, float t);
+};
+
+enum Precense {
+	kNotPresent = 0x0,
+	kPresent = 0x1,
+	kJustDeparted = 0x2,
+	kJustArrived = 0x3,
 };
 
 class tfbRfidTag : public tfbPortalDebug  {

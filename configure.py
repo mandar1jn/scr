@@ -169,8 +169,8 @@ config.check_sha_path = Path("config") / config.version / "build.sha1"
 config.asflags = [
     "-mgekko",
     "--strip-local-absolute",
-    "-I include",
-    f"-I build/{config.version}/include",
+    "-i include",
+    f"-i build/{config.version}/include",
     f"--defsym BUILD_VERSION={version_num}",
 ]
 config.ldflags = [
@@ -242,7 +242,7 @@ cflags_runtime = [
     "-gccinc",
     "-common off",
     "-inline auto",
-    "-Ilibs/Runtime/include",
+    "-i libs/Runtime/include",
 ]
 
 # REL flags
@@ -255,7 +255,7 @@ cflags_rel = [
 cflags_msl = [
     *cflags_base,
     "-strings pool",
-    "-Ilibs/RVL_SDK/include",
+    "-i libs/RVL_SDK/include",
 ]
 
 config.linker_version = "Wii/1.7"
@@ -367,7 +367,7 @@ def SkylanderPortalLib(lib_name: str, objects: List[Object]) -> Dict[str, Any]:
     return {
         "lib": lib_name,
         "mw_version": "Wii/1.7",
-        "cflags": [*cflags_base, "-Iinclude/SkylanderPortal", "-O0"],
+        "cflags": [*cflags_base, "-i include/SkylanderPortal", "-O0", "-use_lmw_stmw on"],
         "progress_category": "portal",
         "objects": objects,
     }
@@ -387,7 +387,7 @@ def BaseUtils(lib_name: str, objects: List[Object]) -> Dict[str, Any]:
     return {
         "lib": lib_name,
         "mw_version": "Wii/1.7",
-        "cflags": [*cflags_base, "-Iinclude/BaseUtils"],
+        "cflags": [*cflags_base, "-i include/BaseUtils"],
         "progress_category": "baseutils",
         "objects": objects,
     }
