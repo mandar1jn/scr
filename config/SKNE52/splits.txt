@@ -21,14 +21,6 @@ Game/API/APIBaseObject.cpp:
 	.text       start:0x8001ADE0 end:0x8001B800
 	.data       start:0x805C0AA0 end:0x805C0AD4
 
-Game/PF/PFProfileCounters.cpp:
-	.data       start:0x805CD7F8 end:0x805D39A8
-	.sdata      start:0x80896758 end:0x80896788
-
-Game/PF/PFProfileTimers.cpp:
-	.data       start:0x805D3E20 end:0x805D8C90
-	.sdata      start:0x808967C0 end:0x808967E0
-
 Game/GE/GEEngineMgr.cpp:
 	.text       start:0x8001B800 end:0x80020850
 	.ctors      start:0x80585504 end:0x80585508
@@ -558,6 +550,18 @@ Game/GR/GRCamera.cpp:
 Game/GL/GLLogicMgr.cpp:
 	.text       start:0x801245C0 end:0x80127FE0
 	.ctors      start:0x805855D4 end:0x805855D8
+	.data       start:0x805C2BF8 end:0x805C32A0
+	.sdata      start:0x808962F8 end:0x80896300
+	.sbss       start:0x80898588 end:0x80898668
+	.sdata2     start:0x8089A2C0 end:0x8089A2C8
+
+Game/PF/PFProfileCounters.cpp:
+	.data       start:0x805CD7F8 end:0x805D39A8
+	.sdata      start:0x80896758 end:0x80896788
+
+Game/PF/PFProfileTimers.cpp:
+	.data       start:0x805D3E20 end:0x805D8C90
+	.sdata      start:0x808967C0 end:0x808967E0
 
 Game/GR/GRMainCamera_wii.cpp:
 	.text       start:0x80127FE0 end:0x80128310
@@ -2861,21 +2865,6 @@ BitDemon/Lobby/bdConsoleID.cpp:
 	.data       start:0x8060F808 end:0x8060F818
 	.sdata      start:0x80898118 end:0x80898120
 
-LibTom/Crypt/ecc.c:
-	.rodata     start:0x805BD1E0 end:0x805BD288
-	.data       start:0x80610748 end:0x80610CB0
-	.sdata      start:0x80898380 end:0x808983A8
-
-LibTom/Math/bncore.c:
-	.sdata      start:0x808983B0 end:0x808983C0
-
-LibTom/Math/bn_mp_radix_smap.c:
-	.data       start:0x80610CB0 end:0x80610CF8
-	.sdata      start:0x808983C0 end:0x808983C8
-
-LibTom/Math/bn_prime_tab.c:
-	.rodata     start:0x805BD2B0 end:0x805BD6B0
-
 LibCri/Base/CriCrw/srcwii/cri_crw_wii.c:
 	.text       start:0x803603FC end:0x80360464
 
@@ -4865,6 +4854,24 @@ BitDemon/Net/bdGameInfo.cpp:
 	extab       start:0x8000FB18 end:0x8000FBF4
 	extabindex  start:0x80018E78 end:0x80018F14
 	.text       start:0x8053E5F0 end:0x8053EC68
+	.rodata     start:0x805A9438 end:0x805A94C8
+	.data       start:0x8060FF78 end:0x8060FF8C
+	.sdata      start:0x80898270 end:0x80898278
+
+LibTom/Crypt/ecc.c:
+	.rodata     start:0x805BD1E0 end:0x805BD288
+	.data       start:0x80610748 end:0x80610CB0
+	.sdata      start:0x80898380 end:0x808983A8
+
+LibTom/Math/bncore.c:
+	.sdata      start:0x808983B0 end:0x808983C0
+
+LibTom/Math/bn_mp_radix_smap.c:
+	.data       start:0x80610CB0 end:0x80610CF8
+	.sdata      start:0x808983C0 end:0x808983C8
+
+LibTom/Math/bn_prime_tab.c:
+	.rodata     start:0x805BD2B0 end:0x805BD6B0
 
 BitDemon/Net/bdGameInfoFactory.cpp:
 	extab       start:0x8000FBF4 end:0x8000FC14
