@@ -287,7 +287,7 @@ def GameLib(lib_name: str, objects: List[Object]) -> Dict[str, Any]:
     return {
         "lib": lib_name,
         "mw_version": "Wii/1.7",
-        "cflags": cflags_base,
+        "cflags": [*cflags_base, "-i include/Game", "-inline noauto"],
         "progress_category": "game",
         "objects": objects,
     }

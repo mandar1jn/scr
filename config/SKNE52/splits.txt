@@ -1833,16 +1833,6 @@ RVL_SDK/bte/bta_hh_cfg.c:
 	.rodata     start:0x80592438 end:0x80592448
 	.sdata      start:0x80896B98 end:0x80896BA8
 
-Lua/lctype.c:
-	.rodata     start:0x8059A8B8 end:0x8059A9C0
-
-Lua/lopcodes.c:
-	.rodata     start:0x8059AB58 end:0x8059AB80
-
-BaseUtils/BULWii.cpp:
-	.rodata     start:0x8059ADB0 end:0x8059AF78
-	.data       start:0x8060EB40 end:0x8060EB78
-
 MSL_C/MSL_Common_Embedded/Math/Double_precision/s_ceil.c:
 	.text       start:0x8029B92C end:0x8029BA78
 	.sdata2     start:0x8089B9F0 end:0x8089BA00
@@ -1912,36 +1902,6 @@ MSL_C/PPC_EABI/math_ppc.c:
 RVL_SDK/bte/bta_sys_cfg.c:
 	.sdata      start:0x80896BA8 end:0x80896BB0
 	.sdata2     start:0x8089BEF8 end:0x8089BF00
-
-BitDemon/Core/bdDummySocket.cpp:
-	.rodata     start:0x805A0E68 end:0x805A0E88
-	.data       start:0x8060F368 end:0x8060F378
-	.sdata      start:0x80898068 end:0x80898078
-
-BitDemon/Lobby/bdAntiCheatResponses.cpp:
-	.rodata     start:0x805A6A68 end:0x805A6A78
-	.data       start:0x8060F7F8 end:0x8060F808
-	.sdata      start:0x80898110 end:0x80898118
-
-BitDemon/Lobby/bdConsoleID.cpp:
-	.rodata     start:0x805A6A78 end:0x805A6A88
-	.data       start:0x8060F808 end:0x8060F818
-	.sdata      start:0x80898118 end:0x80898120
-
-LibTom/Crypt/ecc.c:
-	.rodata     start:0x805BD1E0 end:0x805BD288
-	.data       start:0x80610748 end:0x80610CB0
-	.sdata      start:0x80898380 end:0x808983A8
-
-LibTom/Math/bncore.c:
-	.sdata      start:0x808983B0 end:0x808983C0
-
-LibTom/Math/bn_mp_radix_smap.c:
-	.data       start:0x80610CB0 end:0x80610CF8
-	.sdata      start:0x808983C0 end:0x808983C8
-
-LibTom/Math/bn_prime_tab.c:
-	.rodata     start:0x805BD2B0 end:0x805BD6B0
 
 MSL_C/MSL_Common_Embedded/Math/Double_precision/w_sqrt.c:
 	.text       start:0x8029C384 end:0x8029C388
@@ -2849,8 +2809,72 @@ DWC/SecNas/dwc_naslogin.c:
 DWC/SecSvl/dwc_svl.c:
 	.text       start:0x80360290 end:0x803603EC
 
+RVL_SDK/os/__start.c:
+	.init       start:0x800062C0 end:0x80006620
+	.sbss       start:0x80898D58 end:0x80898D60
+
+RVL_SDK/vf/nand_drv.c:
+	.sbss       start:0x808990E8 end:0x808990F0
+
 LibCri/Base/CriBaseVersion/cri_base_version.c:
 	.text       start:0x803603EC end:0x803603FC
+	.rodata     start:0x80597518 end:0x80597578
+	.sbss       start:0x808991C0 end:0x808991C8
+
+BaseUtils/BULog.cpp:
+	.sbss       start:0x808995C8 end:0x808995D0
+
+BitDemon/Core/bdSingleton.cpp:
+	.sbss       start:0x80899600 end:0x80899608
+
+BitDemon/Platform/bdPlatformError.cpp:
+	.sbss       start:0x80899670 end:0x80899678
+
+BitDemon/Platform/bdPlatformSocket.cpp:
+	.sbss       start:0x80899680 end:0x80899698
+
+BitDemon/Platform/bdPlatformStreamSocket.cpp:
+	.sbss       start:0x80899698 end:0x808996A8
+
+Lua/lctype.c:
+	.rodata     start:0x8059A8B8 end:0x8059A9C0
+
+Lua/lopcodes.c:
+	.rodata     start:0x8059AB58 end:0x8059AB80
+
+BaseUtils/BULWii.cpp:
+	.rodata     start:0x8059ADB0 end:0x8059AF78
+	.data       start:0x8060EB40 end:0x8060EB78
+
+BitDemon/Core/bdDummySocket.cpp:
+	.rodata     start:0x805A0E68 end:0x805A0E88
+	.data       start:0x8060F368 end:0x8060F378
+	.sdata      start:0x80898068 end:0x80898078
+
+BitDemon/Lobby/bdAntiCheatResponses.cpp:
+	.rodata     start:0x805A6A68 end:0x805A6A78
+	.data       start:0x8060F7F8 end:0x8060F808
+	.sdata      start:0x80898110 end:0x80898118
+
+BitDemon/Lobby/bdConsoleID.cpp:
+	.rodata     start:0x805A6A78 end:0x805A6A88
+	.data       start:0x8060F808 end:0x8060F818
+	.sdata      start:0x80898118 end:0x80898120
+
+LibTom/Crypt/ecc.c:
+	.rodata     start:0x805BD1E0 end:0x805BD288
+	.data       start:0x80610748 end:0x80610CB0
+	.sdata      start:0x80898380 end:0x808983A8
+
+LibTom/Math/bncore.c:
+	.sdata      start:0x808983B0 end:0x808983C0
+
+LibTom/Math/bn_mp_radix_smap.c:
+	.data       start:0x80610CB0 end:0x80610CF8
+	.sdata      start:0x808983C0 end:0x808983C8
+
+LibTom/Math/bn_prime_tab.c:
+	.rodata     start:0x805BD2B0 end:0x805BD6B0
 
 LibCri/Base/CriCrw/srcwii/cri_crw_wii.c:
 	.text       start:0x803603FC end:0x80360464
@@ -5604,28 +5628,6 @@ LibTom/Math/bn_mp_get_int.c:
 
 LibTom/Math/bn_mp_invmod_slow.c:
 	.text       start:0x80575B14 end:0x8057605C
-
-RVL_SDK/os/__start.c:
-	.init       start:0x800062C0 end:0x80006620
-	.sbss       start:0x80898D58 end:0x80898D60
-
-RVL_SDK/vf/nand_drv.c:
-	.sbss       start:0x808990E8 end:0x808990F0
-
-BaseUtils/BULog.cpp:
-	.sbss       start:0x808995C8 end:0x808995D0
-
-BitDemon/Core/bdSingleton.cpp:
-	.sbss       start:0x80899600 end:0x80899608
-
-BitDemon/Platform/bdPlatformError.cpp:
-	.sbss       start:0x80899670 end:0x80899678
-
-BitDemon/Platform/bdPlatformSocket.cpp:
-	.sbss       start:0x80899680 end:0x80899698
-
-BitDemon/Platform/bdPlatformStreamSocket.cpp:
-	.sbss       start:0x80899698 end:0x808996A8
 
 SkylanderPortal/tfbPortalDriver.cpp:
 	.text       start:0x8057605C end:0x8057B528
