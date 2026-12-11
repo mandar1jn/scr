@@ -2220,21 +2220,6 @@ RVL_SDK/os/__start.c:
 RVL_SDK/vf/nand_drv.c:
 	.sbss       start:0x808990E8 end:0x808990F0
 
-BaseUtils/BULog.cpp:
-	.sbss       start:0x808995C8 end:0x808995D0
-
-BitDemon/Core/bdSingleton.cpp:
-	.sbss       start:0x80899600 end:0x80899608
-
-BitDemon/Platform/bdPlatformError.cpp:
-	.sbss       start:0x80899670 end:0x80899678
-
-BitDemon/Platform/bdPlatformSocket.cpp:
-	.sbss       start:0x80899680 end:0x80899698
-
-BitDemon/Platform/bdPlatformStreamSocket.cpp:
-	.sbss       start:0x80899698 end:0x808996A8
-
 RVL_SDK/os/__ppc_eabi_init.cpp:
 	.init       start:0x80006620 end:0x80006684
 	.text       start:0x802CABB0 end:0x802CAC70
@@ -2853,13 +2838,6 @@ DWC/SecNas/dwc_naslogin.c:
 
 DWC/SecSvl/dwc_svl.c:
 	.text       start:0x80360290 end:0x803603EC
-
-RVL_SDK/os/__start.c:
-	.init       start:0x800062C0 end:0x80006620
-	.sbss       start:0x80898D58 end:0x80898D60
-
-RVL_SDK/vf/nand_drv.c:
-	.sbss       start:0x808990E8 end:0x808990F0
 
 LibCri/Base/CriBaseVersion/cri_base_version.c:
 	.text       start:0x803603EC end:0x803603FC

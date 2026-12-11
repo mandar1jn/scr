@@ -3077,7 +3077,7 @@ config.libs = [
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/w_exp.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/e_rem_pio2.c"),
             Object(NonMatching, "MSL_C/MSL_Common/mem_funcs.c"),
-            Object(NonMatching, "MSL_C/PPC_EABI/abort_exit_ppc_eabi.c"),
+            Object(Matching, "MSL_C/PPC_EABI/abort_exit_ppc_eabi.c"),
             Object(NonMatching, "MSL_C/MSL_Common/ansi_files.c"),
             Object(NonMatching, "MSL_C/MSL_Common/mem.c"),
             Object(NonMatching, "MSL_C/MSL_Common/alloc.c"),
