@@ -1,0 +1,15 @@
+#pragma once
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+int rand(void);
+void srand(unsigned int start);
+
+int abs(int i);
+long int labs(long int j);
+
+#ifdef __cplusplus
+};
+#endif

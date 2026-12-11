@@ -255,6 +255,8 @@ cflags_rel = [
 cflags_msl = [
     *cflags_base,
     "-strings pool",
+    "-i libs/MSL_C/Common",
+    "-i libs/MSL_C/Embedded",
     "-i libs/RVL_SDK/include",
 ]
 
@@ -287,7 +289,7 @@ def GameLib(lib_name: str, objects: List[Object]) -> Dict[str, Any]:
     return {
         "lib": lib_name,
         "mw_version": "Wii/1.7",
-        "cflags": cflags_base,
+        "cflags": [*cflags_base, "-i include/Game", "-inline noauto", "-use_lmw_stmw=on"],
         "progress_category": "game",
         "objects": objects,
     }
@@ -3069,8 +3071,8 @@ config.libs = [
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/s_cos.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/e_fmod.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/e_sqrt.c"),
-            Object(NonMatching, "MSL_C/MSL_Common/rand.c"),
-            Object(NonMatching, "MSL_C/MSL_Common/errno.c"),
+            Object(Matching, "MSL_C/MSL_Common/rand.c"),
+            Object(Matching, "MSL_C/MSL_Common/errno.c"),
             Object(NonMatching, "MSL_C/MSL_Common/wchar_io.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/w_exp.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/e_rem_pio2.c"),
@@ -3101,7 +3103,6 @@ config.libs = [
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/s_atan.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/e_pow.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/k_rem_pio2.c"),
-            Object(NonMatching, "MSL_C/MSL_Common/math_float.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/e_log10.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/k_cos.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/e_asin.c"),
@@ -3113,7 +3114,7 @@ config.libs = [
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/e_acos.c"),
             Object(NonMatching, "MSL_C/MSL_Common/strtold.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/ansi_fp.c"),
-            Object(NonMatching, "MSL_C/MSL_Common/arith.c"),
+            Object(Matching, "MSL_C/MSL_Common/arith.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/w_atan2.c"),
             Object(NonMatching, "MSL_C/MSL_Common/direct_io.c"),
             Object(NonMatching, "MSL_C/PPC_EABI/uart_console_io_gcn.c"),
@@ -3122,7 +3123,7 @@ config.libs = [
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/k_tan.c"),
             Object(NonMatching, "MSL_C/MSL_Common/qsort.c"),
             Object(NonMatching, "MSL_C/MSL_Common/misc_io.c"),
-            Object(NonMatching, "MSL_C/MSL_Common/float.c"),
+            Object(Matching, "MSL_C/MSL_Common/float.c"),
             Object(NonMatching, "MSL_C/MSL_Common/extras.c"),
             Object(NonMatching, "MSL_C/PPC_EABI/time.dolphin.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/fminmaxdim.c"),
