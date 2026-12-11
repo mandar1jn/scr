@@ -5,6 +5,7 @@ hash: d434f1a7d09d297447775cc6d30820fb2c4b3074
 symbols: config/SKNE52/symbols.txt
 splits: config/SKNE52/splits.txt
 # map: orig/SKNE52/files/goliath.engine.wii.profile.MAP
+# common_start: 0x8077d228
 
 # Change this to match the linker version.
 # See config.example.yml for a list.
