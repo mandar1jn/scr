@@ -52,6 +52,37 @@ enum Precense {
 	kJustArrived = 0x3,
 };
 
-class tfbRfidTag : public tfbPortalDebug  {
+enum IoState
+{
+    kIoStateIdle = 0x0,
+    kIoStateReadPending = 0x1,
+    kIoStateWritePending = 0x2,
+    kIoStateError = 0x3
+};
 
+class tfbRfidTag : public tfbPortalDebug  {
+public:
+	bool shouldEncryptBlock(unsigned int block) const;
+	bool canEncryptBlock(unsigned int block) const;
+	bool isBlockCached(unsigned int block) const;
+	void setBlockCached(unsigned int block, bool cached);
+	bool areBlocksCached(unsigned int start, unsigned int count) const;
+
+private:
+	bool _interruptFlag;
+	bool _awaitingDeparture;
+	Precense _precense;
+	bool _present;
+	bool _tagChange;
+	IoState _ioState;
+	unsigned int _ioBlockOffset;
+	unsigned int _ioBlockCount;
+	void* _ioBlockData;
+	int _ioPriority;
+	bool _rawIo;
+	unsigned char _blockCached[8];
+	unsigned char _blockIsZero[8];
+	unsigned char* tagData;
+	tfbPortalDebug* _debug;
+	tfbPortalDriver_V2* _portalDriver;
 };

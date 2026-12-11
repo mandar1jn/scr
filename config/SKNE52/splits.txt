@@ -19,6 +19,7 @@ Game/GE/GEEmbeddedPak_wii.cpp:
 
 Game/API/APIBaseObject.cpp:
 	.text       start:0x8001ADE0 end:0x8001B800
+	.rodata     start:0x805857C0 end:0x80585820
 	.data       start:0x805C0AA0 end:0x805C0AD4
 
 Game/PF/PFProfileCounters.cpp:
@@ -32,6 +33,7 @@ Game/PF/PFProfileTimers.cpp:
 Game/GE/GEEngineMgr.cpp:
 	.text       start:0x8001B800 end:0x80020850
 	.ctors      start:0x80585504 end:0x80585508
+	.rodata     start:0x80585820 end:0x80585B68
 
 Game/AN/ANMaterialAnim.cpp:
 	.text       start:0x80020850 end:0x800221D0
@@ -48,6 +50,7 @@ Game/AN/ANAnimationTransition.cpp:
 Game/AN/ANAnimationMgr.cpp:
 	.text       start:0x80024130 end:0x80026730
 	.ctors      start:0x80585514 end:0x80585518
+	.rodata     start:0x80585B68 end:0x80585C18
 
 Game/AN/ANAnimationKF.cpp:
 	.text       start:0x80026730 end:0x80028E20
@@ -59,12 +62,15 @@ Game/AN/ANAnimationTree.cpp:
 
 Game/AN/ANAnimSlot.cpp:
 	.text       start:0x80029AC0 end:0x80029EE0
+	.rodata     start:0x80585C18 end:0x80585C20
 
 Game/AN/ANAnimStatic.cpp:
 	.text       start:0x80029EE0 end:0x8002A190
+	.rodata     start:0x80585C20 end:0x80585C28
 
 Game/AN/ANProcedural.cpp:
 	.text       start:0x8002A190 end:0x8002BB70
+	.rodata     start:0x80585C28 end:0x80585C30
 
 Game/AN/ANProceduralAutoAdd.cpp:
 	.text       start:0x8002BB70 end:0x8002CAB0
@@ -136,6 +142,7 @@ Game/AN/ANJobs.cpp:
 
 Game/AN/ANCutSceneSoundtrack2.cpp:
 	.text       start:0x8003DEE0 end:0x8003F430
+	.rodata     start:0x80585C30 end:0x80585CB8
 
 Game/AN/ANJobsBlend.cpp:
 	.text       start:0x8003F430 end:0x800412A0
@@ -149,6 +156,7 @@ Game/AN/ANJobsKF.cpp:
 
 Game/AN/ANNode.cpp:
 	.text       start:0x80043780 end:0x80043C10
+	.rodata     start:0x80585CB8 end:0x80585CE0
 
 Game/AN/ANAnimationCue.cpp:
 	.text       start:0x80043C10 end:0x80046BD0
@@ -157,6 +165,7 @@ Game/AN/ANAnimationCue.cpp:
 Game/AD/ADAudio2Mgr.cpp:
 	.text       start:0x80046BD0 end:0x8004C120
 	.ctors      start:0x8058553C end:0x80585540
+	.rodata     start:0x80585CE0 end:0x80585D90
 
 Game/AN/ANContext.cpp:
 	.text       start:0x8004C120 end:0x8004C570
@@ -175,6 +184,7 @@ Game/AN/ANTree.cpp:
 Game/AD/ADAudioObject.cpp:
 	.text       start:0x80050210 end:0x80053C30
 	.ctors      start:0x80585548 end:0x8058554C
+	.rodata     start:0x80585D90 end:0x80585DD0
 
 Game/AD/ADAudioOcclusionMgr.cpp:
 	.text       start:0x80053C30 end:0x80055610
@@ -188,6 +198,7 @@ Game/AN/ANBuffer.cpp:
 Game/AD/ADWwiseFileReader.cpp:
 	.text       start:0x80057150 end:0x8005C740
 	.ctors      start:0x8058554C end:0x80585550
+	.rodata     start:0x80585DD0 end:0x80585ED0
 
 Game/AD/ADAudioWwise.cpp:
 	.text       start:0x8005C740 end:0x8005D1E0
@@ -1598,7 +1609,7 @@ Runtime/Gecko_setjmp.c:
 	.text       start:0x802889EC end:0x80288C00
 
 Runtime/Gecko_ExceptionPPC.cpp:
-	extab       start:0x80006790 end:0x800067CE
+	extab       start:0x80006790 end:0x800067D0
 	extabindex  start:0x800132C8 end:0x80013304
 	.text       start:0x80288C00 end:0x8028A11C
 
@@ -2231,7 +2242,30 @@ RVL_SDK/os/OSCrc.c:
 RVL_SDK/os/OSLaunch.c:
 	.text       start:0x802CA9A0 end:0x802CABB0
 
+RVL_SDK/os/__start.c:
+	.init       start:0x800062C0 end:0x80006620
+	.sbss       start:0x80898D58 end:0x80898D60
+
+RVL_SDK/vf/nand_drv.c:
+	.sbss       start:0x808990E8 end:0x808990F0
+
+BaseUtils/BULog.cpp:
+	.sbss       start:0x808995C8 end:0x808995D0
+
+BitDemon/Core/bdSingleton.cpp:
+	.sbss       start:0x80899600 end:0x80899608
+
+BitDemon/Platform/bdPlatformError.cpp:
+	.sbss       start:0x80899670 end:0x80899678
+
+BitDemon/Platform/bdPlatformSocket.cpp:
+	.sbss       start:0x80899680 end:0x80899698
+
+BitDemon/Platform/bdPlatformStreamSocket.cpp:
+	.sbss       start:0x80899698 end:0x808996A8
+
 RVL_SDK/os/__ppc_eabi_init.cpp:
+	.init       start:0x80006620 end:0x80006684
 	.text       start:0x802CABB0 end:0x802CAC70
 
 RVL_SDK/pad/Pad.c:
@@ -5604,28 +5638,6 @@ LibTom/Math/bn_mp_get_int.c:
 
 LibTom/Math/bn_mp_invmod_slow.c:
 	.text       start:0x80575B14 end:0x8057605C
-
-RVL_SDK/os/__start.c:
-	.init       start:0x800062C0 end:0x80006620
-	.sbss       start:0x80898D58 end:0x80898D60
-
-RVL_SDK/vf/nand_drv.c:
-	.sbss       start:0x808990E8 end:0x808990F0
-
-BaseUtils/BULog.cpp:
-	.sbss       start:0x808995C8 end:0x808995D0
-
-BitDemon/Core/bdSingleton.cpp:
-	.sbss       start:0x80899600 end:0x80899608
-
-BitDemon/Platform/bdPlatformError.cpp:
-	.sbss       start:0x80899670 end:0x80899678
-
-BitDemon/Platform/bdPlatformSocket.cpp:
-	.sbss       start:0x80899680 end:0x80899698
-
-BitDemon/Platform/bdPlatformStreamSocket.cpp:
-	.sbss       start:0x80899698 end:0x808996A8
 
 SkylanderPortal/tfbPortalDriver.cpp:
 	.text       start:0x8057605C end:0x8057B528

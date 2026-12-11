@@ -1,4 +1,5 @@
 #include "tfbPortalDriver.h"
+#include "tfbPortalAlgorithms.h"
 
 namespace {
     unsigned int kMinimumPortalFirmwareRevision = 0x11F;
@@ -76,4 +77,43 @@ void tfbPortalDebug::important_print(const char* str, ...)
 	{
 		// va_list args[1];
 	}
+}
+
+bool tfbRfidTag::shouldEncryptBlock(unsigned int block) const
+{
+	return tfbPortalAlgorithms_ShouldEncryptBlock(block);
+}
+
+bool tfbRfidTag::canEncryptBlock(unsigned int block) const
+{
+	return this->shouldEncryptBlock(block) && !this->areBlocksCached(0, 2);
+}
+
+bool tfbRfidTag::isBlockCached(unsigned int block) const
+{
+	return (1 << (block % 8)) & this->_blockCached[block / 8];
+}
+
+void tfbRfidTag::setBlockCached(unsigned int block, bool cached)
+{
+	if(cached)
+	{
+		this->_blockCached[block / 8] |= (1 << (block % 8));
+	}
+	else {
+		this->_blockCached[block / 8] &= !(1 << (block % 8));
+	}
+}
+
+bool tfbRfidTag::areBlocksCached(unsigned int start, unsigned int count) const
+{
+	int end = start + count;
+
+	for(int i = start; i < end; i++)
+	{
+		if(!this->isBlockCached(i))
+			return false;
+	}
+
+	return true;
 }
