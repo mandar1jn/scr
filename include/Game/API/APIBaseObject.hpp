@@ -1,11 +1,10 @@
 #pragma once
 
-
 class LogicState;
 class BaseObject;
 
 class BaseObjectStateInfo {
-public:
+  public:
     unsigned char uiCurrentState;
     unsigned char uiNextState;
     unsigned char uiStateFlags;
@@ -15,12 +14,12 @@ public:
 };
 
 enum ModuleCRC_e {
-    kModuleCRC_NotAModule = 0xffffffff,
-    kModuleCRC_Generic = 0xfffffffe
+    kModuleCRC_NotAModule = 0xFFFFFFFF,
+    kModuleCRC_Generic = 0xFFFFFFFE
 };
 
 class ActivateParams {
-public:
+  public:
     unsigned int uiStructId;
     unsigned int uiSizeof;
     unsigned int uiFlags;
@@ -33,7 +32,7 @@ class DeactivateParams {
 };
 
 class GLClassMembersInfos {
-public:
+  public:
     unsigned int mpuiMemberOffset;
     unsigned int muiSize;
     int miMin;
@@ -46,15 +45,15 @@ public:
 };
 
 class BaseArgs {
-public:
+  public:
     unsigned int uiOwnerDataCRC;
     unsigned int uiCRC;
     unsigned int uiFlags;
 };
 
 class BaseObject {
-private:
-    char _0[4]; //padding
+  private:
+    char _0[4]; // padding
     unsigned char muiPad[4];
     LogicState* mpStates;
     unsigned char muiFlags;
@@ -65,7 +64,8 @@ private:
         BaseObjectStateInfo mSingleStateInfo;
         BaseObjectStateInfo* mpStateInfoArray;
     };
-public:
+
+  public:
     BaseObject(unsigned int _uiStateCount, ModuleCRC_e _uiModuleCRC, unsigned int _uiConcurrentStateCount);
     virtual ~BaseObject();
     virtual void Init();
@@ -77,7 +77,9 @@ public:
     virtual unsigned int HandleMessage(unsigned int, void*);
     virtual void GLExposeClassMembers(bool);
     virtual GLClassMembersInfos** GLGetClassPtrMembersInfos();
-    void SetStateFn(unsigned int _uiStateIndex, void (BaseObject::*)(float) , void (BaseObject::*)(unsigned int) , void (BaseObject::*)(unsigned int) , void (BaseObject::*)(float) , void (BaseObject::*)(float) , void (BaseObject::*)(float), unsigned int _uiParentState);
+    void SetStateFn(unsigned int _uiStateIndex, void (BaseObject::*)(float), void (BaseObject::*)(unsigned int),
+      void (BaseObject::*)(unsigned int), void (BaseObject::*)(float), void (BaseObject::*)(float), void (BaseObject::*)(float),
+      unsigned int _uiParentState);
     void SetNextState(unsigned int _uiConcurrentStateIndex, unsigned int);
     void SetNextModule(BaseObject* _pNextModule, unsigned int _uiConcurrentStateIndex);
     void SetNextModuleNow(BaseObject* _pNextModule, unsigned int _uiConcurrentStateIndex);
@@ -90,11 +92,11 @@ public:
     BaseObject* GetCurrentModule(unsigned int _uiConcurrentStateIndex) const;
     unsigned int GetStateCount() const;
     unsigned int GetConcurrentStateCount() const;
-    virtual void LinkUpdateGO(const BaseArgs*){}
+    virtual void LinkUpdateGO(const BaseArgs*) {}
 };
 
 class LogicState {
-public:
+  public:
     void (BaseObject::*pStateEnterFn)(void*, void*, unsigned int);
     void (BaseObject::*pStateExitFn)(void*, void*, unsigned int);
     void (BaseObject::*pPreStateFn)(void*, void*, float);
