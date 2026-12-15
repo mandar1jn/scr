@@ -5666,8 +5666,8 @@ SkylanderPortal/tfbPortalDriver.cpp:
 	.rodata     start:0x805BD6F0 end:0x805BDF9F
 	.data       start:0x80610CF8 end:0x80610E38
 	.sdata      start:0x808983C8 end:0x808983D8
-	.sbss       start:0x808996C0 end:0x808996D4
-	.sdata2     start:0x8089D430 end:0x8089D464
+	.sbss       start:0x808996C0 end:0x808996D8
+	.sdata2     start:0x8089D430 end:0x8089D468
 
 SkylanderPortal/tfbSpyroTag.cpp:
 	.text       start:0x8057B528 end:0x80583928
@@ -5679,7 +5679,7 @@ SkylanderPortal/tfbSpyroTag.cpp:
 SkylanderPortal/tfbSpyroTagCustomize.cpp:
 	.text       start:0x80583928 end:0x80583930
 	.rodata     start:0x805BDFB0 end:0x805BDFC0
-	.bss        start:0x80895F78 end:0x80895FA8
+	.bss        start:0x80895F78 end:0x80895FA8 align:4 common
 
 SkylanderPortal/tfbPortalAlgorithms.c:
 	.init       start:0x80006684 end:0x80006684

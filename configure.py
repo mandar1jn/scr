@@ -222,7 +222,7 @@ cflags_base = [
 # Debug flags
 if args.debug:
     # Or -sym dwarf-2 for Wii compilers
-    cflags_base.extend(["-sym dwarf-2", "-DDEBUG=1"])
+    cflags_base.extend(["-gdwarf-2", "-DDEBUG=1"])
 else:
     cflags_base.append("-DNDEBUG=1")
 
@@ -363,7 +363,16 @@ def SkylanderPortalLib(lib_name: str, objects: List[Object]) -> Dict[str, Any]:
     return {
         "lib": lib_name,
         "mw_version": "Wii/1.7",
-        "cflags": [*cflags_base, "-i include/SkylanderPortal", "-O0", "-use_lmw_stmw on"],
+        "cflags": [
+            *cflags_base,
+            "-O0",
+            "-common on",
+            "-schedule on",
+            "-use_lmw_stmw on",
+            "-str pool,readonly",
+            "-i include/SkylanderPortal",
+            "-i libs/MSL_C/Common",
+        ],
         "progress_category": "portal",
         "objects": objects,
     }
@@ -3581,9 +3590,9 @@ config.libs = [
     SkylanderPortalLib(
         "skylanderportal.wii.profile",
         [
-            Object(NonMatching, "SkylanderPortal/tfbSpyroTagCustomize.cpp"),
+            Object(Matching, "SkylanderPortal/tfbSpyroTagCustomize.cpp"),
             Object(NonMatching, "SkylanderPortal/tfbPortalDriver.cpp"),
-            Object(NonMatching, "SkylanderPortal/tfbPortalAlgorithms.c", extra_cflags=["-lang c++"]),
+            Object(NonMatching, "SkylanderPortal/tfbPortalAlgorithms.c", extra_cflags=["-lang c++", "-schedule off"]),
             Object(NonMatching, "SkylanderPortal/tfbSpyroTag.cpp"),
         ],
     ),

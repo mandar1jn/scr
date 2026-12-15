@@ -1,7 +1,7 @@
 #pragma once
 
 class DataRegion {
-public:
+  public:
     unsigned int blockBase;
     unsigned int blockBaseRaw;
     unsigned int magicMomentBlockCount;
@@ -10,18 +10,17 @@ public:
     unsigned int remainingBlockCountRaw;
 };
 
-class DataRegionDef
-{
-public:
+class DataRegionDef {
+  public:
     unsigned int magicMomentBlockSize;
     unsigned int remainingDataBlockSize;
 };
 
-
 class tfbSpyroTag {
-public:
+  public:
     int getDataRegionCount();
-private:
-    static const DataRegion _dataRegions[];
+
+  private:
+    static DataRegion _dataRegions[];
     static const DataRegionDef _dataRegionDefs[];
 };
