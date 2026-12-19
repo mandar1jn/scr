@@ -2069,9 +2069,6 @@ RVL_SDK/bte/bta_sys_cfg.c:
 	.sdata      start:0x80896BA8 end:0x80896BB0
 	.sdata2     start:0x8089BEF8 end:0x8089BF00
 
-AudioKinetic/SoundEngine/AkDefault3DParams.cpp:
-	.data       start:0x806045C0 end:0x80604608
-
 RVL_SDK/ax/AXAlloc.c:
 	.text       start:0x802B51A0 end:0x802B5740
 
@@ -2206,12 +2203,15 @@ RVL_SDK/os/OSStateFlags.c:
 
 RVL_SDK/os/OSNet.c:
 	.text       start:0x802C9DB0 end:0x802C9E70
+	.data       start:0x805F00D0 end:0x805F0238
 
 RVL_SDK/os/OSNandbootInfo.c:
 	.text       start:0x802C9E70 end:0x802CA080
+	.data       start:0x805F0238 end:0x805F0258
 
 RVL_SDK/os/OSPlayTime.c:
 	.text       start:0x802CA080 end:0x802CA860
+	.data       start:0x805F0258 end:0x805F0298
 
 RVL_SDK/os/OSCrc.c:
 	.text       start:0x802CA860 end:0x802CA9A0
@@ -2235,6 +2235,7 @@ RVL_SDK/pad/Pad.c:
 
 RVL_SDK/kpad/KPAD.c:
 	.text       start:0x802CAD90 end:0x802CFF20
+	.data       start:0x805F0298 end:0x805F0360
 
 RVL_SDK/kpad/KMPLS.c:
 	.text       start:0x802CFF20 end:0x802D29E0
@@ -2247,12 +2248,15 @@ RVL_SDK/wenc/wenc.c:
 
 RVL_SDK/wpad/WPAD.c:
 	.text       start:0x802D36C0 end:0x802DE5B0
+	.data       start:0x805F03D0 end:0x805F0660
 
 RVL_SDK/wpad/WPADHIDParser.c:
 	.text       start:0x802DE5B0 end:0x802E3820
+	.data       start:0x805F0660 end:0x805F0760
 
 RVL_SDK/wpad/WPADEncrypt.c:
 	.text       start:0x802E3820 end:0x802E46E0
+	.data       start:0x805F0760 end:0x805F19C0
 
 RVL_SDK/wpad/WPADMem.c:
 	.text       start:0x802E46E0 end:0x802E47F0
@@ -2262,6 +2266,7 @@ RVL_SDK/wpad/lint.c:
 
 RVL_SDK/wpad/WUD.c:
 	.text       start:0x802E5060 end:0x802EA760
+	.data       start:0x805F19C0 end:0x805F1D08
 
 RVL_SDK/wpad/WUDHidHost.c:
 	.text       start:0x802EA760 end:0x802EABD0
@@ -2337,6 +2342,10 @@ RVL_SDK/bte/bta_hh_utils.c:
 
 RVL_SDK/bte/btm_acl.c:
 	.text       start:0x802F4370 end:0x802F60B4
+	.data       start:0x805F2B90 end:0x805F2FB0
+
+AudioKinetic/SoundEngine/AkDefault3DParams.cpp:
+	.data       start:0x806045C0 end:0x80604608
 
 RVL_SDK/bte/btm_dev.c:
 	.text       start:0x802F60B4 end:0x802F6780
@@ -3696,6 +3705,7 @@ AudioKinetic/MusicEngine/AkMusicTrack.cpp:
 AudioKinetic/MusicEngine/AkMusicTransAware.cpp:
 	.text       start:0x804A4220 end:0x804A5F50
 	.ctors      start:0x80585754 end:0x80585758
+	.bss        start:0x8077A720 end:0x8077A778
 
 AudioKinetic/MusicEngine/AkRSIterator.cpp:
 	.text       start:0x804A5F50 end:0x804A99D0
@@ -5674,6 +5684,7 @@ SkylanderPortal/tfbSpyroTag.cpp:
 	.rodata     start:0x805BDFA0 end:0x805BDFAC
 	.data       start:0x80610E38 end:0x80610F7C
 	.bss        start:0x8077D1E8 end:0x8077D228
+	.bss        start:0x80895F38 end:0x80895F78 align:4 common
 	.sbss       start:0x808996D8 end:0x808996E8
 
 SkylanderPortal/tfbSpyroTagCustomize.cpp:

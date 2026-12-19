@@ -21,6 +21,7 @@ class tfbSpyroTag {
     int getDataRegionCount();
 
   private:
+    static tfbSpyroTag* _spyroTags[];
     static DataRegion _dataRegions[];
     static const DataRegionDef _dataRegionDefs[];
 };
