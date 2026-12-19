@@ -1702,7 +1702,7 @@ MSL_C/MSL_Common/qsort.c:
 
 MSL_C/MSL_Common/rand.c:
 	.text       start:0x80291384 end:0x802913AC
-	.sdata      start:0x80896920 end:0x80896924
+	.sdata      start:0x80896920 end:0x80896928
 
 MSL_C/MSL_Common/scanf.c:
 	.text       start:0x802913AC end:0x80292890

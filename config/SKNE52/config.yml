@@ -19,10 +19,11 @@ extract:
   - symbol: XFontBitmap
     header: Game/xfont/XFontBitmap.inc
 
-modules:
-  - object: files/Data/gamelogic.rso
-    hash: ecea711e4b2a8c8d083c7b1f982b6cd86ba7f946
-    kind: rso
-    symbols: config/SKNE52/gamelogic/symbols.txt
-    splits: config/SKNE52/gamelogic/splits.txt
-    #map: orig/SKNE52/files/Data/gamelogic.plf.map
+# Also re-add "ecea711e4b2a8c8d083c7b1f982b6cd86ba7f946  build/SKNE52/gamelogic.rso" to build.sha1
+# modules:
+#   - object: files/Data/gamelogic.rso
+#     hash: ecea711e4b2a8c8d083c7b1f982b6cd86ba7f946
+#     kind: rso
+#     symbols: config/SKNE52/gamelogic/symbols.txt
+#     splits: config/SKNE52/gamelogic/splits.txt
+#map: orig/SKNE52/files/Data/gamelogic.plf.map
