@@ -3599,12 +3599,12 @@ config.libs = [
     TRKLib(
         "TRK_Hollywood_Revolution",
         [
-            Object(NonMatching, "MetroTRK/__exception.s"),
+            Object(NonMatching, "MetroTRK/__exception.c"),
             Object(NonMatching, "MetroTRK/custconn/MWCriticalSection_gc.cpp"),
             Object(NonMatching, "MetroTRK/mainloop.c"),
             Object(NonMatching, "MetroTRK/mem_TRK.c"),
             Object(NonMatching, "MetroTRK/dolphin_trk_glue.c"),
-            Object(NonMatching, "MetroTRK/targsupp.s"),
+            Object(NonMatching, "MetroTRK/targsupp.c"),
             Object(NonMatching, "MetroTRK/support.c"),
             Object(NonMatching, "MetroTRK/target_options.c"),
             Object(NonMatching, "MetroTRK/nubevent.c"),

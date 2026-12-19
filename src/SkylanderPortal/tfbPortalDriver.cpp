@@ -4,6 +4,7 @@
 
 #include <stdarg.h>
 #include <stdio.h>
+#include <string.h>
 
 namespace {
     unsigned int kMinimumPortalFirmwareRevision = 0x11F;
@@ -155,7 +156,7 @@ unsigned int tfbPortalDriver_V2::getFirmwareVersion() const {
 }
 
 Platform tfbPortalDriver_V2::getPlatform() {
-    return this->_platform;
+    return tfbPortalDriver_V2::_platform;
 }
 
 unsigned int tfbPortalDriver_V2::getMemorySizeRequired(unsigned int maxNumberTags) {
@@ -163,19 +164,15 @@ unsigned int tfbPortalDriver_V2::getMemorySizeRequired(unsigned int maxNumberTag
 }
 
 void tfbPortalDriver_V2::setMemory(void* aMemoryPointer, unsigned int aMemorySize) {
-    unsigned char* buffer = (unsigned char*)aMemoryPointer;
-    unsigned char* lastBuffer = 0x0;
-
-    // unsigned int i = 0;
-
-    this->_memory = aMemoryPointer;
     unsigned int numberOfBuffers = aMemorySize / 1024;
-    this->_bufferList = aMemoryPointer;
+    tfbPortalDriver_V2::_memory = aMemoryPointer;
+    tfbPortalDriver_V2::_bufferList = aMemoryPointer;
+    unsigned char* lastBuffer = 0x0;
+    unsigned char* buffer = (unsigned char*)aMemoryPointer;
 
-    for (unsigned int i = 0; i < numberOfBuffers; i++) {
+    for (unsigned int i = 0; i < numberOfBuffers; i++, buffer += 0x400) {
         ((void**)buffer)[0] = &buffer[0x400];
         lastBuffer = buffer;
-        buffer += 0x400;
     }
 
     ((void**)lastBuffer)[0] = 0x0;
@@ -225,7 +222,7 @@ void tfbPortalDriver_V2::setColorSlideTime(unsigned int duration) {
 }
 
 float tfbPortalDriver_V2::getBatteryRemainingRaw() const {
-    return this->_batteryRemaining / (float)255;
+    return this->_batteryRemaining <= 164 ? 0 : ((unsigned int)this->_batteryRemaining - 164) / 91.0F;
 }
 
 BatteryStatus tfbPortalDriver_V2::getBatteryStatus() const {
@@ -418,15 +415,63 @@ void tfbPortalDriver_V2::resyncPortalState() {
     this->_audioSettingChanged = true;
 }
 
+// TODO: find a header for this
+inline unsigned int min(unsigned int a, unsigned int b) {
+    return (a < b) ? a : b;
+}
+
 void tfbPortalDriver_V2::update(float delta) {
-    unsigned int usDelta;
+    unsigned int usDelta = delta * 1000000;
 
-    { int oldState; }
+    this->_usPowerTickle -= min(usDelta, this->_usPowerTickle);
+    this->_usIdleTime -= min(usDelta, this->_usIdleTime);
+    this->_usStatusTime -= min(usDelta, this->_usStatusTime);
+    this->_usConnectionTime -= min(usDelta, this->_usConnectionTime);
+    this->_usZResonseTimeout -= min(usDelta, this->_usZResonseTimeout);
+    this->_usLEDSettleTime -= min(usDelta, this->_usLEDSettleTime);
+    this->_usColorSlideSettleTime -= min(usDelta, this->_usColorSlideSettleTime);
 
-    { int i; }
+    this->_usCommandElapsedTime += usDelta;
+    this->_usAutoCycleTime += usDelta;
 
-    this->_debug->warning("Response timeout.");
-    this->_debug->warning("Restarting command protocol.");
+    switch (this->_connectionState) {
+        case 1:
+            if (this->_usConnectionTime == 0) {
+                this->connected(0);
+                this->resyncPortalState();
+                this->mandatoryResponse(1, 3, 1000);
+            } else if (this->_usZResonseTimeout == 0) {
+                this->connected(2);
+            }
+    }
+
+    if (this->_usCommandTime != 0) {
+        int oldState;
+        if (usDelta >= this->_usCommandTime) {
+            oldState = this->_state;
+            this->_state = this->_timeoutState;
+            if (this->_debug) {
+                this->_debug->warning("Response timeout.");
+            }
+            if (isSoftTimeoutFailureState(oldState)) {
+                this->resetTimeout();
+            } else {
+                this->_usCommandTime = 0;
+                if (++this->_consecutiveTimeoutCount >= 3) {
+                    if (this->_debug) {
+                        this->_debug->warning("Restarting command protocol.");
+                    }
+                    this->_state = 3;
+                }
+            }
+        } else {
+            this->_usCommandTime -= usDelta;
+        }
+    }
+
+    for (int i = 0; i < PORTAL_MAX_TAGS; i++) {
+        this->_tags[i].update();
+    }
 }
 
 void tfbPortalDriver_V2::connected(int state) {
@@ -496,12 +541,10 @@ void tfbPortalDriver_V2::internalReportIn(const void* buffer, unsigned int size)
             case 0:
                 this->resyncPortalState();
                 this->mandatoryResponse(1, 3, 1000);
-                break;
-            case 1:
-                if (this->_connectionState == 1) {
-                    this->connected(2);
-                }
-                break;
+                return;
+        }
+        if (this->_connectionState == 1) {
+            this->connected(2);
         }
     }
 
@@ -518,8 +561,9 @@ void tfbPortalDriver_V2::internalReportIn(const void* buffer, unsigned int size)
                 this->_debug->print("[TFB Portal] Power-on status received.\n");
             }
             this->_state = 3;
+            return;
         } else if (this->_antennaState && inputBuffer[5] != this->_lastStatusSerial && isStatusState(this->_state)) {
-            unsigned int status = inputBuffer[1] | inputBuffer[2] << 0x8 | inputBuffer[3] << 0x10 | inputBuffer[4] << 0x18;
+            unsigned int status = (inputBuffer[4] << 24) | (inputBuffer[3] << 16) | (inputBuffer[2] << 8) | inputBuffer[1];
             nextStatusSerial = this->_lastStatusSerial + 1;
             this->_lastStatusSerial = inputBuffer[5];
 
@@ -539,7 +583,7 @@ void tfbPortalDriver_V2::internalReportIn(const void* buffer, unsigned int size)
 
                     for (int i = 0; i < PORTAL_MAX_TAGS; i++) {
                         offset += sprintf(&statusBuffer[offset], "%c", foo[t % 4]);
-                        // t >>= 2;
+                        t >>= 2;
                     }
 
                     counter++;
@@ -603,12 +647,12 @@ void tfbPortalDriver_V2::internalReportIn(const void* buffer, unsigned int size)
 
                     if (this->_firmwareVersion >= kMinimumPortalFirmwareRevision) {
                         this->setWriteVerifyDelay();
-                        // this->_LEDwait = kAudioLEDFirmwareVersion;
+                        this->_LEDwait = (this->_firmwareVersion > kAudioLEDFirmwareVersion);
 
-                        if (_platform == kPlatformWii) {
-                            this->_usMinLEDSettleInterval = 16000;
-                        } else {
+                        if (_platform != kPlatformWii) {
                             this->_usMinLEDSettleInterval = 0;
+                        } else {
+                            this->_usMinLEDSettleInterval = 16000;
                         }
 
                         this->_usMinColorSlideSettleInterval = 16000;
@@ -624,30 +668,31 @@ void tfbPortalDriver_V2::internalReportIn(const void* buffer, unsigned int size)
                     this->_debug->error("Expecting response 'R' but got '%c' (0x%02x).", inputBuffer[0], inputBuffer[0]);
                 }
             } break;
-            case 6: {
+            case 6:
                 if (size >= 7 && inputBuffer[0] == 0xFA) {
                     unsigned int dongleRev = inputBuffer[5] << 8 | inputBuffer[6];
                     if (this->_debug) {
-                        this->_debug->print("[TFB Portal] Dongle firmware version %u.%u.\n", dongleRev);
+                        this->_debug->print("[TFB Portal] Dongle firmware version %u.%u.\n", (dongleRev >> 8) & 0xFF,
+                          dongleRev & 0xFF);
                     }
-                    if (dongleRev < 0x11B) {
+                    if (dongleRev >= 0x11B) {
+                        this->_state = 7;
+                    } else {
                         if (this->_debug) {
                             this->_debug->print("[TFB Portal] WARNING: Dongle firmware out of date.\n");
                         }
                         this->_state = 0;
-                    } else {
-                        this->_state = 7;
                     }
                 } else if (this->_debug) {
                     this->_debug->error("Expecting response 0xFA but got '%c' (0x%02x).", inputBuffer[0], inputBuffer[0]);
                 }
-            } break;
+                break;
             case 8:
             case 0xA:
             case 0x10:
                 if (size >= 3 && inputBuffer[0] == 'A') {
                     if (this->_debug) {
-                        this->_debug->event(-1, 6, inputBuffer);
+                        this->_debug->event(-1, 5, inputBuffer);
                     }
                     if (this->_debug) {
                         this->_debug->print("[TFB Portal] A response processed after %dms, time remaining %dms\n",
@@ -658,7 +703,7 @@ void tfbPortalDriver_V2::internalReportIn(const void* buffer, unsigned int size)
                         this->_batteryRemaining = inputBuffer[2];
                     }
                     unsigned char addressType;
-                    if (this->_platform == kPlatformAndroid || this->_platform == kPlatformAndroid) {
+                    if (this->_platform == kPlatformAspen || this->_platform == kPlatformAndroid) {
                         if (inputBuffer[5] == 170) {
                             addressType = inputBuffer[6];
                             if (addressType == 1) {
@@ -715,6 +760,7 @@ void tfbPortalDriver_V2::internalReportIn(const void* buffer, unsigned int size)
                             }
                             this->_usPowerTickle = 10000000;
                             this->connected(this->_usPowerTickle);
+                            this->_state = 7;
                         }
                     }
                 } else if (this->_debug) {
@@ -815,7 +861,7 @@ void tfbPortalDriver_V2::internalReportIn(const void* buffer, unsigned int size)
                 break;
             case 0x15:
                 if (size >= 2 && inputBuffer[0] == 'M') {
-                    this->_audioState = inputBuffer[1];
+                    this->_audioState = inputBuffer[1] == 1;
                 }
                 this->_state = 14;
                 break;
@@ -905,73 +951,62 @@ unsigned int tfbPortalDriver_V2::reportOut(void* buffer, unsigned int size) {
     if (this->_usLEDSettleTime || this->_usColorSlideSettleTime) {
         return 0;
     }
-    if (!this->_usIdleTime) {
+
+    if (this->_usIdleTime == 0) {
         int led;
-        for (led = 0;; led++) {
-            if (led >= 3) {
-                return 0;
-            }
-            if (this->_lastColor[led]) {
-                break;
+
+        for (led = 0; led < 3; led++) {
+            if (this->_lastColor[led] != 0) {
+                if (this->_debug) {
+                    this->_debug->print("[TFB Portal] Entering idle mode.\n");
+                }
+
+                return this->colorCommand(led, outBuffer, 0);
             }
         }
-
-        if (this->_debug) {
-            this->_debug->print("[TFB Portal] Entering idle mode.\n");
-        }
-
-        return this->colorCommand(led, outBuffer, 0);
+        return 0;
     }
 
-    unsigned int toSend;
+    unsigned int toSend = this->internalReportOut(buffer, size);
 
-    if (this->_debug) {
-        this->_debug->dump(outBuffer, size);
-    }
-
-    if (size != 0 && (outBuffer[0] != 'S' || this->_config.msStatusPollPeriod == 0)) {
+    if (toSend && (outBuffer[0] != 'S' || this->_config.msStatusPollPeriod == 0)) {
         if (this->_debug) {
             this->_debug->print("[TFB Portal] Report out: [%c] ", outBuffer[0]);
         }
         if (this->_debug) {
-            this->_debug->dump(outBuffer, size);
+            this->_debug->dump(buffer, toSend);
         }
     }
-    return size;
+    return toSend;
 }
 
 bool tfbPortalDriver_V2::hasWorkToDo() {
     switch (this->_state) {
-        case 3:
-        case 0x13:
-        case 0x15:
-            return true;
         case 0xE:
-            if (this->_antennaState != 0) {
-                for (int i = 0; i < PORTAL_MAX_TAGS; i++) {
+            if (this->_antennaState) {
+                for (unsigned int i = 0; i < PORTAL_MAX_TAGS; i++) {
                     unsigned int blockOffset, blockCount;
                     if (this->_tags[i].getPendingRead(blockOffset, blockCount)) {
                         return true;
                     }
-                    if (this->_tags->getPendingWrite(blockOffset, blockCount, 0x0, 1)) {
+                    if (this->_tags[i].getPendingWrite(blockOffset, blockCount, 0x0, 1)) {
                         return true;
                     }
                 }
             }
-            break;
-        default:
-            return false;
+            if (!this->_audioSettingChanged) {
+                break;
+            }
+            return true;
+        case 3:
+        case 0x13:
+        case 0x15:
+            return true;
     }
-
-    if (!this->_audioSettingChanged) {
-        return false;
-    }
-    return true;
+    return false;
 }
 
 unsigned int tfbPortalDriver_V2::internalReportOut(void* buffer, unsigned int size) {
-    unsigned char* outBuffer = (unsigned char*)buffer;
-
     if (size < 0x13) {
         if (this->_debug) {
             this->_debug->error("Buffer too small.");
@@ -979,26 +1014,30 @@ unsigned int tfbPortalDriver_V2::internalReportOut(void* buffer, unsigned int si
         return 0;
     }
 
-    unsigned int vol;
+    unsigned char* outBuffer = (unsigned char*)buffer;
 
     if (this->_antennaState && this->_state == 14 && this->_config.msStatusPollPeriod != 0 && this->_usStatusTime == 0) {
         this->_state = 12;
         this->_usStatusTime = this->_config.msStatusPollPeriod * 1000;
     }
+
+    unsigned int vol;
+
     switch (this->_state) {
         case 2:
-            if (this->_usCommandElapsedTime < 10000)
-                return 0;
-        case 3:
-            this->resetTimeout();
-            this->resyncPortalState();
-            outBuffer[0] = 'R';
-            outBuffer[1] = 0;
-            this->mandatoryResponse(4, 3);
-            if (this->_debug) {
-                this->_debug->event(-1, 6, outBuffer);
+            if (this->_usCommandElapsedTime >= 10000) {
+                this->resetTimeout();
+                this->resyncPortalState();
+                outBuffer[0] = 'R';
+                outBuffer[1] = 0;
+                this->mandatoryResponse(4, 3);
+                if (this->_debug) {
+                    this->_debug->event(-1, 6, outBuffer);
+                }
+                return 2;
             }
-            return 2;
+        case 3:
+            break;
         case 5:
             outBuffer[0] = 0xFA;
             this->mandatoryResponse(6, 5);
@@ -1027,7 +1066,7 @@ unsigned int tfbPortalDriver_V2::internalReportOut(void* buffer, unsigned int si
             }
             return 1;
         case 0xE:
-            if (!this->_connectionState) {
+            if (this->_connectionState == true) {
                 outBuffer[0] = 'S';
                 return 1;
             }
@@ -1095,27 +1134,25 @@ unsigned int tfbPortalDriver_V2::internalReportOut(void* buffer, unsigned int si
             this->_state = 14;
             return this->desiredColorCommand(outBuffer);
         case 0x13:
-            if (this->_usCommandElapsedTime <= this->_usWriteVerifyDelay)
-                return 0;
-
-            unsigned int blockOffset, blockCount;
-            if (this->_tags[this->_ioTagIndex].getPendingWrite(blockOffset, blockCount, 0x0, 1) && blockCount &&
-              blockOffset == this->_ioTagBlock) {
-                this->mandatoryResponse(55, 55);
-                outBuffer[0] = 'Q';
-                outBuffer[1] = this->_ioTagIndex | 0x10;
-                outBuffer[2] = this->_ioTagBlock;
-                if (this->_debug) {
-                    this->_debug->event(this->_ioTagIndex, 0, outBuffer);
+            if (this->_usCommandElapsedTime > this->_usWriteVerifyDelay) {
+                unsigned int blockOffset, blockCount;
+                if (this->_tags[this->_ioTagIndex].getPendingWrite(blockOffset, blockCount, 0x0, 1) && blockCount &&
+                  blockOffset == this->_ioTagBlock) {
+                    this->mandatoryResponse(20, 19);
+                    outBuffer[0] = 'Q';
+                    outBuffer[1] = this->_ioTagIndex | 0x10;
+                    outBuffer[2] = this->_ioTagBlock;
+                    if (this->_debug) {
+                        this->_debug->event(this->_ioTagIndex, 0, outBuffer);
+                    }
+                    return 3;
+                } else {
+                    this->_state = 14;
+                    return 0;
                 }
-                return 3;
-            } else {
-                this->_state = 14;
-                return 0;
             }
-        default:
-            return 0;
     }
+    return 0;
 }
 
 unsigned int tfbPortalDriver_V2::checkForReads(unsigned char* outBuffer) {}
@@ -1277,7 +1314,13 @@ bool tfbRfidTag::getAwaitingDeparture() {
 
 void tfbRfidTag::presenceEvent(tfbRfidTag::Presence s) {}
 
-void tfbRfidTag::clear() {}
+void tfbRfidTag::clear() {
+    if (this->_ioState != kIoStateIdle) {
+        this->_ioState = kIoStateError;
+    }
+    memset(this->_blockCached, 0, 8);
+    memset(this->_blockIsZero, 0, 8);
+}
 
 bool tfbRfidTag::isFactoryZero(unsigned int block) const {
     return (1 << (block & 7)) & this->_blockIsZero[block >> 3];

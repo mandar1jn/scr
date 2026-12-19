@@ -1508,7 +1508,7 @@ Game/PS/PSVehicleSuspension.cpp:
 Game/PS/PSWave.cpp:
 	.text       start:0x80281FD0 end:0x802822C4
 
-MetroTRK/targsupp.s:
+MetroTRK/targsupp.c:
 	.text       start:0x802822C4 end:0x802822E4
 
 MetroTRK/custconn/cc_gdev.c:
@@ -1583,7 +1583,7 @@ MetroTRK/targimpl.c:
 MetroTRK/target_options.c:
 	.text       start:0x8028760C end:0x8028761C
 
-MetroTRK/__exception.s:
+MetroTRK/__exception.c:
 	.init       start:0x80004000 end:0x80005F34
 
 Runtime/__mem.c:

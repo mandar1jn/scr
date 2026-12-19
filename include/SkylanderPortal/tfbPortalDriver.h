@@ -116,9 +116,9 @@ class tfbPortalDriver_V2 {
     tfbRfidTag* getTag(unsigned int index);
     void setAntennaEnable(bool state);
     unsigned int getFirmwareVersion() const;
-    Platform getPlatform();
+    static Platform getPlatform();
     static unsigned int getMemorySizeRequired(unsigned int maxNumberTags);
-    void setMemory(void* aMemoryPointer, unsigned int aMemorySize);
+    static void setMemory(void* aMemoryPointer, unsigned int aMemorySize);
     void* getBuffer();
     static void putBuffer(void* aBuffer);
     void getColor(unsigned int led, unsigned char& r, unsigned char& g, unsigned char& b) const;
