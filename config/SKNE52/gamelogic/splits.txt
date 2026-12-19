@@ -9,10 +9,6 @@ Sections:
 GameLogic/BaseGameplay/Objects/WaveSpawner.cpp:
 	.text       start:0x00000000 end:0x00001D8C
 	.ctors      start:0x00000000 end:0x00000004
-	.rodata     start:0x00000000 end:0x00000580
-	.data       start:0x00000000 end:0x00001088
-	.bss        start:0x00000000 end:0x00000018
-	.bss        start:0x0000AC74 end:0x0000AD9C align:4 common
 
 GameLogic/BaseGameplay/Objects/CompositeObject/LogicModules/CompositeObjectAnimationGraph.cpp:
 	.text       start:0x00001D8C end:0x00002544
@@ -73,7 +69,7 @@ GameLogic/BaseGameplay/BT/Behavior/CheckIntegerDynBehavior.cpp:
 GameLogic/API/APIGameLogicRSO.cpp:
 	.text       start:0x0002AD4C end:0x0002AEE8
 	.ctors      start:0x0000003C end:0x00000040
-	.dtors      start:0x00000000 end:0x00000008
+	.dtors      start:0x00000000 end:0x00000008 rename:.dtors$10
 
 GameLogic/BaseGameplay/BT/Behavior/CheckDistanceDynBehavior.cpp:
 	.text       start:0x0002AEE8 end:0x0002B4A8
