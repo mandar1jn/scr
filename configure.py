@@ -3603,7 +3603,7 @@ config.libs = [
             Object(NonMatching, "MetroTRK/mainloop.c"),
             Object(NonMatching, "MetroTRK/mem_TRK.c"),
             Object(NonMatching, "MetroTRK/dolphin_trk_glue.c"),
-            Object(NonMatching, "MetroTRK/targsupp.c"),
+            Object(MatchingFor("SKNE52"), "MetroTRK/targsupp.c"),
             Object(NonMatching, "MetroTRK/support.c"),
             Object(NonMatching, "MetroTRK/target_options.c"),
             Object(NonMatching, "MetroTRK/nubevent.c"),

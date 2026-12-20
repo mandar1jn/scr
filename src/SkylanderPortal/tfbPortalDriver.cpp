@@ -91,13 +91,13 @@ void tfbPortalDebug::internal_vprint(const char* str, va_list args, bool importa
 }
 
 void tfbPortalDebug::dump(const void* inputBuffer, int size) {
-    if (size > 0) {
-        unsigned char* in = (unsigned char*)inputBuffer;
+    unsigned char* in = (unsigned char*)inputBuffer;
 
+    if (size > 0) {
         char buffer[0x100];
         int offset = 0;
         for (int i = 0; i < size; i++) {
-            offset += sprintf(&buffer[offset], " %02x", in[i]);
+            offset += sprintf(&buffer[offset], " %02x", in[i] & 0xFF);
         }
 
         sprintf(&buffer[offset], "\n");
@@ -445,7 +445,7 @@ void tfbPortalDriver_V2::update(float delta) {
             }
     }
 
-    if (this->_usCommandTime != 0) {
+    if (this->_usCommandTime) {
         int oldState;
         if (usDelta >= this->_usCommandTime) {
             oldState = this->_state;
@@ -464,9 +464,8 @@ void tfbPortalDriver_V2::update(float delta) {
                     this->_state = 3;
                 }
             }
-        } else {
-            this->_usCommandTime -= usDelta;
         }
+        this->_usCommandTime -= usDelta;
     }
 
     for (int i = 0; i < PORTAL_MAX_TAGS; i++) {
@@ -1206,6 +1205,29 @@ void tfbRfidTag::setBlocksCached(unsigned int start, unsigned int count, bool ca
 }
 
 unsigned char* tfbRfidTag::getCachedMemory(unsigned int blockOffset, unsigned int blockCount, bool includeSectorKeyBlocks) const {
+    if (this->_tagData == 0x0) {
+        return 0x0;
+    }
+
+    if (blockCount < 1) {
+        return 0x0;
+    }
+
+    if (blockOffset + blockCount > 0x40) {
+        return 0x0;
+    }
+
+    for (unsigned int b = blockOffset; b < blockOffset + blockCount; b++) {
+        if (!includeSectorKeyBlocks && this->isAccessControlBlock(b)) {
+            if (blockCount == 1) {
+                return 0x0;
+            }
+        } else if (!this->isBlockCached(b)) {
+            return 0x0;
+        }
+    }
+
+    return &this->_tagData[blockOffset << 4];
 }
 
 bool tfbRfidTag::isAccessControlBlock(unsigned int blockIndex) {
@@ -1314,7 +1336,34 @@ bool tfbRfidTag::getAwaitingDeparture() {
     return this->_awaitingDeparture;
 }
 
-void tfbRfidTag::presenceEvent(tfbRfidTag::Presence s) {}
+void tfbRfidTag::presenceEvent(tfbRfidTag::Presence s) {
+    IoState oldIoState = this->_ioState;
+
+    if (s == kJustDeparted || s == kNotPresent) {
+        this->_awaitingDeparture = false;
+    }
+
+    if (s == kJustArrived || s == kJustDeparted || this->_present == (s != kPresent && s != kJustArrived)) {
+        if (this->_tagData == 0x0) {
+            this->_tagData = (unsigned char*)this->_portalDriver->getBuffer();
+            if (this->_tagData != 0x0) {
+                memset(this->_tagData, 0, 0x400);
+            }
+        } else if (s == kPresent || s == kJustArrived) {
+            this->_portalDriver->putBuffer(this->_tagData);
+        }
+
+        this->clear();
+        this->_tagChange = true;
+        this->_rawIo = false;
+    }
+
+    this->_present = (s == kPresent || s == kJustArrived);
+
+    if (s != kPresent && oldIoState != kIoStateIdle) {
+        this->_ioState = kIoStateError;
+    }
+}
 
 void tfbRfidTag::clear() {
     if (this->_ioState != kIoStateIdle) {
@@ -1331,7 +1380,7 @@ bool tfbRfidTag::isFactoryZero(unsigned int block) const {
 void tfbRfidTag::checkIfBlockIsZero(unsigned int block, const unsigned char* blockData) {
     for (unsigned int i = 0; i < 0x10; i++) {
         if (blockData[i] != 0) {
-            this->_blockIsZero[block >> 3] &= (1 << (block & 7));
+            this->_blockIsZero[block >> 3] &= ~(1 << (block & 7));
             return;
         }
     }
