@@ -18,7 +18,7 @@ extract:
   # - symbol: XFontBitmap
   #   header: Game/xfont/XFontBitmap.inc
 
-# TODO: add `34f484c196a150a9fa5ee7efc96b88c1dddcab31  build/SKNP52/gamelogic/gamelogic.rso` to build.sha1
+# TODO: add `34f484c196a150a9fa5ee7efc96b88c1dddcab31  build/SKNP52/gamelogic/gamelogic.rso` to build.sha1. Currently not matching.
 # modules:
 #   - object: files/Data/gamelogic.rso
 #     hash: 34f484c196a150a9fa5ee7efc96b88c1dddcab31
