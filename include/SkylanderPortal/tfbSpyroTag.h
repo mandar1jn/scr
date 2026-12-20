@@ -764,6 +764,7 @@ class tfbSpyroTag : tfbPortalDebug {
     static unsigned int get32(const void* mem);
     static bool set32(void* mem, unsigned int val);
     void do_vprint(const char* str, va_list args, bool important) const;
+    int getDataRegionCount();
 
   private:
     static tfbSpyroTag* _spyroTags[];

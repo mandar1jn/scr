@@ -1,9 +1,9 @@
 #include "tfbSpyroTag.h"
 
 namespace {
-    unsigned char kFullAccessControlBytes[4] = { 0xFF, 0x07, 0x80, 0x69 };
-    unsigned char kDataReadOnlyAccessControlBytes[4] = { 0x0F, 0x0F, 0x0F, 0x69 };
-    unsigned char kDataReadWriteAccessControlBytes[4] = { 0x7F, 0x0F, 0x08, 0x69 };
+    const unsigned char kFullAccessControlBytes[4] = { 0xFF, 0x07, 0x80, 0x69 };
+    const unsigned char kDataReadOnlyAccessControlBytes[4] = { 0x0F, 0x0F, 0x0F, 0x69 };
+    const unsigned char kDataReadWriteAccessControlBytes[4] = { 0x7F, 0x0F, 0x08, 0x69 };
     bool shouldReadOrWriteBlock(int blockIndex) {}
     bool isValidSectorKeyBlock(const unsigned char* blockMem, unsigned int blockIndex) {
         { unsigned char* reference; }
@@ -220,11 +220,22 @@ void tfbSpyroTag::reset() {}
 
 tfbSpyroTag::tfbSpyroTag() {}
 
-tfbSpyroTag::~tfbSpyroTag() {}
+tfbSpyroTag::~tfbSpyroTag() {
+    _spyroTags[this->_spyroTagIndex] = 0x0;
+    if (this->_rfidTag) {
+        this->_rfidTag->setDebugObject(0x0);
+    }
+    this->_rfidTag = 0x0;
+}
 
-void tfbSpyroTag::setRfidTag(tfbRfidTag* rfidTag) {}
+void tfbSpyroTag::setRfidTag(tfbRfidTag* rfidTag) {
+    this->_rfidTag = rfidTag;
+    this->_rfidTag->setDebugObject(this);
+}
 
-tfbRfidTag* tfbSpyroTag::getRfidTag() const {}
+tfbRfidTag* tfbSpyroTag::getRfidTag() const {
+    return this->_rfidTag;
+}
 
 void tfbSpyroTag::setIoReqBit(unsigned int block) {}
 
@@ -251,7 +262,15 @@ void tfbSpyroTag::TagDataValidator::copyBlocks(unsigned char* dst, unsigned int 
 
 void tfbSpyroTag::TagDataValidator::validate(unsigned char* tagData) {}
 
-bool tfbSpyroTag::isShapeshifterPart(kTfbSpyroTag_ToyType toyType) {}
+bool tfbSpyroTag::isShapeshifterPart(kTfbSpyroTag_ToyType toyType) {
+    if (toyType >= kTfbSpyroTag_ToyType_Shapeshifter_LEGS && toyType <= kTfbSpyroTag_ToyType_Shapeshifter_Legs_Pirate) {
+        return true;
+    } else if (toyType >= kTfbSpyroTag_ToyType_Shapeshifter_BODY && toyType <= kTfbSpyroTag_ToyType_Shapeshifter_Body_Pirate) {
+        return true;
+    }
+
+    return false;
+}
 
 void tfbSpyroTag::setDataRegionSizeInternal(int regionIndex, unsigned int mmBc, unsigned int rdBc) {}
 

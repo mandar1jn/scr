@@ -170,8 +170,8 @@ config.check_sha_path = Path("config") / config.version / "build.sha1"
 config.asflags = [
     "-mgekko",
     "--strip-local-absolute",
-    "-i include",
-    f"-i build/{config.version}/include",
+    "-I include",
+    f"-I build/{config.version}/include",
     f"--defsym BUILD_VERSION={version_num}",
 ]
 config.ldflags = [
@@ -3592,7 +3592,7 @@ config.libs = [
             Object(Matching, "SkylanderPortal/tfbSpyroTagCustomize.cpp"),
             Object(NonMatching, "SkylanderPortal/tfbPortalDriver.cpp"),
             Object(Matching, "SkylanderPortal/tfbPortalAlgorithms.c", extra_cflags=["-lang c++", "-schedule off"]),
-            Object(NonMatching, "SkylanderPortal/tfbSpyroTag.cpp"),
+            Object(NonMatching, "SkylanderPortal/tfbSpyroTag.cpp", extra_cflags=["-schedule off"]),
         ],
     ),
     TRKLib(
@@ -3603,8 +3603,8 @@ config.libs = [
             Object(NonMatching, "MetroTRK/mainloop.c"),
             Object(NonMatching, "MetroTRK/mem_TRK.c"),
             Object(NonMatching, "MetroTRK/dolphin_trk_glue.c"),
-            Object(MatchingFor("SKNE52"), "MetroTRK/targsupp.c"),
             Object(NonMatching, "MetroTRK/support.c"),
+            Object(NonMatching, "MetroTRK/targsupp.s"),
             Object(NonMatching, "MetroTRK/target_options.c"),
             Object(NonMatching, "MetroTRK/nubevent.c"),
             Object(NonMatching, "MetroTRK/custconn/CircleBuffer.c"),
