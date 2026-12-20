@@ -23,3 +23,29 @@ Runtime/__init_cpp_exceptions.cpp:
 	.dtors      start:0x80509D20 end:0x80509D24 rename:.dtors$10
 	.dtors      start:0x80509D24 end:0x80509D28 rename:.dtors$15
 	.sdata      start:0x807D8970 end:0x807D8978
+
+SkylanderPortal/tfbPortalDriver.cpp:
+	.text       start:0x804FA5EC end:0x804FFA8C
+	.rodata     start:0x8053E600 end:0x8053EEB0
+	.data       start:0x80577D58 end:0x80577E98
+	.sdata      start:0x807DA0B8 end:0x807DA0C8
+	.sbss       start:0x807DB220 end:0x807DB238
+	.sdata2     start:0x807DEE40 end:0x807DEE78
+
+SkylanderPortal/tfbSpyroTag.cpp:
+	.text       start:0x804FFA8C end:0x80507EC0
+	.rodata     start:0x8053EEB0 end:0x8053EEC0
+	.data       start:0x80577E98 end:0x80577FDC
+	.bss        start:0x806E2D40 end:0x806E2D80
+	.bss        start:0x807D8338 end:0x807D8378 align:4 common
+	.sbss       start:0x807DB238 end:0x807DB248
+	.sdata2     start:0x807DEE78 end:0x807DEE84
+
+SkylanderPortal/tfbSpyroTagCustomize.cpp:
+	.text       start:0x80507EC0 end:0x80507EC8
+	.rodata     start:0x8053EEC0 end:0x8053EED0
+	.bss        start:0x807D8378 end:0x807D83A8 align:4 common
+
+SkylanderPortal/tfbPortalAlgorithms.c:
+	.text       start:0x80507EC8 end:0x80509A8C
+	.rodata     start:0x8053EED0 end:0x805419A0

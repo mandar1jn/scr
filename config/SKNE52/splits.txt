@@ -5693,6 +5693,5 @@ SkylanderPortal/tfbSpyroTagCustomize.cpp:
 	.bss        start:0x80895F78 end:0x80895FA8 align:4 common
 
 SkylanderPortal/tfbPortalAlgorithms.c:
-	.init       start:0x80006684 end:0x80006684
 	.text       start:0x80583930 end:0x805854F4
 	.rodata     start:0x805BDFC0 end:0x805C0A90

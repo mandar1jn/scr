@@ -1304,9 +1304,11 @@ tfbRfidTag::~tfbRfidTag() {}
 
 void tfbRfidTag::update() {}
 
+#ifndef VERSION_SKNP52
 void tfbRfidTag::forceReset() {
     this->presenceEvent(kJustDeparted);
 }
+#endif
 
 bool tfbRfidTag::getAwaitingDeparture() {
     return this->_awaitingDeparture;

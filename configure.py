@@ -179,9 +179,6 @@ config.ldflags = [
     "-nodefaults",
 ]
 
-if version_num == 0:
-    args.debug = True
-
 if args.debug:
     config.ldflags.append("-gdwarf-2")  # Or -gdwarf-2 for Wii linkers
 if args.map:
@@ -3592,9 +3589,9 @@ config.libs = [
     SkylanderPortalLib(
         "skylanderportal.wii.profile",
         [
-            Object(MatchingFor("SKNE52"), "SkylanderPortal/tfbSpyroTagCustomize.cpp"),
+            Object(Matching, "SkylanderPortal/tfbSpyroTagCustomize.cpp"),
             Object(NonMatching, "SkylanderPortal/tfbPortalDriver.cpp"),
-            Object(MatchingFor("SKNE52"), "SkylanderPortal/tfbPortalAlgorithms.c", extra_cflags=["-lang c++", "-schedule off"]),
+            Object(Matching, "SkylanderPortal/tfbPortalAlgorithms.c", extra_cflags=["-lang c++", "-schedule off"]),
             Object(NonMatching, "SkylanderPortal/tfbSpyroTag.cpp"),
         ],
     ),
