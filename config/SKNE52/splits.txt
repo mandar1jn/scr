@@ -5686,6 +5686,7 @@ SkylanderPortal/tfbSpyroTag.cpp:
 	.bss        start:0x8077D1E8 end:0x8077D228
 	.bss        start:0x80895F38 end:0x80895F78 align:4 common
 	.sbss       start:0x808996D8 end:0x808996E8
+	.sdata2     start:0x8089D468 end:0x8089D474
 
 SkylanderPortal/tfbSpyroTagCustomize.cpp:
 	.text       start:0x80583928 end:0x80583930
