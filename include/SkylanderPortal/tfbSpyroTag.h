@@ -589,6 +589,7 @@ enum kTfbSpyroTag_ToyType {
 class tfbSpyroTag : tfbPortalDebug {
   public:
     class Configuration {
+      public:
         int autoReadTagLevel;
     };
     enum DataType {
@@ -647,9 +648,11 @@ class tfbSpyroTag : tfbPortalDebug {
         void validate(unsigned char* tagData);
     };
 
+    static DataRegion _dataRegions[];
+
     tfbSpyroTag();
     ~tfbSpyroTag();
-    bool getChecksumInfo(DataType type, int regionIndex, unsigned int& checksumOffset, unsigned int& dataOffset,
+    static bool getChecksumInfo(DataType type, int regionIndex, unsigned int& checksumOffset, unsigned int& dataOffset,
       unsigned int& dataLength);
     bool computeChecksum(DataType type, int regionIndex, const void* memoryIn, unsigned short& checksum);
     bool getBlockRange(DataType type, int regionIndex, int area, unsigned int& offset, unsigned int& count);
@@ -764,11 +767,10 @@ class tfbSpyroTag : tfbPortalDebug {
     static unsigned int get32(const void* mem);
     static bool set32(void* mem, unsigned int val);
     void do_vprint(const char* str, va_list args, bool important) const;
-    int getDataRegionCount();
+    static int getDataRegionCount();
 
   private:
     static tfbSpyroTag* _spyroTags[];
-    static DataRegion _dataRegions[];
     static const DataRegionDef _dataRegionDefs[];
     static bool _spyroTagsInitialized;
     static Configuration _configuration;
@@ -800,7 +802,7 @@ class tfbSpyroTag : tfbPortalDebug {
     int _needsResetCount;
     int _readPriority;
     unsigned char _unreadable[8];
-    unsigned char _ioReqMask[8];
     unsigned char _forceZero[8];
+    unsigned char _ioReqMask[8];
     TagDataValidator _validator;
 };
