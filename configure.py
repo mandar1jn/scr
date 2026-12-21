@@ -401,7 +401,7 @@ def LuaLib(lib_name: str, objects: List[Object]) -> Dict[str, Any]:
     return {
         "lib": lib_name,
         "mw_version": "Wii/1.7",
-        "cflags": cflags_base,
+        "cflags": [*cflags_base, "-i src/Lua", "-i libs/MSL_C/Common"],
         "progress_category": "lua",
         "objects": objects,
     }

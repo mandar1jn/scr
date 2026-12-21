@@ -1,0 +1,3 @@
+[submodule "src/Lua"]
+	path = src/Lua
+	url = https://github.com/lua/lua.git
