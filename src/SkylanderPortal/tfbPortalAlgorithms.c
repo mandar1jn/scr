@@ -1,5 +1,7 @@
 #include "tfbPortalAlgorithms.h"
 
+#include "string.h"
+
 static const char UNUSED_tfbPortalAlgorithms_CardCodeToInteger_table[] = { 0, 1, 2, 3, 4, 5, 6, 7, -1, -1, -1, -1, -1, -1, -1, -1,
     8, 9, 10, -1, 11, 12, 13, -1, 14, 15, 16, 17, 18, -1, 19, 20, 21, 22, 23, -1, 24, 25, 26, 27, 28 };
 
@@ -37,12 +39,6 @@ int tfbPortalAlgorithms_IsAccessControlBlock(unsigned int blockIndex) {
 
 int tfbPortalAlgorithms_ShouldEncryptBlock(unsigned int blockIndex) {
     return blockIndex >= 8 && !tfbPortalAlgorithms_IsAccessControlBlock(blockIndex);
-}
-
-// TODO: substitute for correct MUSL_C header
-extern "C" {
-void memcpy(void* dest, const void* src, unsigned int count);
-void* memset(void* ptr, int value, unsigned int num);
 }
 
 static void tfbPortalAlgorithms_ComputeEncryptionKey(unsigned char* keyOut, const unsigned char* tagBlocks0and1,

@@ -2859,46 +2859,6 @@ LibCri/Base/CriBaseVersion/cri_base_version.c:
 	.rodata     start:0x80597518 end:0x80597578
 	.sbss       start:0x808991C0 end:0x808991C8
 
-BaseUtils/BULog.cpp:
-	.sbss       start:0x808995C8 end:0x808995D0
-
-BitDemon/Core/bdSingleton.cpp:
-	.sbss       start:0x80899600 end:0x80899608
-
-BitDemon/Platform/bdPlatformError.cpp:
-	.sbss       start:0x80899670 end:0x80899678
-
-BitDemon/Platform/bdPlatformSocket.cpp:
-	.sbss       start:0x80899680 end:0x80899698
-
-BitDemon/Platform/bdPlatformStreamSocket.cpp:
-	.sbss       start:0x80899698 end:0x808996A8
-
-Lua/lctype.c:
-	.rodata     start:0x8059A8B8 end:0x8059A9C0
-
-Lua/lopcodes.c:
-	.rodata     start:0x8059AB58 end:0x8059AB80
-
-BaseUtils/BULWii.cpp:
-	.rodata     start:0x8059ADB0 end:0x8059AF78
-	.data       start:0x8060EB40 end:0x8060EB78
-
-BitDemon/Core/bdDummySocket.cpp:
-	.rodata     start:0x805A0E68 end:0x805A0E88
-	.data       start:0x8060F368 end:0x8060F378
-	.sdata      start:0x80898068 end:0x80898078
-
-BitDemon/Lobby/bdAntiCheatResponses.cpp:
-	.rodata     start:0x805A6A68 end:0x805A6A78
-	.data       start:0x8060F7F8 end:0x8060F808
-	.sdata      start:0x80898110 end:0x80898118
-
-BitDemon/Lobby/bdConsoleID.cpp:
-	.rodata     start:0x805A6A78 end:0x805A6A88
-	.data       start:0x8060F808 end:0x8060F818
-	.sdata      start:0x80898118 end:0x80898120
-
 LibCri/Base/CriCrw/srcwii/cri_crw_wii.c:
 	.text       start:0x803603FC end:0x80360464
 
@@ -3848,36 +3808,61 @@ Lua/lcorolib.c:
 
 Lua/lstate.c:
 	.text       start:0x804C88D8 end:0x804C9038
+	.data       start:0x8060DB90 end:0x8060DBA8
 
 Lua/lstring.c:
 	.text       start:0x804C9038 end:0x804C9478
 
 Lua/ltable.c:
 	.text       start:0x804C9478 end:0x804CAA00
+	.rodata     start:0x8059A810 end:0x8059A830
+	.data       start:0x8060DBA8 end:0x8060DBF8
+	.sdata2     start:0x8089D080 end:0x8089D098
 
 Lua/ltm.c:
 	.text       start:0x804CAA00 end:0x804CABE0
+	.rodata     start:0x8059A830 end:0x8059A8B8
+	.data       start:0x8060DBF8 end:0x8060DC28
+	.sdata      start:0x80897B08 end:0x80897BC0
+
+Lua/lctype.c:
+	.rodata     start:0x8059A8B8 end:0x8059A9C0
 
 Lua/lundump.c:
 	.text       start:0x804CABE0 end:0x804CB748
+	.data       start:0x8060DC28 end:0x8060DC90
+	.sdata      start:0x80897BC0 end:0x80897BE0
 
 Lua/lvm.c:
 	.text       start:0x804CB748 end:0x804CEE20
+	.data       start:0x8060DC90 end:0x8060DE40
+	.sdata      start:0x80897BE0 end:0x80897BF0
+	.sdata2     start:0x8089D098 end:0x8089D0B0
 
 Lua/lzio.c:
 	.text       start:0x804CEE20 end:0x804CF050
 
 Lua/lapi.c:
 	.text       start:0x804CF050 end:0x804D1540
+	.data       start:0x8060DE40 end:0x8060DF10
+	.sdata      start:0x80897BF0 end:0x80897BF8
+	.sdata2     start:0x8089D0B0 end:0x8089D0D8
 
 Lua/lcode.c:
 	.text       start:0x804D1540 end:0x804D3BF8
+	.data       start:0x8060DF10 end:0x8060DFD8
+	.sdata      start:0x80897BF8 end:0x80897C00
+	.sdata2     start:0x8089D0D8 end:0x8089D0F0
 
 Lua/ldebug.c:
 	.text       start:0x804D3BF8 end:0x804D50A0
+	.data       start:0x8060DFD8 end:0x8060E2A0
+	.sdata      start:0x80897C00 end:0x80897C58
 
 Lua/ldo.c:
 	.text       start:0x804D50A0 end:0x804D633C
+	.data       start:0x8060E2A0 end:0x8060E308
+	.sdata      start:0x80897C58 end:0x80897C78
 
 Lua/ldump.c:
 	.text       start:0x804D633C end:0x804D698C
@@ -3887,24 +3872,81 @@ Lua/lfunc.c:
 
 Lua/lgc.c:
 	.text       start:0x804D7000 end:0x804D9504
+	.data       start:0x8060E308 end:0x8060E360
+	.sbss       start:0x80899590 end:0x80899598
+
+BaseUtils/BULog.cpp:
+	.sbss       start:0x808995C8 end:0x808995D0
+
+BitDemon/Core/bdSingleton.cpp:
+	.sbss       start:0x80899600 end:0x80899608
+
+BitDemon/Platform/bdPlatformError.cpp:
+	.sbss       start:0x80899670 end:0x80899678
+
+BitDemon/Platform/bdPlatformSocket.cpp:
+	.sbss       start:0x80899680 end:0x80899698
+
+BitDemon/Platform/bdPlatformStreamSocket.cpp:
+	.sbss       start:0x80899698 end:0x808996A8
 
 Lua/llex.c:
 	.text       start:0x804D9504 end:0x804DB380
+	.rodata     start:0x8059A9C0 end:0x8059AA48
+	.data       start:0x8060E360 end:0x8060E4B0
+	.sdata      start:0x80897C78 end:0x80897D50
 
 Lua/lmem.c:
 	.text       start:0x804DB380 end:0x804DB58C
+	.data       start:0x8060E4B0 end:0x8060E4F8
 
 Lua/lobject.c:
 	.text       start:0x804DB58C end:0x804DC188
+	.rodata     start:0x8059AA48 end:0x8059AB58
+	.data       start:0x8060E4F8 end:0x8060E550
+	.sdata      start:0x80897D50 end:0x80897D70
+	.sdata2     start:0x8089D0F0 end:0x8089D108
+
+Lua/lopcodes.c:
+	.rodata     start:0x8059AB58 end:0x8059AB80
 
 Lua/lparser.c:
 	.text       start:0x804DC188 end:0x804E01A4
+	.rodata     start:0x8059AB80 end:0x8059ABA0
+	.data       start:0x8060E550 end:0x8060E7C8
+	.sdata      start:0x80897D70 end:0x80897D80
+	.sdata2     start:0x8089D108 end:0x8089D110
 
 Lua/lbaselib.c:
 	.text       start:0x804E01A4 end:0x804E15F0
+	.rodata     start:0x8059ABA0 end:0x8059ACB8
+	.data       start:0x8060E7C8 end:0x8060E9C0
+	.sdata      start:0x80897D80 end:0x80897E58
+	.sdata2     start:0x8089D110 end:0x8089D128
 
 Lua/lauxlib.c:
 	.text       start:0x804E15F0 end:0x804E2860
+	.data       start:0x8060E9C0 end:0x8060EAA8
+	.sdata      start:0x80897E58 end:0x80897ED8
+
+BaseUtils/BULWii.cpp:
+	.rodata     start:0x8059ADB0 end:0x8059AF78
+	.data       start:0x8060EB40 end:0x8060EB78
+
+BitDemon/Core/bdDummySocket.cpp:
+	.rodata     start:0x805A0E68 end:0x805A0E88
+	.data       start:0x8060F368 end:0x8060F378
+	.sdata      start:0x80898068 end:0x80898078
+
+BitDemon/Lobby/bdAntiCheatResponses.cpp:
+	.rodata     start:0x805A6A68 end:0x805A6A78
+	.data       start:0x8060F7F8 end:0x8060F808
+	.sdata      start:0x80898110 end:0x80898118
+
+BitDemon/Lobby/bdConsoleID.cpp:
+	.rodata     start:0x805A6A78 end:0x805A6A88
+	.data       start:0x8060F808 end:0x8060F818
+	.sdata      start:0x80898118 end:0x80898120
 
 BaseUtils/BUCrc.cpp:
 	.text       start:0x804E2860 end:0x804E2D90

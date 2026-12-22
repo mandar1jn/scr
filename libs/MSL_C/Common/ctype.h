@@ -1,5 +1,9 @@
 #pragma once
 
+#ifdef __cplusplus
+extern "C" {
+#endif
+
 #define ctype_alpha 0x0001
 #define ctype_blank 0x0002
 #define ctype_cntrl 0x0004
@@ -18,11 +22,9 @@ extern const unsigned short __ctype_mapC[0x100];
 extern const unsigned char __lower_mapC[0x100];
 extern const unsigned char __upper_mapC[0x100];
 
-#ifdef __cplusplus
-extern "C" {
-#endif
-
 int isalnum(int c);
+int isdigit(int c);
+int toupper(int c);
 
 #ifdef __cplusplus
 };

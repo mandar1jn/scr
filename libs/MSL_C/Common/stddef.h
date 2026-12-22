@@ -1,6 +1,6 @@
 #pragma once
 
-#define NULL ((void*)0x0)
+#define NULL (0x0)
 
 typedef unsigned long int size_t;
 typedef long int ptrdiff_t;
