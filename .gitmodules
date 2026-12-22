@@ -1,3 +1,6 @@
 [submodule "src/Lua"]
 	path = src/Lua
 	url = https://github.com/lua/lua.git
+[submodule "src/LibTom/Math"]
+	path = src/LibTom/Math
+	url = https://github.com/libtom/libtommath.git
