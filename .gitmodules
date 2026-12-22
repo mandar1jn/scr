@@ -4,3 +4,6 @@
 [submodule "src/LibTom/Math"]
 	path = src/LibTom/Math
 	url = https://github.com/libtom/libtommath.git
+[submodule "src/LibTom/Crypt"]
+	path = src/LibTom/Crypt
+	url = https://github.com/libtom/libtomcrypt.git

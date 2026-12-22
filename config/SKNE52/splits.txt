@@ -3952,16 +3952,16 @@ BaseUtils/BUCrc.cpp:
 	.text       start:0x804E2860 end:0x804E2D90
 	.bss        start:0x8077A868 end:0x8077B468
 
-LibTom/Crypt/crypt_cipher_descriptor.c:
+LibTom/Crypt/src/misc/crypt/crypt_cipher_descriptor.c:
 	.bss        start:0x8077B4B0 end:0x8077BF30
 
-LibTom/Crypt/crypt_hash_descriptor.c:
+LibTom/Crypt/src/misc/crypt/crypt_hash_descriptor.c:
 	.bss        start:0x8077BF30 end:0x8077CC30
 
-LibTom/Crypt/crypt_ltc_mp_descriptor.c:
+LibTom/Crypt/src/misc/crypt/crypt_ltc_mp_descriptor.c:
 	.bss        start:0x8077CC30 end:0x8077CCE8
 
-LibTom/Crypt/crypt_prng_descriptor.c:
+LibTom/Crypt/src/misc/crypt/crypt_prng_descriptor.c:
 	.bss        start:0x8077CCE8 end:0x8077D1E8
 
 BaseUtils/BULPacket.cpp:
@@ -4935,21 +4935,6 @@ BitDemon/Net/bdGameInfo.cpp:
 	.data       start:0x8060FF78 end:0x8060FF8C
 	.sdata      start:0x80898270 end:0x80898278
 
-LibTom/Crypt/ecc.c:
-	.rodata     start:0x805BD1E0 end:0x805BD288
-	.data       start:0x80610748 end:0x80610CB0
-	.sdata      start:0x80898380 end:0x808983A8
-
-LibTom/Math/bncore.c:
-	.sdata      start:0x808983B0 end:0x808983C0
-
-LibTom/Math/bn_mp_radix_smap.c:
-	.data       start:0x80610CB0 end:0x80610CF8
-	.sdata      start:0x808983C0 end:0x808983C8
-
-LibTom/Math/bn_prime_tab.c:
-	.rodata     start:0x805BD2B0 end:0x805BD6B0
-
 BitDemon/Net/bdGameInfoFactory.cpp:
 	extab       start:0x8000FBF4 end:0x8000FC14
 	extabindex  start:0x80018F14 end:0x80018F44
@@ -5200,257 +5185,300 @@ BitDemon/Socket/bdQoSRequestPacket.cpp:
 	extabindex  start:0x8001AD8C end:0x8001ADB0
 	.text       start:0x8055C288 end:0x8055C5F0
 
-LibTom/Crypt/aes.c:
+LibTom/Crypt/src/ciphers/aes/aes.c:
 	.text       start:0x8055C5F0 end:0x8055D3A8
+	.rodata     start:0x805AD780 end:0x805B2050
+	.data       start:0x80610290 end:0x806102A0
+	.sdata      start:0x80898340 end:0x80898348
 
-LibTom/Crypt/des.c:
+LibTom/Crypt/src/ciphers/des.c:
 	.text       start:0x8055D3A8 end:0x8055DFC0
+	.rodata     start:0x805B2050 end:0x805BA9F0
+	.sdata      start:0x80898348 end:0x80898358
 
-LibTom/Crypt/hash_memory.c:
+LibTom/Crypt/src/hashes/helper/hash_memory.c:
 	.text       start:0x8055DFC0 end:0x8055E0BC
 
-LibTom/Crypt/md5.c:
+LibTom/Crypt/src/hashes/md5.c:
 	.text       start:0x8055E0BC end:0x8055EE7C
+	.rodata     start:0x805BA9F0 end:0x805BAA58
+	.sdata      start:0x80898358 end:0x80898360
 
-LibTom/Crypt/sha1.c:
+LibTom/Crypt/src/hashes/sha1.c:
 	.text       start:0x8055EE7C end:0x8055F884
+	.rodata     start:0x805BAA58 end:0x805BAAC0
+	.sdata      start:0x80898360 end:0x80898368
 
-LibTom/Crypt/sha256.c:
+LibTom/Crypt/src/hashes/sha2/sha256.c:
 	.text       start:0x8055F884 end:0x80561BB8
+	.rodata     start:0x805BAAC0 end:0x805BAB28
+	.sdata      start:0x80898368 end:0x80898370
 
-LibTom/Crypt/tiger.c:
+LibTom/Crypt/src/hashes/tiger.c:
 	.text       start:0x80561BB8 end:0x80562658
+	.rodata     start:0x805BAB28 end:0x805BCB90
+	.sdata      start:0x80898370 end:0x80898378
 
-LibTom/Crypt/hmac_done.c:
+LibTom/Crypt/src/mac/hmac/hmac_done.c:
 	.text       start:0x80562658 end:0x8056293C
 
-LibTom/Crypt/hmac_init.c:
+LibTom/Crypt/src/mac/hmac/hmac_init.c:
 	.text       start:0x8056293C end:0x80562C04
 
-LibTom/Crypt/hmac_process.c:
+LibTom/Crypt/src/mac/hmac/hmac_process.c:
 	.text       start:0x80562C04 end:0x80562C84
 
-LibTom/Crypt/ltm_desc.c:
+LibTom/Crypt/src/math/ltm_desc.c:
 	.text       start:0x80562C84 end:0x80563354
+	.rodata     start:0x805BCB90 end:0x805BCC60
+	.data       start:0x806102A0 end:0x806102B0
 
-LibTom/Crypt/multi.c:
+LibTom/Crypt/src/math/multi.c:
 	.text       start:0x80563354 end:0x80563538
 
-LibTom/Crypt/rand_prime.c:
+LibTom/Crypt/src/math/rand_prime.c:
 	.text       start:0x80563538 end:0x805636D0
 
-LibTom/Crypt/crypt_cipher_is_valid.c:
+LibTom/Crypt/src/misc/crypt/crypt_cipher_is_valid.c:
 	.text       start:0x805636D0 end:0x80563708
 
-LibTom/Crypt/crypt_find_cipher_id.c:
+LibTom/Crypt/src/misc/crypt/crypt_find_cipher_id.c:
 	.text       start:0x80563708 end:0x80563760
 
-LibTom/Crypt/crypt_find_hash.c:
+LibTom/Crypt/src/misc/crypt/crypt_find_hash.c:
 	.text       start:0x80563760 end:0x805637DC
 
-LibTom/Crypt/crypt_find_prng.c:
+LibTom/Crypt/src/misc/crypt/crypt_find_prng.c:
 	.text       start:0x805637DC end:0x80563858
 
-LibTom/Crypt/crypt_hash_is_valid.c:
+LibTom/Crypt/src/misc/crypt/crypt_hash_is_valid.c:
 	.text       start:0x80563858 end:0x80563890
 
-LibTom/Crypt/crypt_prng_is_valid.c:
+LibTom/Crypt/src/misc/crypt/crypt_prng_is_valid.c:
 	.text       start:0x80563890 end:0x805638C8
 
-LibTom/Crypt/crypt_register_cipher.c:
+LibTom/Crypt/src/misc/crypt/crypt_register_cipher.c:
 	.text       start:0x805638C8 end:0x805639FC
 
-LibTom/Crypt/crypt_register_hash.c:
+LibTom/Crypt/src/misc/crypt/crypt_register_hash.c:
 	.text       start:0x805639FC end:0x80563AC4
 
-LibTom/Crypt/crypt_register_prng.c:
+LibTom/Crypt/src/misc/crypt/crypt_register_prng.c:
 	.text       start:0x80563AC4 end:0x80563B8C
 
-LibTom/Crypt/error_to_string.c:
+LibTom/Crypt/src/misc/error_to_string.c:
 	.text       start:0x80563B8C end:0x80563BBC
+	.data       start:0x806102B0 end:0x806105C0
 
-LibTom/Crypt/zeromem.c:
+LibTom/Crypt/src/misc/zeromem.c:
 	.text       start:0x80563BBC end:0x80563C18
 
-LibTom/Crypt/cbc_decrypt.c:
+LibTom/Crypt/src/modes/cbc/cbc_decrypt.c:
 	.text       start:0x80563C18 end:0x80563D70
 
-LibTom/Crypt/cbc_encrypt.c:
+LibTom/Crypt/src/modes/cbc/cbc_encrypt.c:
 	.text       start:0x80563D70 end:0x80563EDC
 
-LibTom/Crypt/cbc_setiv.c:
+LibTom/Crypt/src/modes/cbc/cbc_setiv.c:
 	.text       start:0x80563EDC end:0x80563F28
 
-LibTom/Crypt/cbc_start.c:
+LibTom/Crypt/src/modes/cbc/cbc_start.c:
 	.text       start:0x80563F28 end:0x80563FF0
 
-LibTom/Crypt/ctr_done.c:
+LibTom/Crypt/src/modes/ctr/ctr_done.c:
 	.text       start:0x80563FF0 end:0x80564054
 
-LibTom/Crypt/ctr_encrypt.c:
+LibTom/Crypt/src/modes/ctr/ctr_encrypt.c:
 	.text       start:0x80564054 end:0x8056423C
 
-LibTom/Crypt/ctr_start.c:
+LibTom/Crypt/src/modes/ctr/ctr_start.c:
 	.text       start:0x8056423C end:0x8056433C
 
-LibTom/Crypt/der_decode_bit_string.c:
+LibTom/Crypt/src/pk/asn1/der/bit/der_decode_bit_string.c:
 	.text       start:0x8056433C end:0x805644F4
 
-LibTom/Crypt/der_encode_bit_string.c:
+LibTom/Crypt/src/pk/asn1/der/bit/der_encode_bit_string.c:
 	.text       start:0x805644F4 end:0x80564670
 
-LibTom/Crypt/der_length_bit_string.c:
+LibTom/Crypt/src/pk/asn1/der/bit/der_length_bit_string.c:
 	.text       start:0x80564670 end:0x805646DC
 
-LibTom/Crypt/der_decode_choice.c:
+LibTom/Crypt/src/pk/asn1/der/choice/der_decode_choice.c:
 	.text       start:0x805646DC end:0x80564B44
+	.data       start:0x806105C0 end:0x806105F8
 
-LibTom/Crypt/der_decode_ia5_string.c:
+LibTom/Crypt/src/pk/asn1/der/ia5/der_decode_ia5_string.c:
 	.text       start:0x80564B44 end:0x80564CFC
 
-LibTom/Crypt/der_encode_ia5_string.c:
+LibTom/Crypt/src/pk/asn1/der/ia5/der_encode_ia5_string.c:
 	.text       start:0x80564CFC end:0x80564E34
 
-LibTom/Crypt/der_length_ia5_string.c:
+LibTom/Crypt/src/pk/asn1/der/ia5/der_length_ia5_string.c:
 	.text       start:0x80564E34 end:0x80564FA4
+	.rodata     start:0x805BCC60 end:0x805BCF90
 
-LibTom/Crypt/der_decode_integer.c:
+LibTom/Crypt/src/pk/asn1/der/integer/der_decode_integer.c:
 	.text       start:0x80564FA4 end:0x80565218
 
-LibTom/Crypt/der_encode_integer.c:
+LibTom/Crypt/src/pk/asn1/der/integer/der_encode_integer.c:
 	.text       start:0x80565218 end:0x80565528
 
-LibTom/Crypt/der_length_integer.c:
+LibTom/Crypt/src/pk/asn1/der/integer/der_length_integer.c:
 	.text       start:0x80565528 end:0x80565648
 
-LibTom/Crypt/der_decode_object_identifier.c:
+LibTom/Crypt/src/pk/asn1/der/object_identifier/der_decode_object_identifier.c:
 	.text       start:0x80565648 end:0x80565814
 
-LibTom/Crypt/der_encode_object_identifier.c:
+LibTom/Crypt/src/pk/asn1/der/object_identifier/der_encode_object_identifier.c:
 	.text       start:0x80565814 end:0x80565A28
 
-LibTom/Crypt/der_length_object_identifier.c:
+LibTom/Crypt/src/pk/asn1/der/object_identifier/der_length_object_identifier.c:
 	.text       start:0x80565A28 end:0x80565B50
 
-LibTom/Crypt/der_decode_octet_string.c:
+LibTom/Crypt/src/pk/asn1/der/octet/der_decode_octet_string.c:
 	.text       start:0x80565B50 end:0x80565D64
 
-LibTom/Crypt/der_encode_octet_string.c:
+LibTom/Crypt/src/pk/asn1/der/octet/der_encode_octet_string.c:
 	.text       start:0x80565D64 end:0x80565F48
 
-LibTom/Crypt/der_length_octet_string.c:
+LibTom/Crypt/src/pk/asn1/der/octet/der_length_octet_string.c:
 	.text       start:0x80565F48 end:0x80565FB0
 
-LibTom/Crypt/der_decode_printable_string.c:
+LibTom/Crypt/src/pk/asn1/der/printable_string/der_decode_printable_string.c:
 	.text       start:0x80565FB0 end:0x80566168
 
-LibTom/Crypt/der_encode_printable_string.c:
+LibTom/Crypt/src/pk/asn1/der/printable_string/der_encode_printable_string.c:
 	.text       start:0x80566168 end:0x805662A0
 
-LibTom/Crypt/der_length_printable_string.c:
+LibTom/Crypt/src/pk/asn1/der/printable_string/der_length_printable_string.c:
 	.text       start:0x805662A0 end:0x80566410
+	.rodata     start:0x805BCF90 end:0x805BD1E0
 
-LibTom/Crypt/der_decode_sequence_ex.c:
+LibTom/Crypt/src/pk/asn1/der/sequence/der_decode_sequence_ex.c:
 	.text       start:0x80566410 end:0x80566A08
+	.data       start:0x806105F8 end:0x80610630
 
-LibTom/Crypt/der_decode_sequence_multi.c:
+LibTom/Crypt/src/pk/asn1/der/sequence/der_decode_sequence_multi.c:
 	.text       start:0x80566A08 end:0x80566BE0
 
-LibTom/Crypt/der_encode_sequence_ex.c:
+LibTom/Crypt/src/pk/asn1/der/sequence/der_encode_sequence_ex.c:
 	.text       start:0x80566BE0 end:0x80567224
+	.data       start:0x80610630 end:0x806106A0
 
-LibTom/Crypt/der_encode_sequence_multi.c:
+LibTom/Crypt/src/pk/asn1/der/sequence/der_encode_sequence_multi.c:
 	.text       start:0x80567224 end:0x80567414
 
-LibTom/Crypt/der_length_sequence.c:
+LibTom/Crypt/src/pk/asn1/der/sequence/der_length_sequence.c:
 	.text       start:0x80567414 end:0x8056760C
+	.data       start:0x806106A0 end:0x806106D8
 
-LibTom/Crypt/der_encode_set.c:
+LibTom/Crypt/src/pk/asn1/der/set/der_encode_set.c:
 	.text       start:0x8056760C end:0x80567A74
+	.data       start:0x806106D8 end:0x80610710
 
-LibTom/Crypt/der_encode_setof.c:
+LibTom/Crypt/src/pk/asn1/der/set/der_encode_setof.c:
 	.text       start:0x80567A74 end:0x80567DE4
 
-LibTom/Crypt/der_decode_short_integer.c:
+LibTom/Crypt/src/pk/asn1/der/short_integer/der_decode_short_integer.c:
 	.text       start:0x80567DE4 end:0x80567ED4
 
-LibTom/Crypt/der_encode_short_integer.c:
+LibTom/Crypt/src/pk/asn1/der/short_integer/der_encode_short_integer.c:
 	.text       start:0x80567ED4 end:0x805680C0
 
-LibTom/Crypt/der_length_short_integer.c:
+LibTom/Crypt/src/pk/asn1/der/short_integer/der_length_short_integer.c:
 	.text       start:0x805680C0 end:0x8056811C
 
-LibTom/Crypt/der_decode_utctime.c:
+LibTom/Crypt/src/pk/asn1/der/utctime/der_decode_utctime.c:
 	.text       start:0x8056811C end:0x80568498
+	.data       start:0x80610710 end:0x80610738
 
-LibTom/Crypt/der_encode_utctime.c:
+LibTom/Crypt/src/pk/asn1/der/utctime/der_encode_utctime.c:
 	.text       start:0x80568498 end:0x80568878
+	.data       start:0x80610738 end:0x80610748
+	.sdata      start:0x80898378 end:0x80898380
 
-LibTom/Crypt/der_length_utctime.c:
+LibTom/Crypt/src/pk/ecc/ecc.c:
+	.rodata     start:0x805BD1E0 end:0x805BD288
+	.data       start:0x80610748 end:0x80610CB0
+	.sdata      start:0x80898380 end:0x808983A8
+
+LibTom/Crypt/src/pk/asn1/der/utctime/der_length_utctime.c:
 	.text       start:0x80568878 end:0x805688AC
 
-LibTom/Crypt/ecc_export.c:
+LibTom/Crypt/src/pk/ecc/ecc_export.c:
 	.text       start:0x805688AC end:0x80568A20
 
-LibTom/Crypt/ecc_free.c:
+LibTom/Crypt/src/pk/ecc/ecc_free.c:
 	.text       start:0x80568A20 end:0x80568A40
 
-LibTom/Crypt/ecc_import.c:
+LibTom/Crypt/src/pk/ecc/ecc_import.c:
 	.text       start:0x80568A40 end:0x80568F84
 
-LibTom/Crypt/ecc_make_key.c:
+LibTom/Crypt/src/pk/ecc/ecc_make_key.c:
 	.text       start:0x80568F84 end:0x80569218
 
-LibTom/Crypt/ecc_shared_secret.c:
+LibTom/Crypt/src/pk/ecc/ecc_shared_secret.c:
 	.text       start:0x80569218 end:0x805693DC
 
-LibTom/Crypt/ltc_ecc_is_valid_idx.c:
+LibTom/Crypt/src/pk/ecc/ltc_ecc_is_valid_idx.c:
 	.text       start:0x805693DC end:0x80569420
 
-LibTom/Crypt/ltc_ecc_map.c:
+LibTom/Crypt/src/pk/ecc/ltc_ecc_map.c:
 	.text       start:0x80569420 end:0x80569620
 
-LibTom/Crypt/ltc_ecc_mulmod.c:
+LibTom/Crypt/src/pk/ecc/ltc_ecc_mulmod.c:
 	.text       start:0x80569620 end:0x80569C60
 
-LibTom/Crypt/ltc_ecc_points.c:
+LibTom/Crypt/src/pk/ecc/ltc_ecc_points.c:
 	.text       start:0x80569C60 end:0x80569D20
 
-LibTom/Crypt/ltc_ecc_projective_add_point.c:
+LibTom/Crypt/src/pk/ecc/ltc_ecc_projective_add_point.c:
 	.text       start:0x80569D20 end:0x8056A88C
 
-LibTom/Crypt/ltc_ecc_projective_dbl_point.c:
+LibTom/Crypt/src/pk/ecc/ltc_ecc_projective_dbl_point.c:
 	.text       start:0x8056A88C end:0x8056B070
 
-LibTom/Crypt/pkcs_1_mgf1.c:
+LibTom/Crypt/src/pk/pkcs1/pkcs_1_mgf1.c:
 	.text       start:0x8056B070 end:0x8056B228
 
-LibTom/Crypt/pkcs_1_oaep_decode.c:
+LibTom/Crypt/src/pk/pkcs1/pkcs_1_oaep_decode.c:
 	.text       start:0x8056B228 end:0x8056B71C
 
-LibTom/Crypt/pkcs_1_pss_decode.c:
+LibTom/Crypt/src/pk/pkcs1/pkcs_1_pss_decode.c:
 	.text       start:0x8056B71C end:0x8056BB64
 
-LibTom/Crypt/rsa_decrypt_key.c:
+LibTom/Crypt/src/pk/rsa/rsa_decrypt_key.c:
 	.text       start:0x8056BB64 end:0x8056BCA4
 
-LibTom/Crypt/rsa_exptmod.c:
+LibTom/Crypt/src/pk/rsa/rsa_exptmod.c:
 	.text       start:0x8056BCA4 end:0x8056BF70
 
-LibTom/Crypt/rsa_free.c:
+LibTom/Crypt/src/pk/rsa/rsa_free.c:
 	.text       start:0x8056BF70 end:0x8056BFC0
 
-LibTom/Crypt/rsa_import.c:
+LibTom/Crypt/src/pk/rsa/rsa_import.c:
 	.text       start:0x8056BFC0 end:0x8056C398
 
-LibTom/Crypt/rsa_make_key.c:
+LibTom/Crypt/src/pk/rsa/rsa_make_key.c:
 	.text       start:0x8056C398 end:0x8056C7D8
 
-LibTom/Crypt/rsa_verify_hash.c:
+LibTom/Crypt/src/pk/rsa/rsa_verify_hash.c:
 	.text       start:0x8056C7D8 end:0x8056C910
 
-LibTom/Crypt/yarrow.c:
+LibTom/Crypt/src/prngs/yarrow.c:
 	.text       start:0x8056C910 end:0x8056CCB0
+	.rodata     start:0x805BD288 end:0x805BD2B0
+	.sdata      start:0x808983A8 end:0x808983B0
+
+LibTom/Math/bncore.c:
+	.sdata      start:0x808983B0 end:0x808983C0
+
+LibTom/Math/bn_mp_radix_smap.c:
+	.data       start:0x80610CB0 end:0x80610CF8
+	.sdata      start:0x808983C0 end:0x808983C8
+
+LibTom/Math/bn_prime_tab.c:
+	.rodata     start:0x805BD2B0 end:0x805BD6B0
 
 LibTom/Math/bn_mp_init.c:
 	.text       start:0x8056CCB0 end:0x8056CDE0
