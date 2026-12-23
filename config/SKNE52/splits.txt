@@ -3954,13 +3954,15 @@ BaseUtils/BUL/wii/BULWii.cpp:
 	.rodata     start:0x8059ADB0 end:0x8059AF78
 	.data       start:0x8060EB40 end:0x8060EB78
 
-BaseUtils/BUCompress.cpp:
+BaseUtils/Compression/BUCompress.cpp:
 	.text       start:0x804E5C6C end:0x804E5DC8
+	.rodata     start:0x8059AF78 end:0x8059AF88
 
-BaseUtils/BUDecompress.cpp:
+BaseUtils/Compression/BUDecompress.cpp:
 	.text       start:0x804E5DC8 end:0x804E6264
+	.rodata     start:0x8059AF88 end:0x8059AF98
 
-BaseUtils/BUDynBoundingVolumeTree.cpp:
+BaseUtils/Containers/BUDynBoundingVolumeTree.cpp:
 	.text       start:0x804E6264 end:0x804E6830
 	.ctors      start:0x80585768 end:0x8058576C
 
@@ -3969,7 +3971,7 @@ BaseUtils/BUThread.cpp:
 	.sdata      start:0x80897EE0 end:0x80897EE8
 	.sbss       start:0x808995A0 end:0x808995A8
 
-BaseUtils/BUHostFile_wii.cpp:
+BaseUtils/Debug/wii/BUHostFile_wii.cpp:
 	.text       start:0x804E68F0 end:0x804E6D0C
 
 BaseUtils/Math/BUBezier.cpp:
@@ -3983,7 +3985,7 @@ BaseUtils/Math/BUQuaternion.cpp:
 	.text       start:0x804E717C end:0x804E7358
 	.sdata2     start:0x8089D150 end:0x8089D168
 
-BaseUtils/BUThreadDataMgr.cpp:
+BaseUtils/Multithread/BUThreadDataMgr.cpp:
 	.text       start:0x804E7358 end:0x804E739C
 
 BaseUtils/Math/BUMath.cpp:
@@ -4002,7 +4004,7 @@ BaseUtils/Stream/BUStream.cpp:
 	.data       start:0x8060EB88 end:0x8060EBB0
 	.sbss       start:0x808995B0 end:0x808995B8
 
-BaseUtils/BUFileStream_wii.cpp:
+BaseUtils/Stream/wii/BUFileStream_wii.cpp:
 	.text       start:0x804EBF50 end:0x804ED0AC
 
 BaseUtils/wii/BUThread_wii.cpp:
@@ -4012,7 +4014,7 @@ BaseUtils/wii/BUThread_wii.cpp:
 BaseUtils/Debug/BULog.cpp:
 	.sbss       start:0x808995C8 end:0x808995D0
 
-BaseUtils/BUPerlinNoise.cpp:
+BaseUtils/Noise/BUPerlinNoise.cpp:
 	.text       start:0x804ED200 end:0x804ED378
 
 BaseUtils/Compression/Zlib/inffast.c:

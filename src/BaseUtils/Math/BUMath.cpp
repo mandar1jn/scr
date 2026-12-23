@@ -1,3 +1,3 @@
-#include "Math/BUMath.h"
+#include "BUMath.h"
 
 int BURand() {}

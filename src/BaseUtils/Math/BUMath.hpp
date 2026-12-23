@@ -1,6 +1,5 @@
 #pragma once
-
-int BURand();
+#include "BUMath.h"
 
 template <typename T>
 T BUMin(T val) {}

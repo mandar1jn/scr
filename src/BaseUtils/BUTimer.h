@@ -20,12 +20,12 @@ class BUTimerInit {
 
 class BUTimer : public BUTimerImp {
   public:
-    BUTimer(bool) {}
-    void Start() {}
-    void Stop() {}
-    void Reset() {}
-    float GetTime() {}
-    float TimeFromHiResTime(unsigned long long) {}
+    BUTimer(bool);
+    void Start();
+    void Stop();
+    void Reset();
+    float GetTime();
+    float TimeFromHiResTime(unsigned long long);
 
   private:
     unsigned long long mui64Elapsed;
