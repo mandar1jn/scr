@@ -14,559 +14,562 @@ Sections:
 	.sdata2     type:rodata align:32
 	.sbss2      type:bss align:32
 
-Game/GE/GEEmbeddedPak_wii.cpp:
+Engine/wii/GEEmbeddedPak_wii.cpp:
 	wii_embedded start:0x80610F80 end:0x806D1788
 
-Game/API/APIBaseObject.cpp:
+Engine/API/APIBaseObject.cpp:
 	.text       start:0x8001ADE0 end:0x8001B800
 	.rodata     start:0x805857C0 end:0x80585820
 	.data       start:0x805C0AA0 end:0x805C0AD4
 
-Game/GE/GEEngineMgr.cpp:
+Engine/GEEngineMgr.cpp:
 	.text       start:0x8001B800 end:0x80020850
 	.ctors      start:0x80585504 end:0x80585508
 	.rodata     start:0x80585820 end:0x80585B68
 
-Game/AN/ANMaterialAnim.cpp:
+Engine/Animation/ANMaterialAnim.cpp:
 	.text       start:0x80020850 end:0x800221D0
 	.ctors      start:0x80585508 end:0x8058550C
 
-Game/AN/ANAnimationKFAdd.cpp:
+Engine/Animation/ANAnimationKFAdd.cpp:
 	.text       start:0x800221D0 end:0x80022B40
 	.ctors      start:0x8058550C end:0x80585510
 
-Game/AN/ANAnimationTransition.cpp:
+Engine/Animation/ANAnimationTransition.cpp:
 	.text       start:0x80022B40 end:0x80024130
 	.ctors      start:0x80585510 end:0x80585514
 
-Game/AN/ANAnimationMgr.cpp:
+Engine/Animation/ANAnimationMgr.cpp:
 	.text       start:0x80024130 end:0x80026730
 	.ctors      start:0x80585514 end:0x80585518
 	.rodata     start:0x80585B68 end:0x80585C18
 
-Game/AN/ANAnimationKF.cpp:
+Engine/Animation/ANAnimationKF.cpp:
 	.text       start:0x80026730 end:0x80028E20
 	.ctors      start:0x80585518 end:0x8058551C
 
-Game/AN/ANAnimationTree.cpp:
+Engine/Animation/ANAnimationTree.cpp:
 	.text       start:0x80028E20 end:0x80029AC0
 	.ctors      start:0x8058551C end:0x80585520
 
-Game/AN/ANAnimSlot.cpp:
+Engine/Animation/ANAnimSlot.cpp:
 	.text       start:0x80029AC0 end:0x80029EE0
 	.rodata     start:0x80585C18 end:0x80585C20
 
-Game/AN/ANAnimStatic.cpp:
+Engine/Animation/ANAnimStatic.cpp:
 	.text       start:0x80029EE0 end:0x8002A190
 	.rodata     start:0x80585C20 end:0x80585C28
 
-Game/AN/ANProcedural.cpp:
+Engine/Animation/ANProcedural.cpp:
 	.text       start:0x8002A190 end:0x8002BB70
 	.rodata     start:0x80585C28 end:0x80585C30
 
-Game/AN/ANProceduralAutoAdd.cpp:
+Engine/Animation/ANProceduralAutoAdd.cpp:
 	.text       start:0x8002BB70 end:0x8002CAB0
 
-Game/AN/ANProceduralBanking.cpp:
+Engine/Animation/ANProceduralBanking.cpp:
 	.text       start:0x8002CAB0 end:0x8002D8B0
 
-Game/AN/ANCamera.cpp:
+Engine/Animation/ANCamera.cpp:
 	.text       start:0x8002D8B0 end:0x8002DF20
 	.ctors      start:0x80585520 end:0x80585524
 
-Game/AN/ANConstraint.cpp:
+Engine/Animation/ANConstraint.cpp:
 	.text       start:0x8002DF20 end:0x8002FFA0
 
-Game/AN/ANProceduralIK.cpp:
+Engine/Animation/ANProceduralIK.cpp:
 	.text       start:0x8002FFA0 end:0x800308B0
 
-Game/AN/ANProceduralAutoAddInertia.cpp:
+Engine/Animation/ANProceduralAutoAddInertia.cpp:
 	.text       start:0x800308B0 end:0x800313C0
 
-Game/AN/ANProceduralBoneTrack.cpp:
+Engine/Animation/ANProceduralBoneTrack.cpp:
 	.text       start:0x800313C0 end:0x80031A00
 
-Game/AN/ANProceduralTransitionAdd.cpp:
+Engine/Animation/ANProceduralTransitionAdd.cpp:
 	.text       start:0x80031A00 end:0x80032810
 	.ctors      start:0x80585524 end:0x80585528
 
-Game/AN/ANProceduralInertia.cpp:
+Engine/Animation/ANProceduralInertia.cpp:
 	.text       start:0x80032810 end:0x80033AF0
 
-Game/AN/ANProceduralMultiBoneTrack.cpp:
+Engine/Animation/ANProceduralMultiBoneTrack.cpp:
 	.text       start:0x80033AF0 end:0x80034260
 
-Game/AN/ANProceduralTransitionBone.cpp:
+Engine/Animation/ANProceduralTransitionBone.cpp:
 	.text       start:0x80034260 end:0x80034AE0
 
-Game/AN/ANProceduralRBToAnim.cpp:
+Engine/Animation/ANProceduralRBToAnim.cpp:
 	.text       start:0x80034AE0 end:0x80034B00
 
-Game/AN/ANCutScene.cpp:
+Engine/Animation/ANCutScene.cpp:
 	.text       start:0x80034B00 end:0x80036F20
 	.ctors      start:0x80585528 end:0x8058552C
 
-Game/AN/ANProceduralTransitionAuto.cpp:
+Engine/Animation/ANProceduralTransitionAuto.cpp:
 	.text       start:0x80036F20 end:0x80037FE0
 
-Game/AN/ANProceduralUser.cpp:
+Engine/Animation/ANProceduralUser.cpp:
 	.text       start:0x80037FE0 end:0x800390B0
 
-Game/AN/ANCutsceneMgr.cpp:
+Engine/Animation/ANCutsceneMgr.cpp:
 	.text       start:0x800390B0 end:0x8003A9F0
 	.ctors      start:0x8058552C end:0x80585530
 
-Game/AN/ANCutSceneObject.cpp:
+Engine/Animation/ANCutSceneObject.cpp:
 	.text       start:0x8003A9F0 end:0x8003CDD0
 	.ctors      start:0x80585530 end:0x80585534
 
-Game/AN/ANProceduralPhoneme.cpp:
+Engine/Animation/ANProceduralPhoneme.cpp:
 	.text       start:0x8003CDD0 end:0x8003D6E0
 
-Game/AN/ANProceduralTransition.cpp:
+Engine/Animation/ANProceduralTransition.cpp:
 	.text       start:0x8003D6E0 end:0x8003DC80
 
-Game/AN/ANDebugStack.cpp:
+Engine/Animation/ANDebugStack.cpp:
 	.text       start:0x8003DC80 end:0x8003DD40
 
-Game/AN/ANJobs.cpp:
+Engine/Animation/ANJobs.cpp:
 	.text       start:0x8003DD40 end:0x8003DEE0
 
-Game/AN/ANCutSceneSoundtrack2.cpp:
+Engine/Animation/ANCutSceneSoundtrack2.cpp:
 	.text       start:0x8003DEE0 end:0x8003F430
 	.rodata     start:0x80585C30 end:0x80585CB8
 
-Game/AN/ANJobsBlend.cpp:
+Engine/Animation/ANJobsBlend.cpp:
 	.text       start:0x8003F430 end:0x800412A0
 
-Game/AN/ANAPIStack.cpp:
+Engine/Animation/ANAPIStack.cpp:
 	.text       start:0x800412A0 end:0x80041690
 
-Game/AN/ANJobsKF.cpp:
+Engine/Animation/ANJobsKF.cpp:
 	.text       start:0x80041690 end:0x80043780
 	.ctors      start:0x80585534 end:0x80585538
 
-Game/AN/ANNode.cpp:
+Engine/Animation/ANNode.cpp:
 	.text       start:0x80043780 end:0x80043C10
 	.rodata     start:0x80585CB8 end:0x80585CE0
 
-Game/AN/ANAnimationCue.cpp:
+Engine/Animation/ANAnimationCue.cpp:
 	.text       start:0x80043C10 end:0x80046BD0
 	.ctors      start:0x80585538 end:0x8058553C
 
-Game/AD/ADAudio2Mgr.cpp:
+Engine/Audio2/ADAudio2Mgr.cpp:
 	.text       start:0x80046BD0 end:0x8004C120
 	.ctors      start:0x8058553C end:0x80585540
 	.rodata     start:0x80585CE0 end:0x80585D90
 
-Game/AN/ANContext.cpp:
+Engine/Animation/ANContext.cpp:
 	.text       start:0x8004C120 end:0x8004C570
 
-Game/AN/ANBlender.cpp:
+Engine/Animation/ANBlender.cpp:
 	.text       start:0x8004C570 end:0x8004E660
 	.ctors      start:0x80585540 end:0x80585544
 
-Game/AN/ANUtils.cpp:
+Engine/Animation/ANUtils.cpp:
 	.text       start:0x8004E660 end:0x8004F230
 
-Game/AN/ANTree.cpp:
+Engine/Animation/ANTree.cpp:
 	.text       start:0x8004F230 end:0x80050210
 	.ctors      start:0x80585544 end:0x80585548
 
-Game/AD/ADAudioObject.cpp:
+Engine/Audio2/ADAudioObject.cpp:
 	.text       start:0x80050210 end:0x80053C30
 	.ctors      start:0x80585548 end:0x8058554C
 	.rodata     start:0x80585D90 end:0x80585DD0
 
-Game/AD/ADAudioOcclusionMgr.cpp:
+Engine/Audio2/ADAudioOcclusionMgr.cpp:
 	.text       start:0x80053C30 end:0x80055610
 
-Game/AN/ANValidation.cpp:
+Engine/Animation/ANValidation.cpp:
 	.text       start:0x80055610 end:0x800565F0
 
-Game/AN/ANBuffer.cpp:
+Engine/Animation/ANBuffer.cpp:
 	.text       start:0x800565F0 end:0x80057150
 
-Game/AD/ADWwiseFileReader.cpp:
+Engine/Audio2/ADWwiseFileReader.cpp:
 	.text       start:0x80057150 end:0x8005C740
 	.ctors      start:0x8058554C end:0x80585550
 	.rodata     start:0x80585DD0 end:0x80585ED0
 
-Game/AD/ADAudioWwise.cpp:
+Engine/Audio2/ADAudioWwise.cpp:
 	.text       start:0x8005C740 end:0x8005D1E0
 	.ctors      start:0x80585550 end:0x80585554
 
-Game/AD/ADAudioWwise_wii.cpp:
+Engine/Audio2/wii/ADAudioWwise_wii.cpp:
 	.text       start:0x8005D1E0 end:0x8005D280
 
-Game/AD/ADOcclusionMap.cpp:
+Engine/Audio2/ADOcclusionMap.cpp:
 	.text       start:0x8005D280 end:0x8005FD80
 	.ctors      start:0x80585554 end:0x80585558
 
-Game/DB/DBHUD.cpp:
+Engine/Debug/DBHUD.cpp:
 	.text       start:0x8005FD80 end:0x80060220
 
-Game/DB/DBMesh.cpp:
+Engine/Debug/DBMesh.cpp:
 	.text       start:0x80060220 end:0x800603D0
 
-Game/DB/DBLink.cpp:
+Engine/Debug/DBLink.cpp:
 	.text       start:0x800603D0 end:0x80062060
 
-Game/AD/ADAudioBankMgr.cpp:
+Engine/Audio2/ADAudioBankMgr.cpp:
 	.text       start:0x80062060 end:0x800672C0
 	.ctors      start:0x80585558 end:0x8058555C
 
-Game/AN/ANJobsMgr.cpp:
+Engine/Animation/ANJobsMgr.cpp:
 	.text       start:0x800672C0 end:0x800678D0
 
-Game/DB/DBToggles.cpp:
+Engine/Debug/DBToggles.cpp:
 	.text       start:0x800678D0 end:0x80068160
 
-Game/DB/DBVideoCapture.cpp:
+Engine/Debug/DBVideoCapture.cpp:
 	.text       start:0x80068160 end:0x800689F0
 
-Game/AD/ADAudioHandle.cpp:
+Engine/Audio2/ADAudioHandle.cpp:
 	.text       start:0x800689F0 end:0x800691D0
 	.ctors      start:0x8058555C end:0x80585560
 
-Game/GLAPI/GLAPI3dObj.cpp:
+Engine/GameLogic/GLAPI3dObj.cpp:
 	.text       start:0x800691D0 end:0x80075F70
 	.rodata     start:0x80586B78 end:0x80586BA0
 
-Game/GLAPI/GLAPIAudio2.cpp:
+Engine/GameLogic/GLAPIAudio2.cpp:
 	.text       start:0x80075F70 end:0x80078CF0
 	.ctors      start:0x80585560 end:0x80585564
 
-Game/GLAPI/GLAPICamera.cpp:
+Engine/GameLogic/GLAPICamera.cpp:
 	.text       start:0x80078CF0 end:0x8007E060
 
-Game/GLAPI/GLAPIBSpline.cpp:
+Engine/GameLogic/GLAPIBSpline.cpp:
 	.text       start:0x8007E060 end:0x8007F6A0
 
-Game/AD/ADAudioInput.cpp:
+Engine/Audio2/ADAudioInput.cpp:
 	.text       start:0x8007F6A0 end:0x8007FC00
 	.ctors      start:0x80585564 end:0x80585568
 
-Game/GLAPI/GLAPIDecal.cpp:
+Engine/GameLogic/GLAPIDecal.cpp:
 	.text       start:0x8007FC00 end:0x80080250
 
-Game/GLAPI/GLAPICity.cpp:
+Engine/GameLogic/GLAPICity.cpp:
 	.text       start:0x80080250 end:0x80080DE0
 
-Game/GLAPI/GLAPI3DS.cpp:
+Engine/GameLogic/GLAPI3DS.cpp:
 	.text       start:0x80080DE0 end:0x80081390
 	.data       start:0x805C1CC0 end:0x805C1CE0
 	.sdata2     start:0x80899C90 end:0x80899CA0
 
-Game/GLAPI/GLAPIEnvironment.cpp:
+Engine/GameLogic/GLAPIEnvironment.cpp:
 	.text       start:0x80081390 end:0x80082BA0
 
-Game/GLAPI/GLAPIComScore.cpp:
+Engine/GameLogic/GLAPIComScore.cpp:
 	.text       start:0x80082BA0 end:0x80083100
 
-Game/GLAPI/GLAPIGameObj.cpp:
+Engine/GameLogic/GLAPIGameObj.cpp:
 	.text       start:0x80083100 end:0x8008BC80
 
-Game/GLAPI/GLAPIGraph.cpp:
+Engine/GameLogic/GLAPIGraph.cpp:
 	.text       start:0x8008BC80 end:0x8008C390
 
-Game/GLAPI/GLAPIDurango.cpp:
+Engine/GameLogic/GLAPIDurango.cpp:
 	.text       start:0x8008C390 end:0x8008C620
 
-Game/GLAPI/GLAPIContent.cpp:
+Engine/GameLogic/GLAPIContent.cpp:
 	.text       start:0x8008C620 end:0x8008CA40
 
-Game/GLAPI/GLAPIAnimation.cpp:
+Engine/GameLogic/GLAPIAnimation.cpp:
 	.text       start:0x8008CA40 end:0x80090D50
 
-Game/GLAPI/GLAPIInstall.cpp:
+Engine/GameLogic/GLAPIInstall.cpp:
 	.text       start:0x80090D50 end:0x80090EC0
 	.rodata     start:0x80586C80 end:0x80586C90
 	.data       start:0x805C1DD0 end:0x805C1DF0
 	.sdata2     start:0x80899CF8 end:0x80899D00
 
-Game/GLAPI/GLAPICurve.cpp:
+Engine/GameLogic/GLAPICurve.cpp:
 	.text       start:0x80090EC0 end:0x80091420
 
-Game/GLAPI/GLAPILight.cpp:
+Engine/GameLogic/GLAPILight.cpp:
 	.text       start:0x80091420 end:0x80092C40
 
-Game/GLAPI/GLAPIGraphics.cpp:
+Engine/GameLogic/GLAPIGraphics.cpp:
 	.text       start:0x80092C40 end:0x80094FE0
 
-Game/GLAPI/GLAPIEmitter.cpp:
+Engine/GameLogic/GLAPIEmitter.cpp:
 	.text       start:0x80094FE0 end:0x80098180
 
-Game/GLAPI/GLAPIAudio.cpp:
+Engine/GameLogic/GLAPIAudio.cpp:
 	.text       start:0x80098180 end:0x80098D50
 
-Game/AN/ANAnimationHandler.cpp:
+Engine/Animation/ANAnimationHandler.cpp:
 	.text       start:0x80098D50 end:0x8009CB20
 	.ctors      start:0x80585568 end:0x8058556C
 
-Game/GLAPI/GLAPICutscene.cpp:
+Engine/GameLogic/GLAPICutscene.cpp:
 	.text       start:0x8009CB20 end:0x8009D8D0
 	.ctors      start:0x8058556C end:0x80585570
 
-Game/GLAPI/GLAPILogic.cpp:
+Engine/GameLogic/GLAPILogic.cpp:
 	.text       start:0x8009D8D0 end:0x800A09D0
+	.rodata     start:0x80586D08 end:0x80586D18
+	.data       start:0x805C2050 end:0x805C2070
+	.bss        start:0x806D22D0 end:0x806D23D0
 
-Game/GLAPI/GLAPIDataMining.cpp:
+Engine/GameLogic/GLAPIDataMining.cpp:
 	.text       start:0x800A09D0 end:0x800A0BD0
 
-Game/GLAPI/GLAPIHUD.cpp:
+Engine/GameLogic/GLAPIHUD.cpp:
 	.text       start:0x800A0BD0 end:0x800A9070
 
-Game/GLAPI/GLAPIMoodbox.cpp:
+Engine/GameLogic/GLAPIMoodbox.cpp:
 	.text       start:0x800A9070 end:0x800A91E0
 
-Game/GLAPI/GLAPIEngine.cpp:
+Engine/GameLogic/GLAPIEngine.cpp:
 	.text       start:0x800A91E0 end:0x800A9CE0
 
-Game/GLAPI/GLAPIMoveRecognition.cpp:
+Engine/GameLogic/GLAPIMoveRecognition.cpp:
 	.text       start:0x800A9CE0 end:0x800AA210
 
-Game/GLAPI/GLAPIOnline.cpp:
+Engine/GameLogic/GLAPIOnline.cpp:
 	.text       start:0x800AA210 end:0x800AA620
 
-Game/GLAPI/GLAPIDebug.cpp:
+Engine/GameLogic/GLAPIDebug.cpp:
 	.text       start:0x800AA620 end:0x800AD090
 	.ctors      start:0x80585570 end:0x80585574
 
-Game/GLAPI/GLAPIOrbis.cpp:
+Engine/GameLogic/GLAPIOrbis.cpp:
 	.text       start:0x800AD090 end:0x800AD2F0
 
-Game/GLAPI/GLAPISoftBody.cpp:
+Engine/GameLogic/GLAPISoftBody.cpp:
 	.text       start:0x800AD2F0 end:0x800AE8A0
 
-Game/GLAPI/GLAPIInput.cpp:
+Engine/GameLogic/GLAPIInput.cpp:
 	.text       start:0x800AE8A0 end:0x800B0AE0
 	.ctors      start:0x80585574 end:0x80585578
 
-Game/GLAPI/GLAPIPS3.cpp:
+Engine/GameLogic/GLAPIPS3.cpp:
 	.text       start:0x800B0AE0 end:0x800B0CB0
 
-Game/GLAPI/GLAPIMovie.cpp:
+Engine/GameLogic/GLAPIMovie.cpp:
 	.text       start:0x800B0CB0 end:0x800B1550
 
-Game/GLAPI/GLAPIString.cpp:
+Engine/GameLogic/GLAPIString.cpp:
 	.text       start:0x800B1550 end:0x800B2F80
 
-Game/GLAPI/GLAPIUtil.cpp:
+Engine/GameLogic/GLAPIUtil.cpp:
 	.text       start:0x800B2F80 end:0x800B3920
 
-Game/GL/GLVariable.cpp:
+Engine/GameLogic/GLVariable.cpp:
 	.text       start:0x800B3920 end:0x800B3B60
 	.ctors      start:0x80585578 end:0x8058557C
 
-Game/GLAPI/GLAPIReplica.cpp:
+Engine/GameLogic/GLAPIReplica.cpp:
 	.text       start:0x800B3B60 end:0x800B44E0
 
-Game/GLAPI/GLAPINavMesh.cpp:
+Engine/GameLogic/GLAPINavMesh.cpp:
 	.text       start:0x800B44E0 end:0x800B51B0
 
-Game/GLAPI/GLAPIWeb.cpp:
+Engine/GameLogic/GLAPIWeb.cpp:
 	.text       start:0x800B51B0 end:0x800B5FC0
 
-Game/GL/GLLogicInstance_common.cpp:
+Engine/GameLogic/GLLogicInstance_common.cpp:
 	.text       start:0x800B5FC0 end:0x800B60E0
 
-Game/GLAPI/GLAPIWii.cpp:
+Engine/GameLogic/GLAPIWii.cpp:
 	.text       start:0x800B60E0 end:0x800B64D0
 
-Game/GO/GO3dObj.cpp:
+Engine/GameObj/GO3dObj.cpp:
 	.text       start:0x800B64D0 end:0x800C3CA0
 	.ctors      start:0x8058557C end:0x80585580
 
-Game/GLAPI/GLAPIResource.cpp:
+Engine/GameLogic/GLAPIResource.cpp:
 	.text       start:0x800C3CA0 end:0x800C4FB0
 
-Game/GLAPI/GLAPINetwork.cpp:
+Engine/GameLogic/GLAPINetwork.cpp:
 	.text       start:0x800C4FB0 end:0x800C6D20
 
-Game/GLAPI/GLAPIWiiU.cpp:
+Engine/GameLogic/GLAPIWiiU.cpp:
 	.text       start:0x800C6D20 end:0x800C6F00
 	.data       start:0x805C2480 end:0x805C24A0
 	.sdata2     start:0x80899EA0 end:0x80899EA8
 
-Game/GO/GOGameObj.cpp:
+Engine/GameObj/GOGameObj.cpp:
 	.text       start:0x800C6F00 end:0x800CE730
 	.ctors      start:0x80585580 end:0x80585584
 
-Game/GL/GLLogicMgr_common.cpp:
+Engine/GameLogic/GLLogicMgr_common.cpp:
 	.text       start:0x800CE730 end:0x800D0160
 	.ctors      start:0x80585584 end:0x80585588
 
-Game/GO/GO3dObjShadow.cpp:
+Engine/GameObj/GO3dObjShadow.cpp:
 	.text       start:0x800D0160 end:0x800D0C10
 	.ctors      start:0x80585588 end:0x8058558C
 
-Game/GLAPI/GLAPIWindows.cpp:
+Engine/GameLogic/GLAPIWindows.cpp:
 	.text       start:0x800D0C10 end:0x800D10C0
 
-Game/GO/GOGameObjMgr.cpp:
+Engine/GameObj/GOGameObjMgr.cpp:
 	.text       start:0x800D10C0 end:0x800D9E60
 	.ctors      start:0x8058558C end:0x80585590
 
-Game/GLAPI/GLAPISaveGame.cpp:
+Engine/GameLogic/GLAPISaveGame.cpp:
 	.text       start:0x800D9E60 end:0x800DA4E0
 
-Game/GLAPI/GLAPIXBOX360.cpp:
+Engine/GameLogic/GLAPIXBOX360.cpp:
 	.text       start:0x800DA4E0 end:0x800DA7B0
 
-Game/GO/GOGraph.cpp:
+Engine/GameObj/GOGraph.cpp:
 	.text       start:0x800DA7B0 end:0x800DB9B0
 	.ctors      start:0x80585590 end:0x80585594
 
-Game/GO/GO3dObjSourceInfo.cpp:
+Engine/GameObj/GO3dObjSourceInfo.cpp:
 	.text       start:0x800DB9B0 end:0x800DC230
 	.ctors      start:0x80585594 end:0x80585598
 
-Game/GO/GOLight.cpp:
+Engine/GameObj/GOLight.cpp:
 	.text       start:0x800DC230 end:0x800DE0D0
 	.ctors      start:0x80585598 end:0x8058559C
 
-Game/GLAPI/GLAPIZone.cpp:
+Engine/GameLogic/GLAPIZone.cpp:
 	.text       start:0x800DE0D0 end:0x800DEAE0
 
-Game/GO/GOProcMesh.cpp:
+Engine/GameObj/GOProcMesh.cpp:
 	.text       start:0x800DEAE0 end:0x800E1820
 	.ctors      start:0x8058559C end:0x805855A0
 
-Game/GL/GLBaseAPI.cpp:
+Engine/GameLogic/GLBaseAPI.cpp:
 	.text       start:0x800E1820 end:0x800E19A0
 
-Game/GO/GOAutoDeactivationMgr.cpp:
+Engine/GameObj/GOAutoDeactivationMgr.cpp:
 	.text       start:0x800E19A0 end:0x800E2A10
 
-Game/GE/GEUpdateFrequencyData.cpp:
+Engine/GEUpdateFrequencyData.cpp:
 	.text       start:0x800E2A10 end:0x800E2D30
 
-Game/GO/GOSpline.cpp:
+Engine/GameObj/GOSpline.cpp:
 	.text       start:0x800E2D30 end:0x800E6320
 	.ctors      start:0x805855A0 end:0x805855A4
 
-Game/GO/GOGameObjMgr_ms.cpp:
+Engine/GameObj/GOGameObjMgr_ms.cpp:
 	.text       start:0x800E6320 end:0x800E6C10
 
-Game/GLAPI/GLAPIScript.cpp:
+Engine/GameLogic/GLAPIScript.cpp:
 	.text       start:0x800E6C10 end:0x800E7B90
 
-Game/GO/GOTimer.cpp:
+Engine/GameObj/GOTimer.cpp:
 	.text       start:0x800E7B90 end:0x800E81C0
 	.ctors      start:0x805855A4 end:0x805855A8
 
-Game/GLAPI/GLAPIPackage.cpp:
+Engine/GameLogic/GLAPIPackage.cpp:
 	.text       start:0x800E81C0 end:0x800E9200
 	.ctors      start:0x805855A8 end:0x805855AC
 
-Game/GO/GOZone.cpp:
+Engine/GameObj/GOZone.cpp:
 	.text       start:0x800E9200 end:0x800EB700
 	.ctors      start:0x805855AC end:0x805855B0
 
-Game/GLAPI/GLAPISkylanderPortal.cpp:
+Engine/GameLogic/GLAPISkylanderPortal.cpp:
 	.text       start:0x800EB700 end:0x800EBE50
 
-Game/GO/GO3dObjRLESkinning_wii.cpp:
+Engine/GameObj/GO3dObjRLESkinning_wii.cpp:
 	.text       start:0x800EBE50 end:0x800EC350
 
-Game/GR/GRLightGrid.cpp:
+Engine/Graphics/GRLightGrid.cpp:
 	.text       start:0x800EC350 end:0x800ECEE0
 
-Game/GLAPI/GLAPIPhysic.cpp:
+Engine/GameLogic/GLAPIPhysic.cpp:
 	.text       start:0x800ECEE0 end:0x800F7C30
 
-Game/GO/GO3dObj_wii.cpp:
+Engine/GameObj/GO3dObj_wii.cpp:
 	.text       start:0x800F7C30 end:0x80103310
 
-Game/GR/GRDelayedDeletion.cpp:
+Engine/Graphics/GRDelayedDeletion.cpp:
 	.text       start:0x80103310 end:0x801033E0
 
-Game/GR/GRLightGridsMgr.cpp:
+Engine/Graphics/GRLightGridsMgr.cpp:
 	.text       start:0x801033E0 end:0x801036F0
 
-Game/GO/GOCamera_wii.cpp:
+Engine/GameObj/GOCamera_wii.cpp:
 	.text       start:0x801036F0 end:0x80103D80
 
-Game/GR/GRLightsMgr.cpp:
+Engine/Graphics/GRLightsMgr.cpp:
 	.text       start:0x80103D80 end:0x80105E00
 
-Game/GO/GOEmitter_wii.cpp:
+Engine/GameObj/GOEmitter_wii.cpp:
 	.text       start:0x80105E00 end:0x80109C10
 
-Game/GLAPI/GLAPIProcMesh.cpp:
+Engine/GameLogic/GLAPIProcMesh.cpp:
 	.text       start:0x80109C10 end:0x8010A330
 
-Game/GR/GRMaterialAnimation.cpp:
+Engine/Graphics/GRMaterialAnimation.cpp:
 	.text       start:0x8010A330 end:0x8010ADE0
 	.ctors      start:0x805855B0 end:0x805855B4
 
-Game/GR/GRDynMesh.cpp:
+Engine/Graphics/GRDynMesh.cpp:
 	.text       start:0x8010ADE0 end:0x8010B520
 	.ctors      start:0x805855B4 end:0x805855B8
 
-Game/GO/GOProcMesh_wii.cpp:
+Engine/GameObj/GOProcMesh_wii.cpp:
 	.text       start:0x8010B520 end:0x8010C5E0
 
-Game/GR/GRMaterial.cpp:
+Engine/Graphics/GRMaterial.cpp:
 	.text       start:0x8010C5E0 end:0x8010E550
 	.ctors      start:0x805855B8 end:0x805855BC
 
-Game/GR/GRTexture.cpp:
+Engine/Graphics/GRTexture.cpp:
 	.text       start:0x8010E550 end:0x8010EA50
 	.ctors      start:0x805855BC end:0x805855C0
 
-Game/GR/GROctree.cpp:
+Engine/Graphics/GROctree.cpp:
 	.text       start:0x8010EA50 end:0x80110FF0
 	.ctors      start:0x805855C0 end:0x805855C4
 
-Game/GO/GOEmitterBaseField.cpp:
+Engine/GameObj/GOEmitterBaseField.cpp:
 	.text       start:0x80110FF0 end:0x80111550
 
-Game/GO/GOCamera.cpp:
+Engine/GameObj/GOCamera.cpp:
 	.text       start:0x80111550 end:0x80111FD0
 	.ctors      start:0x805855C4 end:0x805855C8
 
-Game/GO/GOEmitterField_Drag.cpp:
+Engine/GameObj/GOEmitterField_Drag.cpp:
 	.text       start:0x80111FD0 end:0x80112470
 
-Game/GO/GOComponent.cpp:
+Engine/GameObj/GOComponent.cpp:
 	.text       start:0x80112470 end:0x80112740
 
-Game/GO/GOEmitterField_Fan.cpp:
+Engine/GameObj/GOEmitterField_Fan.cpp:
 	.text       start:0x80112740 end:0x80112BE0
 
-Game/GO/GOCopier.cpp:
+Engine/GameObj/GOCopier.cpp:
 	.text       start:0x80112BE0 end:0x80114410
 
-Game/GO/GOEmitterField_Gravity.cpp:
+Engine/GameObj/GOEmitterField_Gravity.cpp:
 	.text       start:0x80114410 end:0x80114860
 
-Game/GO/GOEmitter.cpp:
+Engine/GameObj/GOEmitter.cpp:
 	.text       start:0x80114860 end:0x8011C7E0
 	.ctors      start:0x805855C8 end:0x805855CC
 
-Game/GO/GOEmitterField_Radial.cpp:
+Engine/GameObj/GOEmitterField_Radial.cpp:
 	.text       start:0x8011C7E0 end:0x8011CC30
 
-Game/GO/GOEmitterUpdate.cpp:
+Engine/GameObj/GOEmitterUpdate.cpp:
 	.text       start:0x8011CC30 end:0x8011F560
 
-Game/GL/GLCriticalSection.cpp:
+Engine/GameLogic/GLCriticalSection.cpp:
 	.text       start:0x8011F560 end:0x8011FA00
 	.ctors      start:0x805855CC end:0x805855D0
 
-Game/GL/GLLogicInstance.cpp:
+Engine/GameLogic/GLLogicInstance.cpp:
 	.text       start:0x8011FA00 end:0x80123080
 	.ctors      start:0x805855D0 end:0x805855D4
 
-Game/GR/GRCamera_wii.cpp:
+Engine/Graphics/GRCamera_wii.cpp:
 	.text       start:0x80123080 end:0x80123280
 
-Game/GR/GRCamera.cpp:
+Engine/Graphics/GRCamera.cpp:
 	.text       start:0x80123280 end:0x801245C0
 
-Game/GL/GLLogicMgr.cpp:
+Engine/GameLogic/GLLogicMgr.cpp:
 	.text       start:0x801245C0 end:0x80127FE0
 	.ctors      start:0x805855D4 end:0x805855D8
 	.data       start:0x805C2BF8 end:0x805C32A0
@@ -574,939 +577,939 @@ Game/GL/GLLogicMgr.cpp:
 	.sbss       start:0x80898588 end:0x80898668
 	.sdata2     start:0x8089A2C0 end:0x8089A2C8
 
-Game/PF/PFProfileCounters.cpp:
+Engine/Profile/PFProfileCounters.cpp:
 	.data       start:0x805CD7F8 end:0x805D39A8
 	.sdata      start:0x80896758 end:0x80896788
 
-Game/PF/PFProfileTimers.cpp:
+Engine/Profile/PFProfileTimers.cpp:
 	.data       start:0x805D3E20 end:0x805D8C90
 	.sdata      start:0x808967C0 end:0x808967E0
 
-Game/GR/GRMainCamera_wii.cpp:
+Engine/Graphics/GRMainCamera_wii.cpp:
 	.text       start:0x80127FE0 end:0x80128310
 
-Game/GR/GRCameraFactory.cpp:
+Engine/Graphics/GRCameraFactory.cpp:
 	.text       start:0x80128310 end:0x80128390
 
-Game/GL/GLParamBlock.cpp:
+Engine/GameLogic/GLParamBlock.cpp:
 	.text       start:0x80128390 end:0x80129510
 	.ctors      start:0x805855D8 end:0x805855DC
 
-Game/GR/GRTextureCamera_wii.cpp:
+Engine/Graphics/GRTextureCamera_wii.cpp:
 	.text       start:0x80129510 end:0x80129D70
 
-Game/GR/GRCameraMgr.cpp:
+Engine/Graphics/GRCameraMgr.cpp:
 	.text       start:0x80129D70 end:0x8012B4B0
 
-Game/GL/GLParamBlockMgr.cpp:
+Engine/GameLogic/GLParamBlockMgr.cpp:
 	.text       start:0x8012B4B0 end:0x8012BD20
 
-Game/GR/GRHudCamera.cpp:
+Engine/Graphics/GRHudCamera.cpp:
 	.text       start:0x8012BD20 end:0x8012BDE0
 
-Game/GL/GLPostedMessage.cpp:
+Engine/GameLogic/GLPostedMessage.cpp:
 	.text       start:0x8012BDE0 end:0x8012CDB0
 	.ctors      start:0x805855DC end:0x805855E0
 
-Game/GR/GRClipCam.cpp:
+Engine/Graphics/GRClipCam.cpp:
 	.text       start:0x8012CDB0 end:0x8012EB20
 
-Game/GR/GRGraphicsMgr.cpp:
+Engine/Graphics/GRGraphicsMgr.cpp:
 	.text       start:0x8012EB20 end:0x80132480
 	.ctors      start:0x805855E0 end:0x805855E4
 
-Game/GR/GRClippingMgr_gen.cpp:
+Engine/Graphics/GRClippingMgr_gen.cpp:
 	.text       start:0x80132480 end:0x801327E0
 
-Game/GR/GRClipCamWorkData.cpp:
+Engine/Graphics/GRClipCamWorkData.cpp:
 	.text       start:0x801327E0 end:0x80132BD0
 
-Game/GR/GRClipTree_gen.cpp:
+Engine/Graphics/GRClipTree_gen.cpp:
 	.text       start:0x80132BD0 end:0x80134420
 
-Game/GO/GOEmitterField_Vortex.cpp:
+Engine/GameObj/GOEmitterField_Vortex.cpp:
 	.text       start:0x80134420 end:0x801348B0
 
-Game/GR/GRClipEntry.cpp:
+Engine/Graphics/GRClipEntry.cpp:
 	.text       start:0x801348B0 end:0x80135C00
 	.ctors      start:0x805855E4 end:0x805855E8
 
-Game/GR/GRClipOccluder.cpp:
+Engine/Graphics/GRClipOccluder.cpp:
 	.text       start:0x80135C00 end:0x80136700
 	.ctors      start:0x805855E8 end:0x805855EC
 
-Game/GR/GRClippingMgr.cpp:
+Engine/Graphics/GRClippingMgr.cpp:
 	.text       start:0x80136700 end:0x80139BE0
 
-Game/GR/GRClipTree.cpp:
+Engine/Graphics/GRClipTree.cpp:
 	.text       start:0x80139BE0 end:0x8013C6A0
 	.ctors      start:0x805855EC end:0x805855F0
 
-Game/GR/GRClipTreeNode.cpp:
+Engine/Graphics/GRClipTreeNode.cpp:
 	.text       start:0x8013C6A0 end:0x801439F0
 	.ctors      start:0x805855F0 end:0x805855F4
 
-Game/GR/GRDecalsMgr_wii.cpp:
+Engine/Graphics/GRDecalsMgr_wii.cpp:
 	.text       start:0x801439F0 end:0x80144740
 
-Game/GR/GRDecal.cpp:
+Engine/Graphics/GRDecal.cpp:
 	.text       start:0x80144740 end:0x801448C0
 
-Game/GR/GRReflectionMgr.cpp:
+Engine/Graphics/GRReflectionMgr.cpp:
 	.text       start:0x801448C0 end:0x80144D10
 
-Game/GR/GRFoliageMgr_wii.cpp:
+Engine/Graphics/GRFoliageMgr_wii.cpp:
 	.text       start:0x80144D10 end:0x80145390
 
-Game/GR/GRDecalsMgr.cpp:
+Engine/Graphics/GRDecalsMgr.cpp:
 	.text       start:0x80145390 end:0x80145EC0
 
-Game/GR/GRFoliage_wii.cpp:
+Engine/Graphics/GRFoliage_wii.cpp:
 	.text       start:0x80145EC0 end:0x801469D0
 
-Game/GR/GRMotionTrailMgr_wii.cpp:
+Engine/Graphics/GRMotionTrailMgr_wii.cpp:
 	.text       start:0x801469D0 end:0x80146A90
 
-Game/GR/GRFoliage.cpp:
+Engine/Graphics/GRFoliage.cpp:
 	.text       start:0x80146A90 end:0x80147120
 
-Game/GR/GRMotionTrail_wii.cpp:
+Engine/Graphics/GRMotionTrail_wii.cpp:
 	.text       start:0x80147120 end:0x80149220
 
-Game/GR/GRWeb.cpp:
+Engine/Graphics/GRWeb.cpp:
 	.text       start:0x80149220 end:0x8014A2A0
 
-Game/GR/GRReflectionMgr_wii.cpp:
+Engine/Graphics/GRReflectionMgr_wii.cpp:
 	.text       start:0x8014A2A0 end:0x8014A570
 
-Game/GR/GRProbeSet.cpp:
+Engine/Graphics/GRProbeSet.cpp:
 	.text       start:0x8014A570 end:0x8014AC70
 
-Game/GR/GRWebMgr.cpp:
+Engine/Graphics/GRWebMgr.cpp:
 	.text       start:0x8014AC70 end:0x8014B230
 
-Game/GR/GRWebMgr_wii.cpp:
+Engine/Graphics/GRWebMgr_wii.cpp:
 	.text       start:0x8014B230 end:0x8014B3C0
 
-Game/GR/GRImageCodecJpeg_wii.cpp:
+Engine/Graphics/GRImageCodecJpeg_wii.cpp:
 	.text       start:0x8014B3C0 end:0x8014B3C0
 
-Game/GR/GRProbeSetMgr.cpp:
+Engine/Graphics/GRProbeSetMgr.cpp:
 	.text       start:0x8014B3C0 end:0x8014B480
 
-Game/GR/GRFoliageMgr.cpp:
+Engine/Graphics/GRFoliageMgr.cpp:
 	.text       start:0x8014B480 end:0x8014C770
 
-Game/GR/GRWeb_wii.cpp:
+Engine/Graphics/GRWeb_wii.cpp:
 	.text       start:0x8014C770 end:0x8014D4E0
 
-Game/GR/GRProbeSetRequest.cpp:
+Engine/Graphics/GRProbeSetRequest.cpp:
 	.text       start:0x8014D4E0 end:0x8014D7F0
 	.ctors      start:0x805855F4 end:0x805855F8
 
-Game/GR/GRWebUtils.cpp:
+Engine/Graphics/GRWebUtils.cpp:
 	.text       start:0x8014D7F0 end:0x8014F0A0
 
-Game/GR/GRMotionTrail.cpp:
+Engine/Graphics/GRMotionTrail.cpp:
 	.text       start:0x8014F0A0 end:0x801504F0
 
-Game/GR/GR3dObjCachedShadowsMgr.cpp:
+Engine/Graphics/GR3dObjCachedShadowsMgr.cpp:
 	.text       start:0x801504F0 end:0x80150C50
 
-Game/GR/GRMotionTrailMgr.cpp:
+Engine/Graphics/GRMotionTrailMgr.cpp:
 	.text       start:0x80150C50 end:0x80151CF0
 
-Game/GR/GR3dObjShadowCasterInfos.cpp:
+Engine/Graphics/GR3dObjShadowCasterInfos.cpp:
 	.text       start:0x80151CF0 end:0x80152000
 	.ctors      start:0x805855F8 end:0x805855FC
 
-Game/GR/GRMotionTrailUpdate.cpp:
+Engine/Graphics/GRMotionTrailUpdate.cpp:
 	.text       start:0x80152000 end:0x801546B0
 
-Game/GR/GR3dObjShadowsMgr.cpp:
+Engine/Graphics/GR3dObjShadowsMgr.cpp:
 	.text       start:0x801546B0 end:0x80155B60
 
-Game/GR/GR3dObjShadowsMgr_wii.cpp:
+Engine/Graphics/GR3dObjShadowsMgr_wii.cpp:
 	.text       start:0x80155B60 end:0x80156CF0
 
-Game/GR/GRProjectedDecal.cpp:
+Engine/Graphics/GRProjectedDecal.cpp:
 	.text       start:0x80156CF0 end:0x80157270
 
-Game/GR/GRTexture_wii.cpp:
+Engine/Graphics/GRTexture_wii.cpp:
 	.text       start:0x80157270 end:0x80157F60
 
-Game/GR/GRTransparencyList_wii.cpp:
+Engine/Graphics/GRTransparencyList_wii.cpp:
 	.text       start:0x80157F60 end:0x80158830
 
-Game/GR/GRDynBufferMgr_wii.cpp:
+Engine/Graphics/GRDynBufferMgr_wii.cpp:
 	.text       start:0x80158830 end:0x80158BD0
 
-Game/GR/GRLightShadowsMgr.cpp:
+Engine/Graphics/GRLightShadowsMgr.cpp:
 	.text       start:0x80158BD0 end:0x80159210
 
-Game/GR/GRDynMesh_wii.cpp:
+Engine/Graphics/GRDynMesh_wii.cpp:
 	.text       start:0x80159210 end:0x80159350
 
-Game/GR/GRProjCachedShadowsMgr.cpp:
+Engine/Graphics/GRProjCachedShadowsMgr.cpp:
 	.text       start:0x80159350 end:0x80159D50
 
-Game/GR/GRGraphicsMgr_wii.cpp:
+Engine/Graphics/GRGraphicsMgr_wii.cpp:
 	.text       start:0x80159D50 end:0x80161190
 
-Game/GR/GRLightGridsMgr_wii.cpp:
+Engine/Graphics/GRLightGridsMgr_wii.cpp:
 	.text       start:0x80161190 end:0x80161C40
 
-Game/GR/GRProjShadowCache.cpp:
+Engine/Graphics/GRProjShadowCache.cpp:
 	.text       start:0x80161C40 end:0x80161F40
 
-Game/GR/GRLightGrid_wii.cpp:
+Engine/Graphics/GRLightGrid_wii.cpp:
 	.text       start:0x80161F40 end:0x80161FD0
 
-Game/GR/GRLightsMgr_wii.cpp:
+Engine/Graphics/GRLightsMgr_wii.cpp:
 	.text       start:0x80161FD0 end:0x80163C80
 
-Game/GR/GRMaterial_wii.cpp:
+Engine/Graphics/GRMaterial_wii.cpp:
 	.text       start:0x80163C80 end:0x8016DC50
 
-Game/GR/GROctree_wii.cpp:
+Engine/Graphics/GROctree_wii.cpp:
 	.text       start:0x8016DC50 end:0x80173F80
 
-Game/GR/GRProjShadowsMgr.cpp:
+Engine/Graphics/GRProjShadowsMgr.cpp:
 	.text       start:0x80173F80 end:0x80173FD0
 
-Game/GR/GRRenderStateMgr_wii.cpp:
+Engine/Graphics/GRRenderStateMgr_wii.cpp:
 	.text       start:0x80173FD0 end:0x801759A0
 
-Game/GR/GRLightShadowsMgr_wii.cpp:
+Engine/Graphics/GRLightShadowsMgr_wii.cpp:
 	.text       start:0x801759A0 end:0x801763F0
 
-Game/GR/GRRenderPostEffects_wii.cpp:
+Engine/Graphics/GRRenderPostEffects_wii.cpp:
 	.text       start:0x801763F0 end:0x80177120
 
-Game/HUD/HUD2DWindow.cpp:
+Engine/Hud/HUD2DWindow.cpp:
 	.text       start:0x80177120 end:0x80178030
 
-Game/GR/GRPostEffectBloomDoF_wii.cpp:
+Engine/Graphics/GRPostEffectBloomDoF_wii.cpp:
 	.text       start:0x80178030 end:0x80179890
 
-Game/HUD/HUD3DObj.cpp:
+Engine/Hud/HUD3DObj.cpp:
 	.text       start:0x80179890 end:0x8017A0E0
 
-Game/GR/GRProjShadowsMgr_wii.cpp:
+Engine/Graphics/GRProjShadowsMgr_wii.cpp:
 	.text       start:0x8017A0E0 end:0x8017CD30
 
-Game/IN/INInputMgr.cpp:
+Engine/Input/INInputMgr.cpp:
 	.text       start:0x8017CD30 end:0x8017D0E0
 
-Game/GR/GRPostEffectColorization_wii.cpp:
+Engine/Graphics/GRPostEffectColorization_wii.cpp:
 	.text       start:0x8017D0E0 end:0x8017E160
 
-Game/GR/GRPostEffectDistortion_wii.cpp:
+Engine/Graphics/GRPostEffectDistortion_wii.cpp:
 	.text       start:0x8017E160 end:0x8017E510
 
-Game/HUD/HUD3DWindow.cpp:
+Engine/Hud/HUD3DWindow.cpp:
 	.text       start:0x8017E510 end:0x8017F070
 
-Game/GR/GRPostEffectEdgeDetect_wii.cpp:
+Engine/Graphics/GRPostEffectEdgeDetect_wii.cpp:
 	.text       start:0x8017F070 end:0x8017FFA0
 
-Game/MM/MMAllocDataDebug.cpp:
+Engine/Memory/MMAllocDataDebug.cpp:
 	.text       start:0x8017FFA0 end:0x80180770
 
-Game/HUD/HUDMgr.cpp:
+Engine/Hud/HUDMgr.cpp:
 	.text       start:0x80180770 end:0x80185100
 	.ctors      start:0x805855FC end:0x80585600
 
-Game/MV/MVMovieSoundOutput_wii.cpp:
+Engine/Movie/MVMovieSoundOutput_wii.cpp:
 	.text       start:0x80185100 end:0x801852C0
 
-Game/GR/GRPostEffectGrain_wii.cpp:
+Engine/Graphics/GRPostEffectGrain_wii.cpp:
 	.text       start:0x801852C0 end:0x801860D0
 
-Game/IN/INInputMgr_wii.cpp:
+Engine/Input/INInputMgr_wii.cpp:
 	.text       start:0x801860D0 end:0x801875C0
 
-Game/MM/MMCrashDump.cpp:
+Engine/Memory/MMCrashDump.cpp:
 	.text       start:0x801875C0 end:0x8018BD40
 	.ctors      start:0x80585600 end:0x80585604
 
-Game/MV/MVMovieSound_wii.cpp:
+Engine/Movie/MVMovieSound_wii.cpp:
 	.text       start:0x8018BD40 end:0x8018BE30
 
-Game/HUD/HUD2DWindow_wii.cpp:
+Engine/Hud/HUD2DWindow_wii.cpp:
 	.text       start:0x8018BE30 end:0x8018DB90
 
-Game/GR/GRPostEffectHalo_wii.cpp:
+Engine/Graphics/GRPostEffectHalo_wii.cpp:
 	.text       start:0x8018DB90 end:0x8018EDC0
 
-Game/HUD/HUDRootWindow.cpp:
+Engine/Hud/HUDRootWindow.cpp:
 	.text       start:0x8018EDC0 end:0x8018F120
 
-Game/MV/MVMovie_wii.cpp:
+Engine/Movie/MVMovie_wii.cpp:
 	.text       start:0x8018F120 end:0x801902D0
 
-Game/HUD/HUD3DObj_wii.cpp:
+Engine/Hud/HUD3DObj_wii.cpp:
 	.text       start:0x801902D0 end:0x80190620
 
-Game/GR/GRPostEffectHeatHaze_wii.cpp:
+Engine/Graphics/GRPostEffectHeatHaze_wii.cpp:
 	.text       start:0x80190620 end:0x80191040
 
-Game/MT/MTJobGameObjUpdate.cpp:
+Engine/Multithread/MTJobGameObjUpdate.cpp:
 	.text       start:0x80191040 end:0x80191E70
 	.ctors      start:0x80585604 end:0x80585608
 
-Game/HUD/HUDTextWindow.cpp:
+Engine/Hud/HUDTextWindow.cpp:
 	.text       start:0x80191E70 end:0x80193A00
 
-Game/HUD/HUD3DWindow_wii.cpp:
+Engine/Hud/HUD3DWindow_wii.cpp:
 	.text       start:0x80193A00 end:0x80193FB0
 
-Game/GR/GRPostEffectMirror_wii.cpp:
+Engine/Graphics/GRPostEffectMirror_wii.cpp:
 	.text       start:0x80193FB0 end:0x801942D0
 
-Game/MT/MTJob.cpp:
+Engine/Multithread/MTJob.cpp:
 	.text       start:0x801942D0 end:0x80194390
 
-Game/HUD/HUDMgr_wii.cpp:
+Engine/Hud/HUDMgr_wii.cpp:
 	.text       start:0x80194390 end:0x801948E0
 
-Game/GR/GRPostEffectMotionBlur_wii.cpp:
+Engine/Graphics/GRPostEffectMotionBlur_wii.cpp:
 	.text       start:0x801948E0 end:0x801954B0
 
-Game/HUD/HudTxtMgr.cpp:
+Engine/Hud/HudTxtMgr.cpp:
 	.text       start:0x801954B0 end:0x801991D0
 
-Game/HUD/HUDRootWindow_wii.cpp:
+Engine/Hud/HUDRootWindow_wii.cpp:
 	.text       start:0x801991D0 end:0x801993F0
 
-Game/GR/GRPostEffectRadialBlur_wii.cpp:
+Engine/Graphics/GRPostEffectRadialBlur_wii.cpp:
 	.text       start:0x801993F0 end:0x8019A310
 
-Game/MT/MTJobCue.cpp:
+Engine/Multithread/MTJobCue.cpp:
 	.text       start:0x8019A310 end:0x8019A6A0
 
-Game/MM/MMMemoryMgrDebug.cpp:
+Engine/Memory/MMMemoryMgrDebug.cpp:
 	.text       start:0x8019A6A0 end:0x8019B770
 
-Game/HUD/HUDTextWindow_wii.cpp:
+Engine/Hud/HUDTextWindow_wii.cpp:
 	.text       start:0x8019B770 end:0x8019E460
 
-Game/HUD/HUDWindow.cpp:
+Engine/Hud/HUDWindow.cpp:
 	.text       start:0x8019E460 end:0x801A1930
 
-Game/LD/LDChunk.cpp:
+Engine/Loading/LDChunk.cpp:
 	.text       start:0x801A1930 end:0x801A2100
 
-Game/HUD/HudTxtMgr_wii.cpp:
+Engine/Hud/HudTxtMgr_wii.cpp:
 	.text       start:0x801A2100 end:0x801A43F0
 
-Game/MM/MMNodeDebug.cpp:
+Engine/Memory/MMNodeDebug.cpp:
 	.text       start:0x801A43F0 end:0x801A6F10
 
-Game/HUD/HUDWindow_wii.cpp:
+Engine/Hud/HUDWindow_wii.cpp:
 	.text       start:0x801A6F10 end:0x801A77A0
 
-Game/LD/LDLoader.cpp:
+Engine/Loading/LDLoader.cpp:
 	.text       start:0x801A77A0 end:0x801A78E0
 
-Game/MM/MMAlloc.cpp:
+Engine/Memory/MMAlloc.cpp:
 	.text       start:0x801A78E0 end:0x801A7950
 
-Game/PK/PKPackage.cpp:
+Engine/Package//PKPackage.cpp:
 	.text       start:0x801A7950 end:0x801AEEC0
 	.ctors      start:0x80585608 end:0x8058560C
 
-Game/MM/MMAllocType.cpp:
+Engine/Memory/MMAllocType.cpp:
 	.text       start:0x801AEEC0 end:0x801AEED0
 
-Game/PS/PSManifoldMgr.cpp:
+Engine/Physic/PSManifoldMgr.cpp:
 	.text       start:0x801AEED0 end:0x801B1C10
 	.ctors      start:0x8058560C end:0x80585610
 
-Game/MM/MMMemoryMgr_st.cpp:
+Engine/Memory/MMMemoryMgr_st.cpp:
 	.text       start:0x801B1C10 end:0x801B1DB0
 
-Game/PK/PKPackageMgr.cpp:
+Engine/Package//PKPackageMgr.cpp:
 	.text       start:0x801B1DB0 end:0x801B3D60
 	.ctors      start:0x80585610 end:0x80585614
 
-Game/MM/MMAlloc_wii.cpp:
+Engine/Memory/MMAlloc_wii.cpp:
 	.text       start:0x801B3D60 end:0x801B3FF0
 
-Game/PS/PSNarrowPhaseMgr.cpp:
+Engine/Physic/PSNarrowPhaseMgr.cpp:
 	.text       start:0x801B3FF0 end:0x801B4FF0
 
-Game/MM/MMMemoryMgr_wii.cpp:
+Engine/Memory/MMMemoryMgr_wii.cpp:
 	.text       start:0x801B4FF0 end:0x801B8920
 
-Game/MM/MMBuffer.cpp:
+Engine/Memory/MMBuffer.cpp:
 	.text       start:0x801B8920 end:0x801B8E20
 
 BitDemon/Misc/bdDeliveryManager.cpp:
 	.text       start:0x801B8E20 end:0x801B9D50
 
-Game/PF/PFProfileMgr_wii.cpp:
+Engine/Profile/PFProfileMgr_wii.cpp:
 	.text       start:0x801B9D50 end:0x801B9EC0
 	.ctors      start:0x80585614 end:0x80585618
 
-Game/PS/PSCollidable.cpp:
+Engine/Physic/PSCollidable.cpp:
 	.text       start:0x801B9EC0 end:0x801BA750
 
-Game/MM/MMDefragHeap.cpp:
+Engine/Memory/MMDefragHeap.cpp:
 	.text       start:0x801BA750 end:0x801BCF50
 
-Game/MT/MTThreadMgr.cpp:
+Engine/Multithread/MTThreadMgr.cpp:
 	.text       start:0x801BCF50 end:0x801BE2A0
 	.ctors      start:0x80585618 end:0x8058561C
 
-Game/MV/MVCriToWwise.cpp:
+Engine/Movie/MVCriToWwise.cpp:
 	.text       start:0x801BE2A0 end:0x801BF0D0
 	.ctors      start:0x8058561C end:0x80585620
 
-Game/SB/SBCloth.cpp:
+Engine/Physic/SoftBody/SBCloth.cpp:
 	.text       start:0x801BF0D0 end:0x801BFEE0
 
-Game/PS/PSCollisionWorld.cpp:
+Engine/Physic/PSCollisionWorld.cpp:
 	.text       start:0x801BFEE0 end:0x801C5920
 	.ctors      start:0x80585620 end:0x80585624
 
-Game/MM/MMDefragNode.cpp:
+Engine/Memory/MMDefragNode.cpp:
 	.text       start:0x801C5920 end:0x801C6000
 	.ctors      start:0x80585624 end:0x80585628
 
-Game/PK/PKPackage_st.cpp:
+Engine/Package//PKPackage_st.cpp:
 	.text       start:0x801C6000 end:0x801C6150
 
-Game/SB/SBMesh.cpp:
+Engine/Physic/SoftBody/SBMesh.cpp:
 	.text       start:0x801C6150 end:0x801CA230
 
-Game/NM/NMNavMeshMap.cpp:
+Engine/NavMesh/NMNavMeshMap.cpp:
 	.text       start:0x801CA230 end:0x801CC620
 
-Game/PS/PSColModel.cpp:
+Engine/Physic/PSColModel.cpp:
 	.text       start:0x801CC620 end:0x801CEC80
 
-Game/SB/SBRope.cpp:
+Engine/Physic/SoftBody/SBRope.cpp:
 	.text       start:0x801CEC80 end:0x801CEF80
 
-Game/PK/PKPackageMgr_wii.cpp:
+Engine/Package//PKPackageMgr_wii.cpp:
 	.text       start:0x801CEF80 end:0x801CF020
 
-Game/NM/NMNavMeshMgr.cpp:
+Engine/NavMesh/NMNavMeshMgr.cpp:
 	.text       start:0x801CF020 end:0x801CFB70
 
-Game/MV/MVMovieBuffers.cpp:
+Engine/Movie/MVMovieBuffers.cpp:
 	.text       start:0x801CFB70 end:0x801CFD60
 
-Game/PS/PSConstraintSolver.cpp:
+Engine/Physic/PSConstraintSolver.cpp:
 	.text       start:0x801CFD60 end:0x801D2CC0
 
-Game/PK/PKPackage_wii.cpp:
+Engine/Package//PKPackage_wii.cpp:
 	.text       start:0x801D2CC0 end:0x801D2D50
 
-Game/SB/SBSoftBodyMgr.cpp:
+Engine/Physic/SoftBody/SBSoftBodyMgr.cpp:
 	.text       start:0x801D2D50 end:0x801D35E0
 	.ctors      start:0x80585628 end:0x8058562C
 
-Game/RZ/RZAnimationCue.cpp:
+Engine/Resources//RZAnimationCue.cpp:
 	.text       start:0x801D35E0 end:0x801D4220
 	.ctors      start:0x8058562C end:0x80585630
 
-Game/MV/MVMovieCri.cpp:
+Engine/Movie/MVMovieCri.cpp:
 	.text       start:0x801D4220 end:0x801D68F0
 
-Game/PS/PSIslandMgr.cpp:
+Engine/Physic/PSIslandMgr.cpp:
 	.text       start:0x801D68F0 end:0x801D8A10
 
-Game/RZ/RZParamTree.cpp:
+Engine/Resources//RZParamTree.cpp:
 	.text       start:0x801D8A10 end:0x801D9470
 	.ctors      start:0x80585630 end:0x80585634
 
-Game/SB/SBSpringConstraints.cpp:
+Engine/Physic/SoftBody/SBSpringConstraints.cpp:
 	.text       start:0x801D9470 end:0x801D9670
 	.ctors      start:0x80585634 end:0x80585638
 
-Game/RZ/RZAnimationTree.cpp:
+Engine/Resources//RZAnimationTree.cpp:
 	.text       start:0x801D9670 end:0x801DA7A0
 	.ctors      start:0x80585638 end:0x8058563C
 
-Game/MV/MVMovieCriInterfaces.cpp:
+Engine/Movie/MVMovieCriInterfaces.cpp:
 	.text       start:0x801DA7A0 end:0x801DB390
 
-Game/NW/NWCompressMgr.cpp:
+Engine/Network/NWCompressMgr.cpp:
 	.text       start:0x801DB390 end:0x801DE3A0
 
-Game/PS/PSPhysicMgr.cpp:
+Engine/Physic/PSPhysicMgr.cpp:
 	.text       start:0x801DE3A0 end:0x801E1F20
 
-Game/RZ/RZGeometry_wii.cpp:
+Engine/Resources//RZGeometry_wii.cpp:
 	.text       start:0x801E1F20 end:0x801E3DE0
 	.ctors      start:0x8058563C end:0x80585640
 
-Game/PS/PSWindMgr.cpp:
+Engine/Physic/PSWindMgr.cpp:
 	.text       start:0x801E3DE0 end:0x801E4820
 
-Game/RZ/RZLogicCode_wii.cpp:
+Engine/Resources//RZLogicCode_wii.cpp:
 	.text       start:0x801E4820 end:0x801E4960
 
-Game/RZ/RZAnimMap.cpp:
+Engine/Resources//RZAnimMap.cpp:
 	.text       start:0x801E4960 end:0x801E4F50
 
-Game/MV/MVMovieMgr.cpp:
+Engine/Movie/MVMovieMgr.cpp:
 	.text       start:0x801E4F50 end:0x801E5730
 
-Game/NW/NWConnectionStateMachine.cpp:
+Engine/Network/NWConnectionStateMachine.cpp:
 	.text       start:0x801E5730 end:0x801E7840
 
-Game/PS/PSPhysicResources.cpp:
+Engine/Physic/PSPhysicResources.cpp:
 	.text       start:0x801E7840 end:0x801E7920
 
-Game/RZ/RZParticleType_wii.cpp:
+Engine/Resources//RZParticleType_wii.cpp:
 	.text       start:0x801E7920 end:0x801E7C20
 
-Game/PP/PPPortalDriver.cpp:
+Engine/Portal/PPPortalDriver.cpp:
 	.text       start:0x801E7C20 end:0x801E9160
 	.ctors      start:0x80585640 end:0x80585644
 
-Game/RZ/RZAnimProc.cpp:
+Engine/Resources//RZAnimProc.cpp:
 	.text       start:0x801E9160 end:0x801E9610
 	.ctors      start:0x80585644 end:0x80585648
 
 BitDemon/Misc/bdPlayer.cpp:
 	.text       start:0x801E9610 end:0x801E9700
 
-Game/MV/MVMovieSound.cpp:
+Engine/Movie/MVMovieSound.cpp:
 	.text       start:0x801E9700 end:0x801EA370
 
-Game/NW/NWDiscoveryMgr.cpp:
+Engine/Network/NWDiscoveryMgr.cpp:
 	.text       start:0x801EA370 end:0x801EA690
 
-Game/PS/PSPrimGroup.cpp:
+Engine/Physic/PSPrimGroup.cpp:
 	.text       start:0x801EA690 end:0x801EBB40
 
-Game/RZ/RZResourceMgr_wii.cpp:
+Engine/Resources//RZResourceMgr_wii.cpp:
 	.text       start:0x801EBB40 end:0x801EBBB0
 
-Game/PP/PPPortalTag.cpp:
+Engine/Portal/PPPortalTag.cpp:
 	.text       start:0x801EBBB0 end:0x801EC930
 
-Game/RZ/RZAudioBank.cpp:
+Engine/Resources//RZAudioBank.cpp:
 	.text       start:0x801EC930 end:0x801ECE80
 	.ctors      start:0x80585648 end:0x8058564C
 
 BitDemon/Misc/bdPlayerFactory.cpp:
 	.text       start:0x801ECE80 end:0x801ECF40
 
-Game/NW/NWGameInfo.cpp:
+Engine/Network/NWGameInfo.cpp:
 	.text       start:0x801ECF40 end:0x801ED4E0
 
-Game/MV/MVMovieToWwise.cpp:
+Engine/Movie/MVMovieToWwise.cpp:
 	.text       start:0x801ED4E0 end:0x801ED880
 
-Game/PS/PSRaycastMgr.cpp:
+Engine/Physic/PSRaycastMgr.cpp:
 	.text       start:0x801ED880 end:0x801EEF90
 
-Game/MM/MMMemoryMgr.cpp:
+Engine/Memory/MMMemoryMgr.cpp:
 	.text       start:0x801EEF90 end:0x801F0120
 
-Game/PP/PPPortalDriver_wii.cpp:
+Engine/Portal/PPPortalDriver_wii.cpp:
 	.text       start:0x801F0120 end:0x801F0D00
 	.ctors      start:0x8058564C end:0x80585650
 
-Game/RZ/RZAudioBankBase.cpp:
+Engine/Resources//RZAudioBankBase.cpp:
 	.text       start:0x801F0D00 end:0x801F22A0
 	.ctors      start:0x80585650 end:0x80585654
 
 BitDemon/Misc/bdPlayerManager.cpp:
 	.text       start:0x801F22A0 end:0x801F2300
 
-Game/PS/PSRequestUtils.cpp:
+Engine/Physic/PSRequestUtils.cpp:
 	.text       start:0x801F2300 end:0x801F5360
 
-Game/NW/NWMatchMakingInfo.cpp:
+Engine/Network/NWMatchMakingInfo.cpp:
 	.text       start:0x801F5360 end:0x801F5D50
 
-Game/MM/MMNode.cpp:
+Engine/Memory/MMNode.cpp:
 	.text       start:0x801F5D50 end:0x801F6260
 
-Game/PS/PSBody.cpp:
+Engine/Physic/PSBody.cpp:
 	.text       start:0x801F6260 end:0x801F63D0
 
-Game/MM/MMUser.cpp:
+Engine/Memory/MMUser.cpp:
 	.text       start:0x801F63D0 end:0x801F66D0
 
-Game/RZ/RZParticleType.cpp:
+Engine/Resources//RZParticleType.cpp:
 	.text       start:0x801F66D0 end:0x801F7D90
 	.ctors      start:0x80585654 end:0x80585658
 
-Game/PS/PSRigidBody.cpp:
+Engine/Physic/PSRigidBody.cpp:
 	.text       start:0x801F7D90 end:0x801FB290
 
 BitDemon/Misc/bdSession.cpp:
 	.text       start:0x801FB290 end:0x80201220
 
-Game/SG/SGSaveGameMgr.cpp:
+Engine/SaveGame/SGSaveGameMgr.cpp:
 	.text       start:0x80201220 end:0x80201660
 
-Game/MM/MMWorkBuffer.cpp:
+Engine/Memory/MMWorkBuffer.cpp:
 	.text       start:0x80201660 end:0x802017F0
 
-Game/RZ/RZProjectedDecal.cpp:
+Engine/Resources//RZProjectedDecal.cpp:
 	.text       start:0x802017F0 end:0x80202050
 	.ctors      start:0x80585658 end:0x8058565C
 
-Game/PS/PSRigidBodyGO.cpp:
+Engine/Physic/PSRigidBodyGO.cpp:
 	.text       start:0x80202050 end:0x80204000
 	.ctors      start:0x8058565C end:0x80585660
 
 BitDemon/Misc/bdSessionData.cpp:
 	.text       start:0x80204000 end:0x802043C0
 
-Game/ST/STIOTask.cpp:
+Engine/Streaming/STIOTask.cpp:
 	.text       start:0x802043C0 end:0x80206230
 	.ctors      start:0x80585660 end:0x80585664
 
-Game/RZ/RZResChunkHeader.cpp:
+Engine/Resources//RZResChunkHeader.cpp:
 	.text       start:0x80206230 end:0x80206370
 
-Game/PS/PSRigidBodyPrim.cpp:
+Engine/Physic/PSRigidBodyPrim.cpp:
 	.text       start:0x80206370 end:0x802067F0
 	.ctors      start:0x80585664 end:0x80585668
 
 BitDemon/Misc/bdSessionDataFactory.cpp:
 	.text       start:0x802067F0 end:0x802068D0
 
-Game/RZ/RZAudioBankCutscene.cpp:
+Engine/Resources//RZAudioBankCutscene.cpp:
 	.text       start:0x802068D0 end:0x80206E20
 	.ctors      start:0x80585668 end:0x8058566C
 
-Game/ST/STStreamMgr.cpp:
+Engine/Streaming/STStreamMgr.cpp:
 	.text       start:0x80206E20 end:0x80208720
 
-Game/SG/SGSaveGameMgr_wii.cpp:
+Engine/SaveGame/SGSaveGameMgr_wii.cpp:
 	.text       start:0x80208720 end:0x8020B220
 
-Game/RZ/RZResource.cpp:
+Engine/Resources//RZResource.cpp:
 	.text       start:0x8020B220 end:0x8020EC60
 	.ctors      start:0x8058566C end:0x80585670
 
-Game/PS/PSSoftBody.cpp:
+Engine/Physic/PSSoftBody.cpp:
 	.text       start:0x8020EC60 end:0x80214750
 	.ctors      start:0x80585670 end:0x80585674
 
 BitDemon/Misc/bdSessionHandler.cpp:
 	.text       start:0x80214750 end:0x802147B0
 
-Game/PF/PFProfileMgr.cpp:
+Engine/Profile/PFProfileMgr.cpp:
 	.text       start:0x802147B0 end:0x80218050
 	.ctors      start:0x80585674 end:0x80585678
 
-Game/RZ/RZAudioEvent.cpp:
+Engine/Resources//RZAudioEvent.cpp:
 	.text       start:0x80218050 end:0x80218BA0
 	.ctors      start:0x80585678 end:0x8058567C
 
-Game/ST/STStreamRingBuffer.cpp:
+Engine/Streaming/STStreamRingBuffer.cpp:
 	.text       start:0x80218BA0 end:0x80219B40
 
-Game/RZ/RZResourceDiscardable.cpp:
+Engine/Resources//RZResourceDiscardable.cpp:
 	.text       start:0x80219B40 end:0x80219BF0
 
-Game/PS/PSBroadPhase.cpp:
+Engine/Physic/PSBroadPhase.cpp:
 	.text       start:0x80219BF0 end:0x80219CE0
 
-Game/NW/NWMatchMakingQuery.cpp:
+Engine/Network/NWMatchMakingQuery.cpp:
 	.text       start:0x80219CE0 end:0x80219E30
 
 BitDemon/Misc/bdSessionInfo.cpp:
 	.text       start:0x80219E30 end:0x80219E40
 
-Game/RZ/RZAudioSample.cpp:
+Engine/Resources//RZAudioSample.cpp:
 	.text       start:0x80219E40 end:0x8021B350
 	.ctors      start:0x8058567C end:0x80585680
 
-Game/RZ/RZResourceMgr.cpp:
+Engine/Resources//RZResourceMgr.cpp:
 	.text       start:0x8021B350 end:0x80220690
 	.ctors      start:0x80585680 end:0x80585684
 
-Game/PS/PSBroadPhaseMgr.cpp:
+Engine/Physic/PSBroadPhaseMgr.cpp:
 	.text       start:0x80220690 end:0x80223560
 
-Game/NW/NWMatchMakingStateMachine.cpp:
+Engine/Network/NWMatchMakingStateMachine.cpp:
 	.text       start:0x80223560 end:0x80229770
 
-Game/ST/STWorkerThread.cpp:
+Engine/Streaming/STWorkerThread.cpp:
 	.text       start:0x80229770 end:0x8022A620
 
-Game/PF/PFStatsToFileMgr.cpp:
+Engine/Profile/PFStatsToFileMgr.cpp:
 	.text       start:0x8022A620 end:0x8022BC10
 
-Game/RZ/RZBinaryData.cpp:
+Engine/Resources//RZBinaryData.cpp:
 	.text       start:0x8022BC10 end:0x8022C390
 	.ctors      start:0x80585684 end:0x80585688
 
-Game/RZ/RZResourcesList.cpp:
+Engine/Resources//RZResourcesList.cpp:
 	.text       start:0x8022C390 end:0x8022C8E0
 	.ctors      start:0x80585688 end:0x8058568C
 
-Game/SC/SCLuaHooks.cpp:
+Engine/Script/SCLuaHooks.cpp:
 	.text       start:0x8022C8E0 end:0x8022CA40
 
-Game/PS/PSOverlappingPairCache.cpp:
+Engine/Physic/PSOverlappingPairCache.cpp:
 	.text       start:0x8022CA40 end:0x8022D990
 
-Game/NW/NWNetworkMgr.cpp:
+Engine/Network/NWNetworkMgr.cpp:
 	.text       start:0x8022D990 end:0x8022EC20
 
 BitDemon/Misc/bdSessionListener.cpp:
 	.text       start:0x8022EC20 end:0x8022ED00
 
-Game/RZ/RZSequence.cpp:
+Engine/Resources//RZSequence.cpp:
 	.text       start:0x8022ED00 end:0x8022F6C0
 	.ctors      start:0x8058568C end:0x80585690
 
-Game/PS/PSColBox.cpp:
+Engine/Physic/PSColBox.cpp:
 	.text       start:0x8022F6C0 end:0x80233E70
 	.ctors      start:0x80585690 end:0x80585694
 
-Game/NW/NWPeerToPeer.cpp:
+Engine/Network/NWPeerToPeer.cpp:
 	.text       start:0x80233E70 end:0x80234380
 
-Game/RZ/RZCurve.cpp:
+Engine/Resources//RZCurve.cpp:
 	.text       start:0x80234380 end:0x80235010
 	.ctors      start:0x80585694 end:0x80585698
 
-Game/NW/NWComScoreEventSystem.cpp:
+Engine/Network/NWComScoreEventSystem.cpp:
 	.text       start:0x80235010 end:0x80235540
 
-Game/RZ/RZTextStyle.cpp:
+Engine/Resources//RZTextStyle.cpp:
 	.text       start:0x80235540 end:0x80235DA0
 	.ctors      start:0x80585698 end:0x8058569C
 
-Game/SC/SCScriptMgr.cpp:
+Engine/Script/SCScriptMgr.cpp:
 	.text       start:0x80235DA0 end:0x80237510
 
-Game/PS/PSColConvexHull.cpp:
+Engine/Physic/PSColConvexHull.cpp:
 	.text       start:0x80237510 end:0x80239610
 	.ctors      start:0x8058569C end:0x805856A0
 
-Game/NW/NWPlayer.cpp:
+Engine/Network/NWPlayer.cpp:
 	.text       start:0x80239610 end:0x80239900
 
-Game/RZ/RZCutScene.cpp:
+Engine/Resources//RZCutScene.cpp:
 	.text       start:0x80239900 end:0x8023BD90
 	.ctors      start:0x805856A0 end:0x805856A4
 
-Game/ST/STCachedFile.cpp:
+Engine/Streaming/STCachedFile.cpp:
 	.text       start:0x8023BD90 end:0x8023C170
 	.ctors      start:0x805856A4 end:0x805856A8
 
-Game/ST/STFile_wii.cpp:
+Engine/Streaming/STFile_wii.cpp:
 	.text       start:0x8023C170 end:0x8023C6F0
 
-Game/NW/NWJSONSerializer.cpp:
+Engine/Network/NWJSONSerializer.cpp:
 	.text       start:0x8023C6F0 end:0x8023E1C0
 
-Game/RZ/RZTexture.cpp:
+Engine/Resources//RZTexture.cpp:
 	.text       start:0x8023E1C0 end:0x8023EA20
 	.ctors      start:0x805856A8 end:0x805856AC
 
-Game/ST/STFile.cpp:
+Engine/Streaming/STFile.cpp:
 	.text       start:0x8023EA20 end:0x802403A0
 	.ctors      start:0x805856AC end:0x805856B0
 
-Game/PS/PSCollisionMap.cpp:
+Engine/Physic/PSCollisionMap.cpp:
 	.text       start:0x802403A0 end:0x80245B80
 	.ctors      start:0x805856B0 end:0x805856B4
 
-Game/ST/STStreamMgr_wii.cpp:
+Engine/Streaming/STStreamMgr_wii.cpp:
 	.text       start:0x80245B80 end:0x80245CC0
 
-Game/NW/NWSession.cpp:
+Engine/Network/NWSession.cpp:
 	.text       start:0x80245CC0 end:0x8024D4B0
 
-Game/RZ/RZDiscardableDataLoading.cpp:
+Engine/Resources//RZDiscardableDataLoading.cpp:
 	.text       start:0x8024D4B0 end:0x80250730
 	.ctors      start:0x805856B4 end:0x805856B8
 
-Game/PS/PSCollisionSolver.cpp:
+Engine/Physic/PSCollisionSolver.cpp:
 	.text       start:0x80250730 end:0x80250B60
 
-Game/ST/STIOStream.cpp:
+Engine/Streaming/STIOStream.cpp:
 	.text       start:0x80250B60 end:0x80253BE0
 
-Game/PS/PSColPlane.cpp:
+Engine/Physic/PSColPlane.cpp:
 	.text       start:0x80253BE0 end:0x802542F0
 	.ctors      start:0x805856B8 end:0x805856BC
 
-Game/NW/NWStorageFile.cpp:
+Engine/Network/NWStorageFile.cpp:
 	.text       start:0x802542F0 end:0x802548B0
 
-Game/NW/NWReplica.cpp:
+Engine/Network/NWReplica.cpp:
 	.text       start:0x802548B0 end:0x80254C70
 
-Game/RZ/RZFont.cpp:
+Engine/Resources//RZFont.cpp:
 	.text       start:0x80254C70 end:0x80255FA0
 	.ctors      start:0x805856BC end:0x805856C0
 
-Game/PS/PSColPrimCache.cpp:
+Engine/Physic/PSColPrimCache.cpp:
 	.text       start:0x80255FA0 end:0x80257560
 
-Game/RZ/RZGeometry.cpp:
+Engine/Resources//RZGeometry.cpp:
 	.text       start:0x80257560 end:0x80258FC0
 	.ctors      start:0x805856C0 end:0x805856C4
 
-Game/NW/NWReplicaClass.cpp:
+Engine/Network/NWReplicaClass.cpp:
 	.text       start:0x80258FC0 end:0x80259350
 	.ctors      start:0x805856C4 end:0x805856C8
 
-Game/PS/PSColSphere.cpp:
+Engine/Physic/PSColSphere.cpp:
 	.text       start:0x80259350 end:0x8025B680
 	.ctors      start:0x805856C8 end:0x805856CC
 
-Game/RZ/RZHAnim.cpp:
+Engine/Resources//RZHAnim.cpp:
 	.text       start:0x8025B680 end:0x8025CCF0
 	.ctors      start:0x805856CC end:0x805856D0
 
-Game/GE/GEEngineMgr_wii.cpp:
+Engine/wii/GEEngineMgr_wii.cpp:
 	.text       start:0x8025CCF0 end:0x8025EEB0
 	.ctors      start:0x805856D0 end:0x805856D4
 
-Game/PS/PSColSweptSphere.cpp:
+Engine/Physic/PSColSweptSphere.cpp:
 	.text       start:0x8025EEB0 end:0x80261B60
 	.ctors      start:0x805856D4 end:0x805856D8
 
-Game/RZ/RZHeightMap.cpp:
+Engine/Resources//RZHeightMap.cpp:
 	.text       start:0x80261B60 end:0x802622F0
 	.ctors      start:0x805856D8 end:0x805856DC
 
-Game/GE/GEErrorHandler_wii.cpp:
+Engine/wii/GEErrorHandler_wii.cpp:
 	.text       start:0x802622F0 end:0x80263C60
 
-Game/NW/NWReplicaCollection.cpp:
+Engine/Network/NWReplicaCollection.cpp:
 	.text       start:0x80263C60 end:0x802650E0
 
-Game/RZ/RZHierarchy.cpp:
+Engine/Resources//RZHierarchy.cpp:
 	.text       start:0x802650E0 end:0x80266FF0
 	.ctors      start:0x805856DC end:0x805856E0
 
-Game/GE/GEHomeMenu_wii.cpp:
+Engine/wii/GEHomeMenu_wii.cpp:
 	.text       start:0x80266FF0 end:0x802680C0
 
-Game/RZ/RZLogicCode.cpp:
+Engine/Resources//RZLogicCode.cpp:
 	.text       start:0x802680C0 end:0x80268C50
 	.ctors      start:0x805856E0 end:0x805856E4
 
-Game/PS/PSEnvColPrim.cpp:
+Engine/Physic/PSEnvColPrim.cpp:
 	.text       start:0x80268C50 end:0x80268CF0
 
-Game/GE/GELCMemcpy.cpp:
+Engine/GELCMemcpy.cpp:
 	.text       start:0x80268CF0 end:0x80269070
 
-Game/NW/NWReplicaSerializer.cpp:
+Engine/Network/NWReplicaSerializer.cpp:
 	.text       start:0x80269070 end:0x802695F0
 
-Game/RZ/RZMotionTrail.cpp:
+Engine/Resources//RZMotionTrail.cpp:
 	.text       start:0x802695F0 end:0x80269F30
 	.ctors      start:0x805856E4 end:0x805856E8
 
-Game/PS/PSEnvColTests.cpp:
+Engine/Physic/PSEnvColTests.cpp:
 	.text       start:0x80269F30 end:0x80272FE0
 
-Game/GE/GELockedCache_wii.cpp:
+Engine/wii/GELockedCache_wii.cpp:
 	.text       start:0x80272FE0 end:0x802732E0
 
-Game/GE/GEWriteGatherPipe_wii.cpp:
+Engine/wii/GEWriteGatherPipe_wii.cpp:
 	.text       start:0x802732E0 end:0x80273340
 
-Game/NW/NWNetworkMgr_wii.cpp:
+Engine/Network/NWNetworkMgr_wii.cpp:
 	.text       start:0x80273340 end:0x802735C0
 
-Game/PS/PSGJK.cpp:
+Engine/Physic/PSGJK.cpp:
 	.text       start:0x802735C0 end:0x80276EA0
 
-Game/RZ/RZParamBlock.cpp:
+Engine/Resources//RZParamBlock.cpp:
 	.text       start:0x80276EA0 end:0x802774C0
 	.ctors      start:0x805856E8 end:0x805856EC
 
-Game/GE/GENANDFileMgr_wii.cpp:
+Engine/wii/GENANDFileMgr_wii.cpp:
 	.text       start:0x802774C0 end:0x80277C30
 
-Game/NW/NWPlatformInit_wii.cpp:
+Engine/Network/NWPlatformInit_wii.cpp:
 	.text       start:0x80277C30 end:0x80277F80
 
-Game/PS/PSObjColPrim.cpp:
+Engine/Physic/PSObjColPrim.cpp:
 	.text       start:0x80277F80 end:0x80278C50
 	.ctors      start:0x805856EC end:0x805856F0
 
-Game/RZ/RZParamGraph.cpp:
+Engine/Resources//RZParamGraph.cpp:
 	.text       start:0x80278C50 end:0x80279890
 	.ctors      start:0x805856F0 end:0x805856F4
 
-Game/xfont/xfont.c:
+Engine/wii/XFont/xfont.c:
 	.text       start:0x80279890 end:0x80279C20
 	.data       start:0x805D9EC8 end:0x805D9F28
 	.sbss       start:0x80898888 end:0x80898898
 
-Game/xfont/xfontdata.c:
+Engine/wii/XFont/xfontdata.c:
 	.data       start:0x805D9FA0 end:0x805DABA0
 
-Game/PS/PSShape.cpp:
+Engine/Physic/PSShape.cpp:
 	.text       start:0x80279C20 end:0x8027B2A0
 
-Game/PS/PSSparseSDF.cpp:
+Engine/Physic/PSSparseSDF.cpp:
 	.text       start:0x8027B2A0 end:0x8027B4A0
 	.ctors      start:0x805856F4 end:0x805856F8
 
-Game/PS/PSVoronoiSimplexSolver.cpp:
+Engine/Physic/PSVoronoiSimplexSolver.cpp:
 	.text       start:0x8027B4A0 end:0x8027CAC0
 
-Game/PS/PSConstraint.cpp:
+Engine/Physic/PSConstraint.cpp:
 	.text       start:0x8027CAC0 end:0x8027CC90
 
-Game/PS/PSConstraintCone.cpp:
+Engine/Physic/PSConstraintCone.cpp:
 	.text       start:0x8027CC90 end:0x8027DC70
 
-Game/PS/PSConstraintHinge.cpp:
+Engine/Physic/PSConstraintHinge.cpp:
 	.text       start:0x8027DC70 end:0x8027E750
 
-Game/PS/PSConstraintPointToPoint.cpp:
+Engine/Physic/PSConstraintPointToPoint.cpp:
 	.text       start:0x8027E750 end:0x8027EBA0
 
-Game/PS/PSAirGrip.cpp:
+Engine/Physic/PSAirGrip.cpp:
 	.text       start:0x8027EBA0 end:0x8027EC40
 
-Game/PS/PSBSplineMove.cpp:
+Engine/Physic/PSBSplineMove.cpp:
 	.text       start:0x8027EC40 end:0x8027EEA0
 
-Game/PS/PSCamera.cpp:
+Engine/Physic/PSCamera.cpp:
 	.text       start:0x8027EEA0 end:0x8027EFD0
 
-Game/PS/PSCollisionDamper.cpp:
+Engine/Physic/PSCollisionDamper.cpp:
 	.text       start:0x8027EFD0 end:0x8027F550
 
-Game/PS/PSFollowPosition.cpp:
+Engine/Physic/PSFollowPosition.cpp:
 	.text       start:0x8027F550 end:0x8027F990
 
-Game/PS/PSGroundGrip.cpp:
+Engine/Physic/PSGroundGrip.cpp:
 	.text       start:0x8027F990 end:0x8027FD70
 
-Game/PS/PSModule.cpp:
+Engine/Physic/PSModule.cpp:
 	.text       start:0x8027FD70 end:0x8027FF30
 	.ctors      start:0x805856F8 end:0x805856FC
 
-Game/PS/PSMoveByAnimation.cpp:
+Engine/Physic/PSMoveByAnimation.cpp:
 	.text       start:0x8027FF30 end:0x80280850
 
-Game/PS/PSRagdollToBasePosition.cpp:
+Engine/Physic/PSRagdollToBasePosition.cpp:
 	.text       start:0x80280850 end:0x80280930
 
-Game/PS/PSRedirector.cpp:
+Engine/Physic/PSRedirector.cpp:
 	.text       start:0x80280930 end:0x80280DA0
 
-Game/PS/PSVehicleSuspension.cpp:
+Engine/Physic/PSVehicleSuspension.cpp:
 	.text       start:0x80280DA0 end:0x80281FD0
 
-Game/PS/PSWave.cpp:
+Engine/Physic/PSWave.cpp:
 	.text       start:0x80281FD0 end:0x802822C4
 
 MetroTRK/targsupp.s:
