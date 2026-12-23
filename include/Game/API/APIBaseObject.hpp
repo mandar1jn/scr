@@ -52,19 +52,6 @@ class BaseArgs {
 };
 
 class BaseObject {
-  private:
-    char _0[4]; // padding
-    unsigned char muiPad[4];
-    LogicState* mpStates;
-    unsigned char muiFlags;
-    unsigned char muiStateCount;
-    unsigned char muiConcurrentStateCount;
-    unsigned char muiCurrentConcurrentStateIndex;
-    union {
-        BaseObjectStateInfo mSingleStateInfo;
-        BaseObjectStateInfo* mpStateInfoArray;
-    };
-
   public:
     BaseObject(unsigned int _uiStateCount, ModuleCRC_e _uiModuleCRC, unsigned int _uiConcurrentStateCount);
     virtual ~BaseObject();
@@ -77,8 +64,9 @@ class BaseObject {
     virtual unsigned int HandleMessage(unsigned int, void*);
     virtual void GLExposeClassMembers(bool);
     virtual GLClassMembersInfos** GLGetClassPtrMembersInfos();
-    void SetStateFn(unsigned int _uiStateIndex, void (BaseObject::*)(float), void (BaseObject::*)(unsigned int),
-      void (BaseObject::*)(unsigned int), void (BaseObject::*)(float), void (BaseObject::*)(float), void (BaseObject::*)(float),
+    void SetStateFn(unsigned int _uiStateIndex, void (BaseObject::*pStateFn)(float),
+      void (BaseObject::*pStateEnterFn)(unsigned int), void (BaseObject::*pStateExitFn)(unsigned int),
+      void (BaseObject::*pPostLogicStateFn)(float), void (BaseObject::*pPreStateFn)(float), void (BaseObject::*)(float),
       unsigned int _uiParentState);
     void SetNextState(unsigned int _uiConcurrentStateIndex, unsigned int);
     void SetNextModule(BaseObject* _pNextModule, unsigned int _uiConcurrentStateIndex);
@@ -93,16 +81,28 @@ class BaseObject {
     unsigned int GetStateCount() const;
     unsigned int GetConcurrentStateCount() const;
     virtual void LinkUpdateGO(const BaseArgs*) {}
+
+  private:
+    unsigned char muiPad[4];
+    LogicState* mpStates;
+    unsigned char muiFlags;
+    unsigned char muiStateCount;
+    unsigned char muiConcurrentStateCount;
+    unsigned char muiCurrentConcurrentStateIndex;
+    union {
+        BaseObjectStateInfo mSingleStateInfo;
+        BaseObjectStateInfo* mpStateInfoArray;
+    };
 };
 
 class LogicState {
   public:
-    void (BaseObject::*pStateEnterFn)(void*, void*, unsigned int);
-    void (BaseObject::*pStateExitFn)(void*, void*, unsigned int);
-    void (BaseObject::*pPreStateFn)(void*, void*, float);
-    void (BaseObject::*pStateFn)(void*, void*, float);
-    void (BaseObject::*pPostStateFn)(void*, void*, float);
-    void (BaseObject::*pPostLogicStateFn)(void*, void*, float);
+    void (BaseObject::*pStateEnterFn)(unsigned int);
+    void (BaseObject::*pStateExitFn)(unsigned int);
+    void (BaseObject::*pPreStateFn)(float);
+    void (BaseObject::*pStateFn)(float);
+    void (BaseObject::*pPostStateFn)(float);
+    void (BaseObject::*pPostLogicStateFn)(float);
     unsigned char uiParentState;
     unsigned char uiPAD[3];
 };

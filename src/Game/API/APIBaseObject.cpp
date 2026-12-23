@@ -62,13 +62,30 @@ GLClassMembersInfos** BaseObject::GLGetClassPtrMembersInfos() {
     return 0x0;
 }
 
-void BaseObject::SetStateFn(unsigned int _uiStateIndex, void (BaseObject::*)(float), void (BaseObject::*)(unsigned int),
-  void (BaseObject::*)(unsigned int), void (BaseObject::*)(float), void (BaseObject::*)(float), void (BaseObject::*)(float),
+void BaseObject::SetStateFn(unsigned int _uiStateIndex, void (BaseObject::*pStateFn)(float),
+  void (BaseObject::*pStateEnterFn)(unsigned int), void (BaseObject::*pStateExitFn)(unsigned int),
+  void (BaseObject::*pPostLogicStateFn)(float), void (BaseObject::*pPreStateFn)(float), void (BaseObject::*pPostStateFn)(float),
   unsigned int _uiParentState) {
     LogicState& state = this->mpStates[_uiStateIndex];
+    state.pStateEnterFn = pStateEnterFn;
+    state.pStateExitFn = pStateExitFn;
+    state.pPreStateFn = pPreStateFn;
+    state.pStateFn = pStateFn;
+    state.pPostStateFn = pPostStateFn;
+    state.pPostLogicStateFn = pPostLogicStateFn;
+    state.uiParentState = _uiParentState;
 
-    unsigned int uiStateDepth;
-    unsigned int uiCurrentState;
+    unsigned int uiStateDepth = 0;
+    unsigned int uiCurrentState = _uiStateIndex;
+
+    while (uiCurrentState < 0xFF) {
+        uiStateDepth++;
+        uiCurrentState = this->mpStates[uiCurrentState].uiParentState;
+
+        if (uiStateDepth >= 0x10) {
+            break;
+        }
+    }
 }
 
 void BaseObject::SetNextState(unsigned int _uiStateIndex, unsigned int _uiConcurrentStateIndex) {

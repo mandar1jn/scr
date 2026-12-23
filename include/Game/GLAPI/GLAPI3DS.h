@@ -15,12 +15,12 @@ enum StreetPassResults_e {
     kStreetPassResult_ResultInvalidData = 0x7,
     kStreetPassResult_BoxAlreadyExists = 0x8,
     kStreetPassResult_BoxNumFull = 0x9,
-    kStreetPassResult_ResultTooLarge = 0xa,
-    kStreetPassResult_BoxNoData = 0xb,
-    kStreetPassResult_MessageInvalidCombination = 0xc,
-    kStreetPassResult_MessageDataSizeTooLarge = 0xd,
-    kStreetPassResult_MessageNotAuthorized = 0xe,
-    kStreetPassResult_MessageMisalignedSize = 0xf,
+    kStreetPassResult_ResultTooLarge = 0xA,
+    kStreetPassResult_BoxNoData = 0xB,
+    kStreetPassResult_MessageInvalidCombination = 0xC,
+    kStreetPassResult_MessageDataSizeTooLarge = 0xD,
+    kStreetPassResult_MessageNotAuthorized = 0xE,
+    kStreetPassResult_MessageMisalignedSize = 0xF,
     kStreetPassResult_MessageBoxSizeFull = 0x10,
     kStreetPassResult_MessageBoxMessNumFull = 0x11,
     kStreetPassResult_MessageNoData = 0x12,
@@ -28,8 +28,7 @@ enum StreetPassResults_e {
     kStreetPassResult_MessageParentalControlCec = 0x14
 };
 
-enum StreetPassDays_e
-{
+enum StreetPassDays_e {
     kStreetPassDay_Sunday = 0x0,
     kStreetPassDay_Monday = 0x1,
     kStreetPassDay_Tuesday = 0x2,
@@ -41,7 +40,7 @@ enum StreetPassDays_e
 };
 
 class StreetPassDateTimeParameters {
-public:
+  public:
     int iYear;
     signed char iMonth;
     signed char iDay;
@@ -53,7 +52,7 @@ public:
 };
 
 class StreetPassMessage {
-public:
+  public:
     unsigned int uiGroupID;
     unsigned char uiMessageFlag;
     unsigned char uiSendMode;
@@ -71,7 +70,7 @@ enum StreetPassMessageID {
 };
 
 class API3DS {
-public:
+  public:
     void (*Set3DSParallax)(float, float);
     void (*SetStereoActive)(bool);
     void (*SetDepthSliderSensibility)(float);
@@ -99,7 +98,7 @@ public:
     bool (*StreetPassMessageIndexToMessageID)(bool, unsigned int, StreetPassMessageID&);
     bool (*StreetPassMessageGetTag)(bool, unsigned int, unsigned short&);
     bool (*StreetPassMessageGetBodySize)(bool, unsigned int, unsigned int&);
-    StreetPassResults_e (*StreetPassMessageRead)(bool, StreetPassMessageID, void *, unsigned int);
+    StreetPassResults_e (*StreetPassMessageRead)(bool, StreetPassMessageID, void*, unsigned int);
     StreetPassResults_e (*StreetPassMessageDelete)(bool, StreetPassMessageID);
     void (*EnableGyroscope)(bool);
     float (*GetLastFrameClosestObject)();
@@ -109,11 +108,10 @@ public:
     bool (*IsRunningInExtendedMode)();
     bool (*GetMiiNickname)(wchar_t*, unsigned int);
     void (*VerifyParentalControlAndEula)();
-
 };
 
 class GLAPI3DS : public GLBaseAPI_t<API3DS, API3DSName> {
-public:
+  public:
     virtual void InitAPI();
 
     static void Set3DSParallax(float, float);
@@ -143,7 +141,7 @@ public:
     static bool StreetPassMessageIndexToMessageID(bool, unsigned int, StreetPassMessageID&);
     static bool StreetPassMessageGetTag(bool, unsigned int, unsigned short&);
     static bool StreetPassMessageGetBodySize(bool, unsigned int, unsigned int&);
-    static StreetPassResults_e StreetPassMessageRead(bool, StreetPassMessageID, void *, unsigned int);
+    static StreetPassResults_e StreetPassMessageRead(bool, StreetPassMessageID, void*, unsigned int);
     static StreetPassResults_e StreetPassMessageDelete(bool, StreetPassMessageID);
     static void EnableGyroscope(bool);
     static float GetLastFrameClosestObject();

@@ -5,7 +5,7 @@
 extern const char APIInstallName[11];
 
 class APIInstall {
-public:
+  public:
     bool (*IsChunkInstalled)(unsigned int);
     void (*DebugRequestNextChunk)();
     float (*GetProgress)(unsigned int);

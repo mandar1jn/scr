@@ -2,7 +2,7 @@
 # .file "targsupp.s"
 
 .text
-.balign 16
+.balign 4
 
 .fn TRKAccessFile, global
     twui r0, 0x0

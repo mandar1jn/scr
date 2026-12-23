@@ -4,8 +4,7 @@
 
 extern const char APIWIIUName[8];
 
-enum WiiUMoteExtensions_e
-{
+enum WiiUMoteExtensions_e {
     kWiiUMoteExtension_None = 0x0,
     kWiiUMoteExtension_Nunchuk = 0x1,
     kWiiUMoteExtension_Classic = 0x2,
@@ -18,8 +17,7 @@ enum WiiUMoteExtensions_e
     kWiiUMoteExtension_Count = 0x9
 };
 
-enum WiiUErrorViewerScreen_e
-{
+enum WiiUErrorViewerScreen_e {
     kWiiUErrorViewerScreen_Dual = 0x0,
     kWiiUErrorViewerScreen_Tv = 0x1,
     kWiiUErrorViewerScreen_DRC = 0x2,
@@ -27,7 +25,7 @@ enum WiiUErrorViewerScreen_e
 };
 
 class WIIUErrorViewerParams {
-public:
+  public:
     unsigned int miErrorCode;
     WiiUErrorViewerScreen_e meDisplayScreen;
     unsigned int muiNbOfButtons;
@@ -39,7 +37,7 @@ public:
 };
 
 class APIWIIU {
-public:
+  public:
     enum WiiUMoteExtensions_e (*GetWiiUMoteExtType)(unsigned int);
     bool (*ErrorViewerStart)(WIIUErrorViewerParams&);
     void (*AllowHomeMenu)(bool);
@@ -49,11 +47,9 @@ public:
     void (*PlayAllAudioDRC)(bool);
 };
 
-
 class GLAPIWIIU : public GLBaseAPI_t<APIWIIU, APIWIIUName> {
-public:
+  public:
     virtual ~GLAPIWIIU();
 
     virtual void InitAPI();
-
 };

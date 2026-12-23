@@ -231,6 +231,7 @@ Game/AD/ADAudioHandle.cpp:
 
 Game/GLAPI/GLAPI3dObj.cpp:
 	.text       start:0x800691D0 end:0x80075F70
+	.rodata     start:0x80586B78 end:0x80586BA0
 
 Game/GLAPI/GLAPIAudio2.cpp:
 	.text       start:0x80075F70 end:0x80078CF0
@@ -3875,21 +3876,6 @@ Lua/lgc.c:
 	.data       start:0x8060E308 end:0x8060E360
 	.sbss       start:0x80899590 end:0x80899598
 
-BaseUtils/BULog.cpp:
-	.sbss       start:0x808995C8 end:0x808995D0
-
-BitDemon/Core/bdSingleton.cpp:
-	.sbss       start:0x80899600 end:0x80899608
-
-BitDemon/Platform/bdPlatformError.cpp:
-	.sbss       start:0x80899670 end:0x80899678
-
-BitDemon/Platform/bdPlatformSocket.cpp:
-	.sbss       start:0x80899680 end:0x80899698
-
-BitDemon/Platform/bdPlatformStreamSocket.cpp:
-	.sbss       start:0x80899698 end:0x808996A8
-
 Lua/llex.c:
 	.text       start:0x804D9504 end:0x804DB380
 	.rodata     start:0x8059A9C0 end:0x8059AA48
@@ -3929,25 +3915,6 @@ Lua/lauxlib.c:
 	.data       start:0x8060E9C0 end:0x8060EAA8
 	.sdata      start:0x80897E58 end:0x80897ED8
 
-BaseUtils/BULWii.cpp:
-	.rodata     start:0x8059ADB0 end:0x8059AF78
-	.data       start:0x8060EB40 end:0x8060EB78
-
-BitDemon/Core/bdDummySocket.cpp:
-	.rodata     start:0x805A0E68 end:0x805A0E88
-	.data       start:0x8060F368 end:0x8060F378
-	.sdata      start:0x80898068 end:0x80898078
-
-BitDemon/Lobby/bdAntiCheatResponses.cpp:
-	.rodata     start:0x805A6A68 end:0x805A6A78
-	.data       start:0x8060F7F8 end:0x8060F808
-	.sdata      start:0x80898110 end:0x80898118
-
-BitDemon/Lobby/bdConsoleID.cpp:
-	.rodata     start:0x805A6A78 end:0x805A6A88
-	.data       start:0x8060F808 end:0x8060F818
-	.sdata      start:0x80898118 end:0x80898120
-
 BaseUtils/BUCrc.cpp:
 	.text       start:0x804E2860 end:0x804E2D90
 	.bss        start:0x8077A868 end:0x8077B468
@@ -3964,14 +3931,25 @@ LibTom/Crypt/src/misc/crypt/crypt_ltc_mp_descriptor.c:
 LibTom/Crypt/src/misc/crypt/crypt_prng_descriptor.c:
 	.bss        start:0x8077CCE8 end:0x8077D1E8
 
-BaseUtils/BULPacket.cpp:
+BaseUtils/BUL/BULPacket.cpp:
 	.text       start:0x804E2D90 end:0x804E3A94
+	.data       start:0x8060EAA8 end:0x8060EAE8
 
-BaseUtils/BULServer_wii.cpp:
+BaseUtils/BUL/wii/BULServer_wii.cpp:
 	.text       start:0x804E3A94 end:0x804E5590
+	.rodata     start:0x8059ACB8 end:0x8059ADB0
+	.data       start:0x8060EAE8 end:0x8060EAF8
+	.sbss       start:0x80899598 end:0x808995A0
+	.sdata2     start:0x8089D128 end:0x8089D130
 
-BaseUtils/BULServer.cpp:
+BaseUtils/BUL/BULServer.cpp:
 	.text       start:0x804E5590 end:0x804E5C6C
+	.data       start:0x8060EAF8 end:0x8060EB40
+	.sdata2     start:0x8089D130 end:0x8089D138
+
+BaseUtils/BUL/wii/BULWii.cpp:
+	.rodata     start:0x8059ADB0 end:0x8059AF78
+	.data       start:0x8060EB40 end:0x8060EB78
 
 BaseUtils/BUCompress.cpp:
 	.text       start:0x804E5C6C end:0x804E5DC8
@@ -3985,75 +3963,117 @@ BaseUtils/BUDynBoundingVolumeTree.cpp:
 
 BaseUtils/BUThread.cpp:
 	.text       start:0x804E6830 end:0x804E68F0
+	.sdata      start:0x80897EE0 end:0x80897EE8
+	.sbss       start:0x808995A0 end:0x808995A8
 
 BaseUtils/BUHostFile_wii.cpp:
 	.text       start:0x804E68F0 end:0x804E6D0C
 
-BaseUtils/BUBezier.cpp:
+BaseUtils/Math/BUBezier.cpp:
 	.text       start:0x804E6D0C end:0x804E70B0
+	.sdata2     start:0x8089D138 end:0x8089D150
 
-BaseUtils/BUMatrix_wii.cpp:
+BaseUtils/Math/wii/BUMatrix_wii.cpp:
 	.text       start:0x804E70B0 end:0x804E717C
 
-BaseUtils/BUQuaternion.cpp:
+BaseUtils/Math/BUQuaternion.cpp:
 	.text       start:0x804E717C end:0x804E7358
+	.sdata2     start:0x8089D150 end:0x8089D168
 
 BaseUtils/BUThreadDataMgr.cpp:
 	.text       start:0x804E7358 end:0x804E739C
 
-BaseUtils/BUMath.cpp:
+BaseUtils/Math/BUMath.cpp:
 	.text       start:0x804E739C end:0x804E73FC
 
-BaseUtils/BUShapes.cpp:
+BaseUtils/Math/BUShapes.cpp:
 	.text       start:0x804E73FC end:0x804E8834
+	.sdata2     start:0x8089D168 end:0x8089D180
 
-BaseUtils/BUMatrix.cpp:
+BaseUtils/Math/BUMatrix.cpp:
 	.text       start:0x804E8834 end:0x804EB1B0
+	.sdata2     start:0x8089D180 end:0x8089D1A0
 
-BaseUtils/BUStream.cpp:
+BaseUtils/Stream/BUStream.cpp:
 	.text       start:0x804EB1B0 end:0x804EBF50
+	.data       start:0x8060EB88 end:0x8060EBB0
+	.sbss       start:0x808995B0 end:0x808995B8
 
 BaseUtils/BUFileStream_wii.cpp:
 	.text       start:0x804EBF50 end:0x804ED0AC
 
-BaseUtils/BUThread_wii.cpp:
+BaseUtils/wii/BUThread_wii.cpp:
 	.text       start:0x804ED0AC end:0x804ED200
+	.sbss       start:0x808995B8 end:0x808995C0
+
+BaseUtils/Debug/BULog.cpp:
+	.sbss       start:0x808995C8 end:0x808995D0
 
 BaseUtils/BUPerlinNoise.cpp:
 	.text       start:0x804ED200 end:0x804ED378
 
-BaseUtils/inffast.c:
+BaseUtils/Compression/Zlib/inffast.c:
 	.text       start:0x804ED378 end:0x804EDC1C
 
-BaseUtils/crc32.c:
+BaseUtils/Compression/Zlib/crc32.c:
 	.text       start:0x804EDC1C end:0x804EE718
 
-BaseUtils/BUMemStream.cpp:
+BaseUtils/Stream/BUMemStream.cpp:
 	.text       start:0x804EE718 end:0x804EEC24
+	.data       start:0x8060EBD8 end:0x8060EC00
 
-BaseUtils/inflate.c:
+BitDemon/Core/bdDummySocket.cpp:
+	.rodata     start:0x805A0E68 end:0x805A0E88
+	.data       start:0x8060F368 end:0x8060F378
+	.sdata      start:0x80898068 end:0x80898078
+
+BitDemon/Lobby/bdAntiCheatResponses.cpp:
+	.rodata     start:0x805A6A68 end:0x805A6A78
+	.data       start:0x8060F7F8 end:0x8060F808
+	.sdata      start:0x80898110 end:0x80898118
+
+BitDemon/Lobby/bdConsoleID.cpp:
+	.rodata     start:0x805A6A78 end:0x805A6A88
+	.data       start:0x8060F808 end:0x8060F818
+	.sdata      start:0x80898118 end:0x80898120
+
+BaseUtils/Compression/Zlib/inflate.c:
 	.text       start:0x804EEC24 end:0x804F1278
 
-BaseUtils/deflate.c:
+BaseUtils/Compression/Zlib/deflate.c:
 	.text       start:0x804F1278 end:0x804F4728
 
-BaseUtils/adler32.c:
+BaseUtils/Compression/Zlib/adler32.c:
 	.text       start:0x804F4728 end:0x804F4A78
 
-BaseUtils/inftrees.c:
+BaseUtils/Compression/Zlib/inftrees.c:
 	.text       start:0x804F4A78 end:0x804F5330
 
 BaseUtils/BUTimer.cpp:
 	.text       start:0x804F5330 end:0x804F53A4
 	.ctors      start:0x8058576C end:0x80585770
+	.sbss       start:0x808995D0 end:0x808995E0
+	.sdata2     start:0x8089D1C0 end:0x8089D1D0
 
-BaseUtils/trees.c:
+BitDemon/Core/bdSingleton.cpp:
+	.sbss       start:0x80899600 end:0x80899608
+
+BitDemon/Platform/bdPlatformError.cpp:
+	.sbss       start:0x80899670 end:0x80899678
+
+BitDemon/Platform/bdPlatformSocket.cpp:
+	.sbss       start:0x80899680 end:0x80899698
+
+BitDemon/Platform/bdPlatformStreamSocket.cpp:
+	.sbss       start:0x80899698 end:0x808996A8
+
+BaseUtils/Compression/Zlib/trees.c:
 	.text       start:0x804F53A4 end:0x804F7BB4
 
-BaseUtils/uncompr.c:
+BaseUtils/Compression/Zlib/uncompr.c:
 	.text       start:0x804F7BB4 end:0x804F7CDC
 
-BaseUtils/zutil.c:
+BaseUtils/Compression/Zlib/zutil.c:
 	.text       start:0x804F7CDC end:0x804F7D68
 
 BitDemon/Connection/bdConnection.cpp:
