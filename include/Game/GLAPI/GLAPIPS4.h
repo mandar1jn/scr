@@ -9,6 +9,6 @@ class APIPS4 {
   public:
 };
 
-class GLAPIPS4 : public GLBaseAPI_t<APIPS4, APIPS4Name> {
+class GLAPIOrbis : public GLBaseAPI_t<APIPS4, APIPS4Name> {
     virtual void InitAPI();
 };
