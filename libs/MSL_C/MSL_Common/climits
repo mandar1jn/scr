@@ -1,0 +1,6 @@
+#ifndef __MSL_CLIMITS_H
+#define __MSL_CLIMITS_H
+
+#include <limits.h>
+
+#endif

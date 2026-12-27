@@ -1,0 +1,7 @@
+#ifndef __MSL_CSETJMP_H
+#define __MSL_CSETJMP_H
+
+// Technically different, longjmp is more restricted. https://www.nxp.jp/docs/en/reference-manual/MSLCPPRM.pdf
+#include <setjmp.h>
+
+#endif

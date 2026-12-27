@@ -1,14 +1,90 @@
 #include "locale.h"
 
-#include "ctype.h"
-#include "stdlib.h"
-#include "wctype.h"
+#include <ctype.h>
+#include <stdlib.h>
+#include <wctype.h>
+
+struct _loc_ctype_cmpt {
+    char CmptName[0x8];
+    unsigned short* ctype_map_ptr;
+    unsigned char* upper_map_ptr;
+    unsigned char* lower_map_ptr;
+    unsigned short* wctype_map_ptr;
+    wchar_t* wupper_map_ptr;
+    wchar_t* wlower_map_ptr;
+    int (*decode_mb)(wchar_t*, char*, unsigned long);
+    int (*encode_wc)(char*, wchar_t);
+};
+
+struct _loc_coll_cmpt {
+    char CmptName[0x8];
+    int char_start_value;
+    int char_coll_tab_size;
+    short char_spec_accents;
+    unsigned short* char_coll_table_ptr;
+    unsigned short* wchar_coll_seq_ptr;
+};
+
+struct _loc_mon_cmpt {
+    char CmptName[0x8];
+    char* mon_decimal_point;
+    char* mon_thousands_sep;
+    char* mon_grouping;
+    char* positive_sign;
+    char* negative_sign;
+    char* currency_symbol;
+    char frac_digits;
+    char p_cs_precedes;
+    char n_cs_precedes;
+    char p_sep_by_space;
+    char n_sep_by_space;
+    char p_sign_posn;
+    char n_sign_posn;
+    char* int_curr_symbol;
+    char int_frac_digits;
+    char int_p_cs_precedes;
+    char int_n_cs_precedes;
+    char int_p_sep_by_space;
+    char int_n_sep_by_space;
+    char int_p_sign_posn;
+    char int_n_sign_posn;
+};
+
+struct _loc_num_cmpt {
+    char CmptName[0x8];
+    char* decimal_point;
+    char* thousands_sep;
+    char* grouping;
+};
+
+struct _loc_time_cmpt {
+    char CmptName[0x8];
+    char* am_pm;
+    char* DateTime_Format;
+    char* Twelve_hr_format;
+    char* Date_Format;
+    char* Time_Format;
+    char* Day_Names;
+    char* MonthNames;
+    char* TimeZone;
+};
+
+struct __locale {
+    struct __locale* next_locale;
+    char locale_name[0x30];
+    struct _loc_coll_cmpt* coll_cmpt_ptr;
+    struct _loc_ctype_cmpt* ctype_cmpt_ptr;
+    struct _loc_mon_cmpt* mon_cmpt_ptr;
+    struct _loc_num_cmpt* num_cmpt_ptr;
+    struct _loc_time_cmpt* time_cmpt_ptr;
+};
 
 struct lconv __lconv = { ".", "", "", "", "", "", "", "", "", 127, 127, 127, 127, 127, 127, 127, "", 127, 127, 127, 127, 127, 127,
     127 };
 
-struct _loc_ctype_cmpt _loc_ctyp_C = { "C", &__ctype_mapC[0], &__upper_mapC[0], &__lower_mapC[0], &__wctype_mapC[0],
-    &__wupper_mapC[0], &__wlower_mapC[0], __mbtowc_noconv, __wctomb_noconv };
+struct _loc_ctype_cmpt _loc_ctyp_C = { "C", (unsigned short*)&__ctype_mapC[0], (unsigned char*)&__upper_mapC[0],
+    (unsigned char*)&__lower_mapC[0], (unsigned short*)&__wctype_mapC[0], (wchar_t*)&__wupper_mapC[0],
+    (wchar_t*)&__wlower_mapC[0], __mbtowc_noconv, __wctomb_noconv };
 
 unsigned short char_coll_tableC[0x60] = { 0x01, 0x02, 0x03, 0x04, 0x05, 0x06, 0x07, 0x08, 0x09, 0x0A, 0x0B, 0x0C, 0x0D, 0x0E,
     0x0F, 0x10, 0x21, 0x22, 0x23, 0x24, 0x25, 0x26, 0x27, 0x28, 0x29, 0x2A, 0x11, 0x12, 0x13, 0x14, 0x15, 0x16, 0x17, 0x2B, 0x2D,

@@ -215,7 +215,7 @@ cflags_base = [
     f"-i build/{config.version}/include",
     f"-DBUILD_VERSION={version_num}",
     f"-DVERSION_{config.version}",
-    "-i libs/MSL_C",
+    "-i libs/MSL_C/MSL_Common",
 ]
 
 # Debug flags
@@ -3136,7 +3136,7 @@ config.libs = [
             Object(MatchingFor("SKNE52"), "MSL_C/MSL_Common_Embedded/Math/Double_precision/w_exp.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/e_rem_pio2.c"),
             Object(NonMatching, "MSL_C/MSL_Common/mem_funcs.c"),
-            Object(MatchingFor("SKNE52"), "MSL_C/PPC_EABI/abort_exit_ppc_eabi.c"),
+            Object(NonMatching, "MSL_C/PPC_EABI/abort_exit_ppc_eabi.c"),
             Object(NonMatching, "MSL_C/MSL_Common/ansi_files.c"),
             Object(NonMatching, "MSL_C/MSL_Common/mem.c"),
             Object(NonMatching, "MSL_C/MSL_Common/alloc.c"),

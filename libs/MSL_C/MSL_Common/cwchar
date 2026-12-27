@@ -1,0 +1,6 @@
+#ifndef __MSL_CWCHAR_H
+#define __MSL_CWCHAR_H
+
+#include <wchar.h>
+
+#endif

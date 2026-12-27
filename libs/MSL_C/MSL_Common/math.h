@@ -7,6 +7,16 @@
 #define FP_NORMAL UNDEFINED
 #define FP_SUBNORMAL UNDEFINED
 
+double __ieee754_acos(double x);
+double __ieee754_asin(double x);
+double __ieee754_atan2(double y, double x);
+double __ieee754_exp(double x);
+double __ieee754_fmod(double x, double y);
+double __ieee754_log(double x);
+double __ieee754_log10(double x);
+double __ieee754_pow(double x, double y);
+double __ieee754_sqrt(double x);
+
 int __fpclassify(long double x);
 int __fpclassifyd(double x);
 int __fpclassifyf(float x);
@@ -49,9 +59,9 @@ long double floorl(long double);
 double fmod(double x, double y);
 float fmodf(float, float);
 long double fmodl(long double, long double);
-double frexp(double value, int *exp);
-float frexpf(float, int *);
-long double frexpl(long double, int *);
+double frexp(double value, int* exp);
+float frexpf(float, int*);
+long double frexpl(long double, int*);
 // int isgreater(x, y);
 // int isgreaterless(x, y)
 // int isless(x, y);
@@ -66,9 +76,9 @@ long double logl(long double);
 double log10(double x);
 float log10f(float);
 long double log10l(long double);
-double modf(double value, double *iptr);
-float modff(float value, float *iptr);
-long double modfl(long double value, long double *iptr);
+double modf(double value, double* iptr);
+float modff(float value, float* iptr);
+long double modfl(long double value, long double* iptr);
 double pow(double x, double y);
 float powf(float, float x);
 long double powl(long double, long double x);
@@ -116,13 +126,13 @@ double lgamma(double x);
 double log1p(double x);
 double log2(double x);
 double logb(double x);
-double nan(const char *tagp);
+double nan(const char* tagp);
 double nearbyint(double x);
 // float nextafter(float x, float y);
 // double nextafter(double x, double y);
 // long double nextafter(long double x, long double y);
 double remainder(double x, double y);
-double remquo(double x, double y, int *quo);
+double remquo(double x, double y, int* quo);
 double rint(double x);
 long int rinttol(double x);
 double round(double x);

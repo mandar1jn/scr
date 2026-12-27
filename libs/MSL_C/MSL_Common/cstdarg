@@ -1,0 +1,11 @@
+#ifndef __MSL_STDARG_H
+#define __MSL_STDARG_H
+
+// TODO: Technically different content according to https://www.nxp.jp/docs/en/reference-manual/MSLCPPRM.pdf
+/*
+If the second parameter of va_start is declared with a function, array, reference type or
+with a type for which there is no parameter, the behavior is undefined
+*/
+#include <stdarg.h>
+
+#endif

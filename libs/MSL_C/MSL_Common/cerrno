@@ -1,0 +1,6 @@
+#ifndef __MSL_CERRNO_H
+#define __MSL_CERRNO_H
+
+#include <errno.h>
+
+#endif

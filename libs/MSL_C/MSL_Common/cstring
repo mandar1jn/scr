@@ -1,0 +1,6 @@
+#ifndef __MSL_CSTRING_H
+#define __MSL_CSTRING_H
+
+#include <string.h>
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef __MSL_CSTDLIB_H
+#define __MSL_CSTDLIB_H
+
+#include <stdlib.h>
+
+#endif

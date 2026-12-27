@@ -1,0 +1,6 @@
+#ifndef __MSL_CMATH_H
+#define __MSL_CMATH_H
+
+#include <math.h>
+
+#endif

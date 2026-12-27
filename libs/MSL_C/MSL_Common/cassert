@@ -1,0 +1,6 @@
+#ifndef __MSL_CASSERT_H
+#define __MSL_CASSERT_H
+
+#include <assert.h>
+
+#endif

@@ -1,0 +1,6 @@
+#ifndef __MSL_CSTDINT_H
+#define __MSL_CSTDINT_H
+
+#include <stdint.h>
+
+#endif

@@ -2,6 +2,8 @@
 
 #include "GL/GLBaseAPI.h"
 
+#include <stddef.h>
+
 extern const char APIWIIUName[8];
 
 enum WiiUMoteExtensions_e {

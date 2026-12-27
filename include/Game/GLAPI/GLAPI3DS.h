@@ -2,6 +2,8 @@
 
 #include "GL/GLBaseAPI.h"
 
+#include <cstddef>
+
 extern const char API3DSName[7];
 
 enum StreetPassResults_e {

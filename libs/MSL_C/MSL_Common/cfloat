@@ -1,0 +1,6 @@
+#ifndef __MSL_CFLOAT_H
+#define __MSL_CFLOAT_H
+
+#include <float.h>
+
+#endif

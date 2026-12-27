@@ -1,12 +1,12 @@
 #include "stdlib.h"
-#include <signal.h>
+// #include <signal.h>
 #include <stdlib.h>
 
 int __aborting = 0;
 void (*__stdio_exit)(void) = 0;
 
 void abort() {
-  raise(1);
-  __aborting = 1;
-  exit(1);
+    //   raise(1);
+    __aborting = 1;
+    exit(1);
 }

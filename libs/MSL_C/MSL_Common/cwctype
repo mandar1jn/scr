@@ -1,0 +1,6 @@
+#ifndef __MSL_CWCTYPE_H
+#define __MSL_CWCTYPE_H
+
+#include <wctype.h>
+
+#endif

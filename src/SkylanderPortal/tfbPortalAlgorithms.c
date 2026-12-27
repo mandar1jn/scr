@@ -1,6 +1,6 @@
 #include "tfbPortalAlgorithms.h"
 
-#include "string.h"
+#include <string.h>
 
 static const char UNUSED_tfbPortalAlgorithms_CardCodeToInteger_table[] = { 0, 1, 2, 3, 4, 5, 6, 7, -1, -1, -1, -1, -1, -1, -1, -1,
     8, 9, 10, -1, 11, 12, 13, -1, 14, 15, 16, 17, 18, -1, 19, 20, 21, 22, 23, -1, 24, 25, 26, 27, 28 };
