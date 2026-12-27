@@ -215,6 +215,7 @@ cflags_base = [
     f"-i build/{config.version}/include",
     f"-DBUILD_VERSION={version_num}",
     f"-DVERSION_{config.version}",
+    "-i libs/MSL_C",
 ]
 
 # Debug flags
@@ -250,7 +251,7 @@ cflags_rel = [
     "-sdata2 0",
 ]
 
-cflags_msl = [*cflags_base, "-O4,s", "-func_align 4", "-i libs/MSL_C/Common", "-i libs/MSL_C/Embedded", "-i libs/RVL_SDK/include"]
+cflags_msl = [*cflags_base, "-O4,s", "-func_align 4", "-i libs/RVL_SDK/include"]
 
 config.linker_version = "Wii/1.7"
 
@@ -281,7 +282,7 @@ def EngineLib(lib_name: str, objects: List[Object]) -> Dict[str, Any]:
     return {
         "lib": lib_name,
         "mw_version": "Wii/1.7",
-        "cflags": [*cflags_base, "-opt off,peephole", "-i include/Game", "-inline noauto", "-use_lmw_stmw=on"],
+        "cflags": [*cflags_base, "-opt off,peephole", "-inline off", "-use_lmw_stmw=on", "-i include/Game", "-i src/BaseUtils"],
         "progress_category": "engine",
         "objects": objects,
     }
@@ -370,7 +371,6 @@ def SkylanderPortalLib(lib_name: str, objects: List[Object]) -> Dict[str, Any]:
             "-str pool,readonly",
             "-func_align 4",
             "-i include/SkylanderPortal",
-            "-i libs/MSL_C/Common",
         ],
         "progress_category": "portal",
         "objects": objects,
@@ -426,7 +426,6 @@ def LibTom(lib_name: str, objects: List[Object]) -> Dict[str, Any]:
             "-DLTC_NO_PKCS",
             # "-DPKCS_1", - already defined by tomcrypt_custom at line 303
             "-DLTC_DER",
-            "-i libs/MSL_C/Common",
             "-i src/LibTom/Math",
             "-i src/LibTom/Crypt/src/headers",
         ],
@@ -439,7 +438,16 @@ def BaseUtils(lib_name: str, objects: List[Object]) -> Dict[str, Any]:
     return {
         "lib": lib_name,
         "mw_version": "Wii/1.7",
-        "cflags": [*cflags_base, "-opt off", "-use_lmw_stmw on", "-schedule on", "-str pool,readonly", "-cwd source", "-i include/BaseUtils", "-i libs/MSL_C/Common"],
+        "cflags": [
+            *cflags_base,
+            "-opt off",
+            "-use_lmw_stmw on",
+            "-schedule on",
+            "-str pool,readonly",
+            "-cwd source",
+            "-i include/BaseUtils",
+            "-i src/BaseUtils",
+        ],
         "progress_category": "baseutils",
         "objects": objects,
     }
@@ -449,7 +457,13 @@ def LuaLib(lib_name: str, objects: List[Object]) -> Dict[str, Any]:
     return {
         "lib": lib_name,
         "mw_version": "Wii/1.7",
-        "cflags": [*cflags_base, "-opt off", "-pool off", "-func_align 4", "-i src/Lua", "-i libs/MSL_C/Common"],
+        "cflags": [
+            *cflags_base,
+            "-opt off",
+            "-pool off",
+            "-func_align 4",
+            "-i src/Lua",
+        ],
         "progress_category": "lua",
         "objects": objects,
     }

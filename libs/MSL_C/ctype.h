@@ -1,8 +1,5 @@
-#pragma once
-
-#ifdef __cplusplus
-extern "C" {
-#endif
+#ifndef __MSL_CTYPE_H
+#define __MSL_CTYPE_H
 
 #define ctype_alpha 0x0001
 #define ctype_blank 0x0002
@@ -22,10 +19,23 @@ extern const unsigned short __ctype_mapC[0x100];
 extern const unsigned char __lower_mapC[0x100];
 extern const unsigned char __upper_mapC[0x100];
 
+// TODO: according to
+// https://www.nxp.com/docs/en/reference-manual/MSL_C_Reference.pdf technically
+// all macros
 int isalnum(int c);
+int isalpha(int c);
+int isblank(int c);
+int iscntrl(int c);
 int isdigit(int c);
+int isgraph(int c);
+int islower(int c);
+int isprint(int c);
+int ispunct(int c);
+int isspace(int c);
+int isupper(int c);
+int isxdigit(int c);
+// Not macros
+int tolower(int c);
 int toupper(int c);
 
-#ifdef __cplusplus
-};
 #endif
