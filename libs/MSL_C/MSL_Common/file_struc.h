@@ -3,31 +3,54 @@
 
 #include <ansi_parms.h>
 
-struct __file_modes {
-    char temp;
-    // TODO: figure out offsets
-    // unsigned int open_mode;
-    // __offset(0x0);
-    // unsigned int io_mode;
-    // __offset(0x0);
-    // unsigned int buffer_mode;
-    // __offset(0x0);
-    // unsigned int file_kind;
-    // __offset(0x0);
-    // unsigned int file_orientation;
-    // __offset(0x0);
-    // unsigned int binary_io;
+enum __file_kinds {
+    __closed_file,
+    __disk_file,
+    __console_file,
+    __unavailable_file
 };
 
-struct __file_state {
-    char temp;
-    // unsigned int io_state;
-    // __offset(0x0);
-    // unsigned int free_buffer;
-    // __offset(0x1);
-    // unsigned char eof;
-    // unsigned char error;
+enum __open_modes {
+    __must_exist,
+    __create_if_necessary,
+    __create_or_truncate
 };
+
+enum __file_orientation {
+    __unoriented,
+    __char_oriented,
+    __wide_oriented
+};
+
+enum __io_modes {
+    __read = 1,
+    __write = 2,
+    __read_write = 3,
+    __append = 4
+};
+
+typedef struct __file_modes {
+    unsigned int open_mode        : 2;
+    unsigned int io_mode          : 3;
+    unsigned int buffer_mode      : 2;
+    unsigned int file_kind        : 3;
+    unsigned int file_orientation : 2;
+    unsigned int binary_io        : 1;
+} __file_modes;
+
+enum __io_states {
+    __neutral,
+    __writing,
+    __reading,
+    __rereading
+};
+
+typedef struct __file_state {
+    unsigned int io_state    : 3;
+    unsigned int free_buffer : 1;
+    unsigned char eof;
+    unsigned char error;
+} __file_state;
 
 struct _FILE {
     unsigned long handle;
@@ -36,6 +59,8 @@ struct _FILE {
     unsigned char is_dynamically_allocated;
     unsigned char char_buffer;
     unsigned char char_buffer_overflow;
+    unsigned char ungetc_buffer[0x2];
+    unsigned short ungetwc_buffer[0x2];
     unsigned long position;
     unsigned char* buffer;
     unsigned long buffer_size;
