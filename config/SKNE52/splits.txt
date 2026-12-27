@@ -1757,7 +1757,7 @@ MSL_C/MSL_Common/wstring.c:
 MSL_C/MSL_Common/wchar_io.c:
 	.text       start:0x80297CD8 end:0x80297D54
 
-RVL_SDK/os/time.dolphin.c:
+MSL_C/PPC_EABI/time.dolphin.c:
 	.text       start:0x80297D54 end:0x80297D90
 
 MSL_C/PPC_EABI/uart_console_io_gcn.c:

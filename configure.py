@@ -3147,7 +3147,7 @@ config.libs = [
             Object(NonMatching, "MSL_C/MSL_Common/file_io.c"),
             Object(NonMatching, "MSL_C/MSL_Common/secure_error.c"),
             Object(NonMatching, "MSL_C/MSL_Common/scanf.c"),
-            Object(NonMatching, "MSL_C/PPC_EABI/math_ppc.c"),
+            Object(MatchingFor("SKNE52"), "MSL_C/PPC_EABI/math_ppc.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/k_sin.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/s_sin.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/s_tan.c"),

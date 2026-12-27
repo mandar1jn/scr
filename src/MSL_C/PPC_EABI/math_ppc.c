@@ -1,9 +1,10 @@
 #include "math.h"
+
 #include <math.h>
 
 double log2(double x) {
-  static double f = 1.442695040888963387;
-  return log(x) * f;
+    const double f = 1.442695040888963387;
+    return log(x) * f;
 }
 
-double nan(const char *tagp) {}
+double nan(const char* tagp) {}
