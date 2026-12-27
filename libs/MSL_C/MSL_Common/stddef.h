@@ -10,7 +10,7 @@ typedef unsigned long int size_t;
 typedef long int ptrdiff_t;
 
 #ifndef __cplusplus
-typedef int wchar_t;
+typedef unsigned short wchar_t;
 #endif
 
 #endif

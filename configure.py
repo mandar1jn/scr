@@ -3131,7 +3131,7 @@ config.libs = [
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/s_cos.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/e_fmod.c"),
             Object(NonMatching, "MSL_C/MSL_Common_Embedded/Math/Double_precision/e_sqrt.c"),
-            Object(NonMatching, "MSL_C/MSL_Common/rand.c"),
+            Object(MatchingFor("SKNE52"), "MSL_C/MSL_Common/rand.c"),
             Object(MatchingFor("SKNE52"), "MSL_C/MSL_Common/errno.c"),
             Object(NonMatching, "MSL_C/MSL_Common/wchar_io.c"),
             Object(MatchingFor("SKNE52"), "MSL_C/MSL_Common_Embedded/Math/Double_precision/w_exp.c"),
