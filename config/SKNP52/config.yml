@@ -4,10 +4,8 @@ object: sys/main.dol
 hash: 78893e33fbae053d588d40ccd2cbde161cef4839
 symbols: config/SKNP52/symbols.txt
 splits: config/SKNP52/splits.txt
-# common_start: 0x806E2EE8
+common_start: 0x806E2D80
 
-# Change this to match the linker version.
-# See config.example.yml for a list.
 mw_comment_version: 15
 
 symbols_known: true
@@ -15,13 +13,10 @@ symbols_known: true
 extract:
   - symbol: sgEmbeddedPakData
     header: Game/GE/sgEmbeddedPakData.inc
-  # - symbol: XFontBitmap
-  #   header: Game/xfont/XFontBitmap.inc
 
-# TODO: add `34f484c196a150a9fa5ee7efc96b88c1dddcab31  build/SKNP52/gamelogic/gamelogic.rso` to build.sha1. Currently not matching.
-# modules:
-#   - object: files/Data/gamelogic.rso
-#     hash: 34f484c196a150a9fa5ee7efc96b88c1dddcab31
-#     kind: rso
-#     symbols: config/SKNP52/gamelogic/symbols.txt
-#     splits: config/SKNP52/gamelogic/splits.txt
+modules:
+  - object: files/Data/gamelogic.rso
+    hash: 34f484c196a150a9fa5ee7efc96b88c1dddcab31
+    kind: rso
+    symbols: config/SKNP52/gamelogic/symbols.txt
+    splits: config/SKNP52/gamelogic/splits.txt

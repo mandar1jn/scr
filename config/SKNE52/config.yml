@@ -6,8 +6,6 @@ symbols: config/SKNE52/symbols.txt
 splits: config/SKNE52/splits.txt
 common_start: 0x806E2D80
 
-# Change this to match the linker version.
-# See config.example.yml for a list.
 mw_comment_version: 15
 
 symbols_known: true
@@ -15,8 +13,6 @@ symbols_known: true
 extract:
   - symbol: sgEmbeddedPakData
     header: Game/GE/sgEmbeddedPakData.inc
-  # - symbol: XFontBitmap
-  #   header: Game/xfont/XFontBitmap.inc
 
 modules:
   - object: files/Data/gamelogic.rso
