@@ -536,7 +536,7 @@ config.libs = [
             Object(NonMatching, "Runtime/NMWException.cpp", extra_cflags=["-Cpp_exceptions on"]),
             Object(NonMatching, "Runtime/ptmf.c"),
             Object(NonMatching, "Runtime/Gecko_ExceptionPPC.cpp", extra_cflags=["-Cpp_exceptions on"]),
-            Object(MatchingFor("SKNE52"), "Runtime/__va_arg.c"),
+            Object(MatchingFor("SKNE52", "SKNP52"), "Runtime/__va_arg.c"),
             Object(MatchingFor("SKNE52"), "Runtime/global_destructor_chain.c"),
             Object(NonMatching, "Runtime/runtime.c"),
             Object(NonMatching, "Runtime/__init_cpp_exceptions.cpp"),
@@ -1463,7 +1463,7 @@ config.libs = [
     EngineLib(
         "Engine",
         [
-            Object(Matching, "Engine/wii/GEEmbeddedPak_wii.cpp"),
+            Object(MatchingFor("SKNE52", "SKNP52"), "Engine/wii/GEEmbeddedPak_wii.cpp"),
             Object(NonMatching, "Engine/wii/GEEngineMgr_wii.cpp"),
             Object(NonMatching, "Engine/GEEngineMgr.cpp"),
             Object(NonMatching, "Engine/wii/GEErrorHandler_wii.cpp"),
@@ -3647,9 +3647,9 @@ config.libs = [
     SkylanderPortalLib(
         "skylanderportal.wii.profile",
         [
-            Object(Matching, "SkylanderPortal/tfbSpyroTagCustomize.cpp"),
+            Object(MatchingFor("SKNE52", "SKNP52"), "SkylanderPortal/tfbSpyroTagCustomize.cpp"),
             Object(NonMatching, "SkylanderPortal/tfbPortalDriver.cpp"),
-            Object(Matching, "SkylanderPortal/tfbPortalAlgorithms.c", extra_cflags=["-lang c++", "-schedule off"]),
+            Object(MatchingFor("SKNE52", "SKNP52"), "SkylanderPortal/tfbPortalAlgorithms.c", extra_cflags=["-lang c++", "-schedule off"]),
             Object(NonMatching, "SkylanderPortal/tfbSpyroTag.cpp", extra_cflags=["-schedule off"]),
         ],
     ),

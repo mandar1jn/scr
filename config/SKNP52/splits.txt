@@ -14,8 +14,11 @@ Sections:
 	.sdata2     type:rodata align:32
 	.sbss2      type:bss align:32
 
-Egnine/wii/GEEmbeddedPak_wii.cpp:
+Engine/wii/GEEmbeddedPak_wii.cpp:
 	wii_embedded start:0x80577FE0 end:0x806387E8
+
+Runtime/__va_arg.c:
+	.text       start:0x80257398 end:0x80257460
 
 Runtime/__init_cpp_exceptions.cpp:
 	.text       start:0x802586DC end:0x8025874C
