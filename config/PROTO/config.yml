@@ -5,10 +5,8 @@ hash: d434f1a7d09d297447775cc6d30820fb2c4b3074
 symbols: config/PROTO/symbols.txt
 splits: config/PROTO/splits.txt
 # map: orig/PROTO/files/goliath.engine.wii.profile.MAP
-# common_start: 0x8077D228
+common_start: 0x8077D228
 
-# Change this to match the linker version.
-# See config.example.yml for a list.
 mw_comment_version: 15
 
 symbols_known: true

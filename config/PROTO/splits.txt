@@ -191,10 +191,12 @@ Engine/Audio2/ADWwiseFileReader.cpp:
 	.text       start:0x80057150 end:0x8005C740
 	.ctors      start:0x8058554C end:0x80585550
 	.rodata     start:0x80585DD0 end:0x80585ED0
+	.bss        start:0x806D17C0 end:0x806D1B50
 
 Engine/Audio2/ADAudioWwise.cpp:
 	.text       start:0x8005C740 end:0x8005D1E0
 	.ctors      start:0x80585550 end:0x80585554
+	.bss        start:0x806D1B50 end:0x806D2108
 
 Engine/Audio2/wii/ADAudioWwise_wii.cpp:
 	.text       start:0x8005D1E0 end:0x8005D280
@@ -246,6 +248,7 @@ Engine/GameLogic/GLAPIBSpline.cpp:
 Engine/Audio2/ADAudioInput.cpp:
 	.text       start:0x8007F6A0 end:0x8007FC00
 	.ctors      start:0x80585564 end:0x80585568
+	.bss        start:0x806D2108 end:0x806D22D0
 
 Engine/GameLogic/GLAPIDecal.cpp:
 	.text       start:0x8007FC00 end:0x80080250
@@ -335,6 +338,7 @@ Engine/GameLogic/GLAPIOnline.cpp:
 Engine/GameLogic/GLAPIDebug.cpp:
 	.text       start:0x800AA620 end:0x800AD090
 	.ctors      start:0x80585570 end:0x80585574
+	.bss        start:0x806D23D0 end:0x806D23E8
 
 Engine/GameLogic/GLAPIOrbis.cpp:
 	.text       start:0x800AD090 end:0x800AD2F0
@@ -5145,6 +5149,7 @@ BitDemon/Socket/bdNATTravClient.cpp:
 	extabindex  start:0x8001A0C0 end:0x8001A408
 	.text       start:0x80550D04 end:0x805541F8
 	.ctors      start:0x80585780 end:0x80585784
+	.bss        start:0x808943C8 end:0x80895F38 align:4 common
 
 BitDemon/Socket/bdNATTravClientData.cpp:
 	extab       start:0x800125A0 end:0x80012648
@@ -5769,7 +5774,7 @@ LibTom/Math/bn_mp_invmod_slow.c:
 
 SkylanderPortal/tfbPortalDriver.cpp:
 	.text       start:0x8057605C end:0x8057B528
-	.rodata     start:0x805BD6F0 end:0x805BDF9F
+	.rodata     start:0x805BD6F0 end:0x805BDFA0
 	.data       start:0x80610CF8 end:0x80610E38
 	.sdata      start:0x808983C8 end:0x808983D8
 	.sbss       start:0x808996C0 end:0x808996D8
@@ -5777,9 +5782,8 @@ SkylanderPortal/tfbPortalDriver.cpp:
 
 SkylanderPortal/tfbSpyroTag.cpp:
 	.text       start:0x8057B528 end:0x80583928
-	.rodata     start:0x805BDFA0 end:0x805BDFAC
+	.rodata     start:0x805BDFA0 end:0x805BDFB0
 	.data       start:0x80610E38 end:0x80610F7C
-	.bss        start:0x8077D1E8 end:0x8077D228
 	.bss        start:0x80895F38 end:0x80895F78 align:4 common
 	.sbss       start:0x808996D8 end:0x808996E8
 	.sdata2     start:0x8089D468 end:0x8089D474
