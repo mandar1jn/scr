@@ -20,16 +20,25 @@ Engine/wii/GEEmbeddedPak_wii.cpp:
 Engine/API/APIBaseObject.cpp:
 	.text       start:0x8001ADE0 end:0x8001B800
 	.rodata     start:0x805857C0 end:0x80585820
-	.data       start:0x805C0AA0 end:0x805C0AD4
+	.data       start:0x805C0AA0 end:0x805C0AD8
+	.sbss       start:0x808983E0 end:0x80898400
+	.sdata2     start:0x80899700 end:0x80899728
 
 Engine/GEEngineMgr.cpp:
 	.text       start:0x8001B800 end:0x80020850
 	.ctors      start:0x80585504 end:0x80585508
 	.rodata     start:0x80585820 end:0x80585B68
+	.data       start:0x805C0AD8 end:0x805C0B30
+	.sdata      start:0x80895FC0 end:0x80896000
+	.sbss       start:0x80898400 end:0x808984A0
+	.sdata2     start:0x80899728 end:0x80899768
 
 Engine/Animation/ANMaterialAnim.cpp:
 	.text       start:0x80020850 end:0x800221D0
 	.ctors      start:0x80585508 end:0x8058550C
+	.data       start:0x805C0B30 end:0x805C0B80
+	.sdata      start:0x80896000 end:0x80896008
+	.sdata2     start:0x80899768 end:0x80899788
 
 Engine/Animation/ANAnimationKFAdd.cpp:
 	.text       start:0x800221D0 end:0x80022B40
