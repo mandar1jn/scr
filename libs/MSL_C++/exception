@@ -1,0 +1,10 @@
+#ifndef __MSL_EXCEPTION_H
+#define __MSL_EXCEPTION_H
+
+namespace std {
+    typedef void (*terminate_handler)();
+
+    void terminate();
+}
+
+#endif

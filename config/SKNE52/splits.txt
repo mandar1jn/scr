@@ -1605,6 +1605,7 @@ Runtime/NMWException.cpp:
 	extab       start:0x80006740 end:0x80006790
 	extabindex  start:0x80013280 end:0x800132C8
 	.text       start:0x80287760 end:0x80287E10
+	.sdata      start:0x80896908 end:0x80896910
 
 Runtime/ptmf.c:
 	.text       start:0x80287E10 end:0x80287F58

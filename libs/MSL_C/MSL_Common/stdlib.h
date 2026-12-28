@@ -4,6 +4,10 @@
 #include <div_t.h>
 #include <stddef.h>
 
+#ifdef __cplusplus
+extern "C" {
+#endif
+
 #define EXIT_FAILURE 1
 #define EXIT_SUCCESS 0
 
@@ -52,5 +56,9 @@ void* vec_malloc(size_t size);
 void* vec_realloc(void* ptr, size_t size);
 size_t wcstombs(char* s, const wchar_t* pwcs, size_t n);
 int wctomb(char* s, wchar_t wchar);
+
+#ifdef __cplusplus
+}
+#endif
 
 #endif

@@ -75,7 +75,7 @@ void BaseObject::SetStateFn(unsigned int _uiStateIndex, void (BaseObject::*pStat
     state.pPostLogicStateFn = pPostLogicStateFn;
     state.uiParentState = _uiParentState;
 
-    unsigned int uiStateDepth = 0;
+    unsigned int uiStateDepth;
     unsigned int uiCurrentState = _uiStateIndex;
 
     while (uiCurrentState < 0xFF) {

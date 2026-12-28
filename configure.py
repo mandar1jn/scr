@@ -216,6 +216,7 @@ cflags_base = [
     f"-DBUILD_VERSION={version_num}",
     f"-DVERSION_{config.version}",
     "-i libs/MSL_C/MSL_Common",
+    "-i libs/MSL_C++",
 ]
 
 # Debug flags
@@ -241,6 +242,7 @@ cflags_runtime = [
     "-gccinc",
     "-common off",
     "-inline auto",
+    "-func_align 4",
     "-i libs/Runtime/include",
 ]
 
@@ -282,7 +284,7 @@ def EngineLib(lib_name: str, objects: List[Object]) -> Dict[str, Any]:
     return {
         "lib": lib_name,
         "mw_version": "Wii/1.7",
-        "cflags": [*cflags_base, "-opt off,peephole", "-inline off", "-use_lmw_stmw=on", "-i include/Game", "-i src/BaseUtils"],
+        "cflags": [*cflags_base, "-opt off,peephole", "-inline off", "-schedule on", "-use_lmw_stmw=on", "-i include/Game", "-i src/BaseUtils"],
         "progress_category": "engine",
         "objects": objects,
     }
@@ -529,15 +531,13 @@ config.libs = [
         "cflags": cflags_runtime,
         "progress_category": "sdk",
         "objects": [
-            Object(NonMatching, "Runtime/New.c"),
             Object(NonMatching, "Runtime/Gecko_setjmp.c"),
             Object(NonMatching, "Runtime/__mem.c"),
-            Object(NonMatching, "Runtime/GCN_mem_alloc.c"),
-            Object(NonMatching, "Runtime/NMWException.cpp"),
+            Object(NonMatching, "Runtime/NMWException.cpp", extra_cflags=["-Cpp_exceptions on"]),
             Object(NonMatching, "Runtime/ptmf.c"),
-            Object(NonMatching, "Runtime/Gecko_ExceptionPPC.cpp"),
-            Object(NonMatching, "Runtime/__va_arg.c"),
-            Object(NonMatching, "Runtime/global_destructor_chain.c"),
+            Object(NonMatching, "Runtime/Gecko_ExceptionPPC.cpp", extra_cflags=["-Cpp_exceptions on"]),
+            Object(MatchingFor("SKNE52"), "Runtime/__va_arg.c"),
+            Object(MatchingFor("SKNE52"), "Runtime/global_destructor_chain.c"),
             Object(NonMatching, "Runtime/runtime.c"),
             Object(NonMatching, "Runtime/__init_cpp_exceptions.cpp"),
         ],
