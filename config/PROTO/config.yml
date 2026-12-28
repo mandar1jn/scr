@@ -1,10 +1,10 @@
 # See config.example.yml for documentation.
-object_base: orig/SKNE52
+object_base: orig/PROTO
 object: sys/main.dol
 hash: d434f1a7d09d297447775cc6d30820fb2c4b3074
-symbols: config/SKNE52/symbols.txt
-splits: config/SKNE52/splits.txt
-# map: orig/SKNE52/files/goliath.engine.wii.profile.MAP
+symbols: config/PROTO/symbols.txt
+splits: config/PROTO/splits.txt
+# map: orig/PROTO/files/goliath.engine.wii.profile.MAP
 # common_start: 0x8077D228
 
 # Change this to match the linker version.
@@ -23,6 +23,6 @@ modules:
   - object: files/Data/gamelogic.rso
     hash: ecea711e4b2a8c8d083c7b1f982b6cd86ba7f946
     kind: rso
-    symbols: config/SKNE52/gamelogic/symbols.txt
-    splits: config/SKNE52/gamelogic/splits.txt
-#map: orig/SKNE52/files/Data/gamelogic.plf.map
+    symbols: config/PROTO/gamelogic/symbols.txt
+    splits: config/PROTO/gamelogic/splits.txt
+#map: orig/PROTO/files/Data/gamelogic.plf.map

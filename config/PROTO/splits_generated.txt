@@ -1,4 +1,4 @@
-# Generated from `./build/tools/dtk elf config orig/SKNE52/files/goliath.engine.wii.profile.elf config/SKNE52/`
+# Generated from `./build/tools/dtk elf config orig/PROTO/files/goliath.engine.wii.profile.elf config/PROTO/`
 
 Sections:
 	.init       type:code align:32
