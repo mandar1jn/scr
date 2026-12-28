@@ -31,6 +31,7 @@ DEFAULT_VERSION = 0
 VERSIONS = [
     "PROTO",  # 0
     "SKNP52",  # 1
+    "SKNE52",  # 1
 ]
 
 parser = argparse.ArgumentParser()
@@ -1463,7 +1464,7 @@ config.libs = [
     EngineLib(
         "Engine",
         [
-            Object(MatchingFor("PROTO", "SKNP52"), "Engine/wii/GEEmbeddedPak_wii.cpp"),
+            Object(Matching, "Engine/wii/GEEmbeddedPak_wii.cpp"),
             Object(NonMatching, "Engine/wii/GEEngineMgr_wii.cpp"),
             Object(NonMatching, "Engine/GEEngineMgr.cpp"),
             Object(NonMatching, "Engine/wii/GEErrorHandler_wii.cpp"),
@@ -3647,9 +3648,9 @@ config.libs = [
     SkylanderPortalLib(
         "skylanderportal.wii.profile",
         [
-            Object(MatchingFor("PROTO", "SKNP52"), "SkylanderPortal/tfbSpyroTagCustomize.cpp"),
+            Object(Matching, "SkylanderPortal/tfbSpyroTagCustomize.cpp"),
             Object(NonMatching, "SkylanderPortal/tfbPortalDriver.cpp"),
-            Object(MatchingFor("PROTO", "SKNP52"), "SkylanderPortal/tfbPortalAlgorithms.c", extra_cflags=["-lang c++", "-schedule off"]),
+            Object(Matching, "SkylanderPortal/tfbPortalAlgorithms.c", extra_cflags=["-lang c++", "-schedule off"]),
             Object(NonMatching, "SkylanderPortal/tfbSpyroTag.cpp", extra_cflags=["-schedule off"]),
         ],
     ),

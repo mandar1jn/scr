@@ -1,0 +1,34 @@
+Sections:
+	.init       type:code align:32
+	extab       type:rodata align:32
+	extabindex  type:rodata align:32
+	.text       type:code align:32
+	.ctors      type:rodata align:32
+	.dtors      type:rodata align:32
+	.rodata     type:rodata align:64
+	.data       type:data align:32
+	wii_embedded type:data align:32
+	.bss        type:bss align:64
+	.sdata      type:data align:32
+	.sbss       type:bss align:32
+	.sdata2     type:rodata align:32
+	.sbss2      type:bss align:32
+
+Engine/wii/GEEmbeddedPak_wii.cpp:
+	wii_embedded start:0x80577FE0 end:0x806387E8
+
+Runtime/__init_cpp_exceptions.cpp:
+	.text       start:0x802586E8 end:0x80258758
+	.ctors      start:0x80509AA0 end:0x80509AA4 rename:.ctors$10
+	.dtors      start:0x80509D20 end:0x80509D24 rename:.dtors$10
+	.dtors      start:0x80509D24 end:0x80509D28 rename:.dtors$15
+	.sdata      start:0x807D8970 end:0x807D8978
+
+SkylanderPortal/tfbSpyroTagCustomize.cpp:
+	.text       start:0x80507ED0 end:0x80507ED8
+	.rodata     start:0x8053EEC0 end:0x8053EED0
+	.bss        start:0x807D8388 end:0x807D83B8 align:4 common
+
+SkylanderPortal/tfbPortalAlgorithms.c:
+	.text       start:0x80507ED8 end:0x80509A9C
+	.rodata     start:0x8053EED0 end:0x805419A0
