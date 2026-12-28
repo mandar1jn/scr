@@ -1591,7 +1591,7 @@ MetroTRK/targimpl.c:
 MetroTRK/target_options.c:
 	.text       start:0x8028760C end:0x8028761C
 
-MetroTRK/__exception.c:
+MetroTRK/__exception.s:
 	.init       start:0x80004000 end:0x80005F34
 
 Runtime/__mem.c:

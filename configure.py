@@ -3657,7 +3657,7 @@ config.libs = [
     TRKLib(
         "TRK_Hollywood_Revolution",
         [
-            Object(NonMatching, "MetroTRK/__exception.c"),
+            Object(MatchingFor("PROTO"), "MetroTRK/__exception.s"),
             Object(NonMatching, "MetroTRK/custconn/MWCriticalSection_gc.cpp"),
             Object(NonMatching, "MetroTRK/mainloop.c"),
             Object(NonMatching, "MetroTRK/mem_TRK.c"),
