@@ -43,70 +43,117 @@ Engine/Animation/ANMaterialAnim.cpp:
 Engine/Animation/ANAnimationKFAdd.cpp:
 	.text       start:0x800221D0 end:0x80022B40
 	.ctors      start:0x8058550C end:0x80585510
+	.data       start:0x805C0B80 end:0x805C0BA8
+	.sdata      start:0x80896008 end:0x80896010
+	.sdata2     start:0x80899788 end:0x80899798
 
 Engine/Animation/ANAnimationTransition.cpp:
 	.text       start:0x80022B40 end:0x80024130
 	.ctors      start:0x80585510 end:0x80585514
+	.data       start:0x805C0BA8 end:0x805C0BD0
+	.sdata      start:0x80896010 end:0x80896018
+	.sdata2     start:0x80899798 end:0x808997A8
 
 Engine/Animation/ANAnimationMgr.cpp:
 	.text       start:0x80024130 end:0x80026730
 	.ctors      start:0x80585514 end:0x80585518
 	.rodata     start:0x80585B68 end:0x80585C18
+	.data       start:0x805C0BD0 end:0x805C0D78
+	.sdata2     start:0x808997A8 end:0x808997B8
 
 Engine/Animation/ANAnimationKF.cpp:
 	.text       start:0x80026730 end:0x80028E20
 	.ctors      start:0x80585518 end:0x8058551C
+	.data       start:0x805C0D78 end:0x805C0DA0
+	.sdata      start:0x80896018 end:0x80896020
+	.sdata2     start:0x808997B8 end:0x808997D8
 
 Engine/Animation/ANAnimationTree.cpp:
 	.text       start:0x80028E20 end:0x80029AC0
 	.ctors      start:0x8058551C end:0x80585520
+	.data       start:0x805C0DA0 end:0x805C0DC8
+	.sdata      start:0x80896020 end:0x80896028
+	.sdata2     start:0x808997D8 end:0x808997E8
 
 Engine/Animation/ANAnimSlot.cpp:
 	.text       start:0x80029AC0 end:0x80029EE0
 	.rodata     start:0x80585C18 end:0x80585C20
+	.data       start:0x805C0DC8 end:0x805C0DF0
+	.sdata      start:0x80896028 end:0x80896030
+	.sdata2     start:0x808997E8 end:0x808997F0
 
 Engine/Animation/ANAnimStatic.cpp:
 	.text       start:0x80029EE0 end:0x8002A190
 	.rodata     start:0x80585C20 end:0x80585C28
+	.data       start:0x805C0DF0 end:0x805C0E18
+	.sdata2     start:0x808997F0 end:0x808997F8
 
 Engine/Animation/ANProcedural.cpp:
 	.text       start:0x8002A190 end:0x8002BB70
 	.rodata     start:0x80585C28 end:0x80585C30
+	.data       start:0x805C0E18 end:0x805C0EC8
+	.sdata2     start:0x808997F8 end:0x80899818
 
 Engine/Animation/ANProceduralAutoAdd.cpp:
 	.text       start:0x8002BB70 end:0x8002CAB0
+	.data       start:0x805C0EC8 end:0x805C0F98
+	.sdata2     start:0x80899818 end:0x80899838
 
 Engine/Animation/ANProceduralBanking.cpp:
 	.text       start:0x8002CAB0 end:0x8002D8B0
+	.data       start:0x805C0F98 end:0x805C0FC8
+	.sdata2     start:0x80899838 end:0x80899860
 
 Engine/Animation/ANCamera.cpp:
 	.text       start:0x8002D8B0 end:0x8002DF20
 	.ctors      start:0x80585520 end:0x80585524
+	.sdata      start:0x80896030 end:0x80896038
+	.sdata2     start:0x80899860 end:0x80899870
 
 Engine/Animation/ANConstraint.cpp:
 	.text       start:0x8002DF20 end:0x8002FFA0
+	.sdata      start:0x80896038 end:0x80896040
+	.sdata2     start:0x80899870 end:0x808998A0
 
 Engine/Animation/ANProceduralIK.cpp:
 	.text       start:0x8002FFA0 end:0x800308B0
+	.data       start:0x805C0FC8 end:0x805C0FF8
+	.sbss       start:0x808984A0 end:0x808984A8
+	.sdata2     start:0x808998A0 end:0x808998C0
 
 Engine/Animation/ANProceduralAutoAddInertia.cpp:
 	.text       start:0x800308B0 end:0x800313C0
+	.data       start:0x805C0FF8 end:0x805C1028
+	.sdata      start:0x80896040 end:0x80896050
+	.sdata2     start:0x808998C0 end:0x808998F0
 
 Engine/Animation/ANProceduralBoneTrack.cpp:
 	.text       start:0x800313C0 end:0x80031A00
+	.data       start:0x805C1028 end:0x805C1058
+	.sdata2     start:0x808998F0 end:0x808998F8
 
 Engine/Animation/ANProceduralTransitionAdd.cpp:
 	.text       start:0x80031A00 end:0x80032810
 	.ctors      start:0x80585524 end:0x80585528
+	.data       start:0x805C1058 end:0x805C1080
+	.sdata      start:0x80896050 end:0x80896058
+	.sdata2     start:0x808998F8 end:0x80899910
 
 Engine/Animation/ANProceduralInertia.cpp:
 	.text       start:0x80032810 end:0x80033AF0
+	.data       start:0x805C1080 end:0x805C10B0
+	.sdata      start:0x80896058 end:0x80896060
+	.sdata2     start:0x80899910 end:0x80899930
 
 Engine/Animation/ANProceduralMultiBoneTrack.cpp:
 	.text       start:0x80033AF0 end:0x80034260
+	.data       start:0x805C10B0 end:0x805C10E0
+	.sdata2     start:0x80899930 end:0x80899950
 
 Engine/Animation/ANProceduralTransitionBone.cpp:
 	.text       start:0x80034260 end:0x80034AE0
+	.data       start:0x805C10E0 end:0x805C1110
+	.sdata2     start:0x80899950 end:0x80899958
 
 Engine/Animation/ANProceduralRBToAnim.cpp:
 	.text       start:0x80034AE0 end:0x80034B00
@@ -114,26 +161,41 @@ Engine/Animation/ANProceduralRBToAnim.cpp:
 Engine/Animation/ANCutScene.cpp:
 	.text       start:0x80034B00 end:0x80036F20
 	.ctors      start:0x80585528 end:0x8058552C
+	.sdata      start:0x80896060 end:0x80896068
+	.sdata2     start:0x80899958 end:0x80899970
 
 Engine/Animation/ANProceduralTransitionAuto.cpp:
 	.text       start:0x80036F20 end:0x80037FE0
+	.data       start:0x805C1110 end:0x805C1140
+	.sdata2     start:0x80899970 end:0x80899990
 
 Engine/Animation/ANProceduralUser.cpp:
 	.text       start:0x80037FE0 end:0x800390B0
+	.data       start:0x805C1140 end:0x805C1170
+	.sdata2     start:0x80899990 end:0x808999A0
 
 Engine/Animation/ANCutsceneMgr.cpp:
 	.text       start:0x800390B0 end:0x8003A9F0
 	.ctors      start:0x8058552C end:0x80585530
+	.data       start:0x805C1170 end:0x805C1198
+	.sbss       start:0x808984A8 end:0x808984C0
+	.sdata2     start:0x808999A0 end:0x808999B0
 
 Engine/Animation/ANCutSceneObject.cpp:
 	.text       start:0x8003A9F0 end:0x8003CDD0
 	.ctors      start:0x80585530 end:0x80585534
+	.data       start:0x805C1198 end:0x805C11B8
+	.sdata      start:0x80896068 end:0x80896070
+	.sdata2     start:0x808999B0 end:0x808999D8
 
 Engine/Animation/ANProceduralPhoneme.cpp:
 	.text       start:0x8003CDD0 end:0x8003D6E0
+	.data       start:0x805C11B8 end:0x805C11E8
+	.sdata2     start:0x808999D8 end:0x808999F0
 
 Engine/Animation/ANProceduralTransition.cpp:
 	.text       start:0x8003D6E0 end:0x8003DC80
+	.sdata2     start:0x808999F0 end:0x808999F8
 
 Engine/Animation/ANDebugStack.cpp:
 	.text       start:0x8003DC80 end:0x8003DD40
@@ -144,9 +206,12 @@ Engine/Animation/ANJobs.cpp:
 Engine/Animation/ANCutSceneSoundtrack2.cpp:
 	.text       start:0x8003DEE0 end:0x8003F430
 	.rodata     start:0x80585C30 end:0x80585CB8
+	.data       start:0x805C11E8 end:0x805C11F8
+	.sdata2     start:0x808999F8 end:0x80899A10
 
 Engine/Animation/ANJobsBlend.cpp:
 	.text       start:0x8003F430 end:0x800412A0
+	.sdata2     start:0x80899A10 end:0x80899A30
 
 Engine/Animation/ANAPIStack.cpp:
 	.text       start:0x800412A0 end:0x80041690
@@ -154,6 +219,9 @@ Engine/Animation/ANAPIStack.cpp:
 Engine/Animation/ANJobsKF.cpp:
 	.text       start:0x80041690 end:0x80043780
 	.ctors      start:0x80585534 end:0x80585538
+	.sdata      start:0x80896070 end:0x80896078
+	.sbss       start:0x808984C0 end:0x808984C8
+	.sdata2     start:0x80899A30 end:0x80899A70
 
 Engine/Animation/ANNode.cpp:
 	.text       start:0x80043780 end:0x80043C10
@@ -162,11 +230,18 @@ Engine/Animation/ANNode.cpp:
 Engine/Animation/ANAnimationCue.cpp:
 	.text       start:0x80043C10 end:0x80046BD0
 	.ctors      start:0x80585538 end:0x8058553C
+	.data       start:0x805C11F8 end:0x805C12A0
+	.sdata      start:0x80896078 end:0x808960A0
+	.sdata2     start:0x80899A70 end:0x80899A80
 
 Engine/Audio2/ADAudio2Mgr.cpp:
 	.text       start:0x80046BD0 end:0x8004C120
 	.ctors      start:0x8058553C end:0x80585540
 	.rodata     start:0x80585CE0 end:0x80585D90
+	.data       start:0x805C12A0 end:0x805C13A0
+	.sdata      start:0x808960A0 end:0x808960B0
+	.sbss       start:0x808984C8 end:0x808984D0
+	.sdata2     start:0x80899A80 end:0x80899A98
 
 Engine/Animation/ANContext.cpp:
 	.text       start:0x8004C120 end:0x8004C570
@@ -174,38 +249,56 @@ Engine/Animation/ANContext.cpp:
 Engine/Animation/ANBlender.cpp:
 	.text       start:0x8004C570 end:0x8004E660
 	.ctors      start:0x80585540 end:0x80585544
+	.data       start:0x805C13A0 end:0x805C13D0
+	.sdata      start:0x808960B0 end:0x808960C8
+	.sdata2     start:0x80899A98 end:0x80899AB8
 
 Engine/Animation/ANUtils.cpp:
 	.text       start:0x8004E660 end:0x8004F230
+	.sdata2     start:0x80899AB8 end:0x80899AD0
 
 Engine/Animation/ANTree.cpp:
 	.text       start:0x8004F230 end:0x80050210
 	.ctors      start:0x80585544 end:0x80585548
+	.data       start:0x805C13D0 end:0x805C1420
+	.sdata      start:0x808960C8 end:0x808960D8
+	.sdata2     start:0x80899AD0 end:0x80899AD8
 
 Engine/Audio2/ADAudioObject.cpp:
 	.text       start:0x80050210 end:0x80053C30
 	.ctors      start:0x80585548 end:0x8058554C
 	.rodata     start:0x80585D90 end:0x80585DD0
+	.sdata      start:0x808960D8 end:0x808960F0
+	.sdata2     start:0x80899AD8 end:0x80899B30
 
 Engine/Audio2/ADAudioOcclusionMgr.cpp:
 	.text       start:0x80053C30 end:0x80055610
+	.sbss       start:0x808984D0 end:0x808984D8
+	.sdata2     start:0x80899B30 end:0x80899B60
 
 Engine/Animation/ANValidation.cpp:
 	.text       start:0x80055610 end:0x800565F0
+	.sdata2     start:0x80899B60 end:0x80899B78
 
 Engine/Animation/ANBuffer.cpp:
 	.text       start:0x800565F0 end:0x80057150
+	.sdata2     start:0x80899B78 end:0x80899B80
 
 Engine/Audio2/ADWwiseFileReader.cpp:
 	.text       start:0x80057150 end:0x8005C740
 	.ctors      start:0x8058554C end:0x80585550
 	.rodata     start:0x80585DD0 end:0x80585ED0
-	.bss        start:0x806D17C0 end:0x806D1B50
+	.data       start:0x805C1420 end:0x805C1510
+	.sdata      start:0x808960F0 end:0x80896130
+	.sbss       start:0x808984D8 end:0x808984E0
+	.sdata2     start:0x80899B80 end:0x80899B88
 
 Engine/Audio2/ADAudioWwise.cpp:
 	.text       start:0x8005C740 end:0x8005D1E0
 	.ctors      start:0x80585550 end:0x80585554
-	.bss        start:0x806D1B50 end:0x806D2108
+	.sdata      start:0x80896130 end:0x80896140
+	.sbss       start:0x808984E0 end:0x808984E8
+	.sdata2     start:0x80899B88 end:0x80899B90
 
 Engine/Audio2/wii/ADAudioWwise_wii.cpp:
 	.text       start:0x8005D1E0 end:0x8005D280
@@ -213,25 +306,41 @@ Engine/Audio2/wii/ADAudioWwise_wii.cpp:
 Engine/Audio2/ADOcclusionMap.cpp:
 	.text       start:0x8005D280 end:0x8005FD80
 	.ctors      start:0x80585554 end:0x80585558
+	.sdata      start:0x80896140 end:0x80896148
+	.sdata2     start:0x80899B90 end:0x80899BB0
 
 Engine/Debug/DBHUD.cpp:
 	.text       start:0x8005FD80 end:0x80060220
+	.sdata      start:0x80896148 end:0x80896150
+	.sbss       start:0x808984E8 end:0x80898500
+	.sdata2     start:0x80899BB0 end:0x80899BC8
 
 Engine/Debug/DBMesh.cpp:
 	.text       start:0x80060220 end:0x800603D0
+	.sdata2     start:0x80899BC8 end:0x80899BD0
 
 Engine/Debug/DBLink.cpp:
 	.text       start:0x800603D0 end:0x80062060
+	.rodata     start:0x80585ED0 end:0x80585ED8
+	.sdata      start:0x80896150 end:0x80896158
+	.sdata2     start:0x80899BD0 end:0x80899BD8
 
 Engine/Audio2/ADAudioBankMgr.cpp:
 	.text       start:0x80062060 end:0x800672C0
 	.ctors      start:0x80585558 end:0x8058555C
+	.rodata     start:0x80585ED8 end:0x80586090
+	.data       start:0x805C1510 end:0x805C1520
+	.sdata      start:0x80896158 end:0x80896190
+	.sdata2     start:0x80899BD8 end:0x80899BE0
 
 Engine/Animation/ANJobsMgr.cpp:
 	.text       start:0x800672C0 end:0x800678D0
+	.sdata2     start:0x80899BE0 end:0x80899BE8
 
 Engine/Debug/DBToggles.cpp:
 	.text       start:0x800678D0 end:0x80068160
+	.rodata     start:0x80586090 end:0x80586B78
+	.data       start:0x805C1520 end:0x805C1C00
 
 Engine/Debug/DBVideoCapture.cpp:
 	.text       start:0x80068160 end:0x800689F0
@@ -239,31 +348,53 @@ Engine/Debug/DBVideoCapture.cpp:
 Engine/Audio2/ADAudioHandle.cpp:
 	.text       start:0x800689F0 end:0x800691D0
 	.ctors      start:0x8058555C end:0x80585560
+	.sdata      start:0x80896190 end:0x80896198
+	.sdata2     start:0x80899BE8 end:0x80899BF0
 
 Engine/GameLogic/GLAPI3dObj.cpp:
 	.text       start:0x800691D0 end:0x80075F70
 	.rodata     start:0x80586B78 end:0x80586BA0
+	.data       start:0x805C1C00 end:0x805C1C20
+	.sdata      start:0x80896198 end:0x808961A8
+	.sdata2     start:0x80899BF0 end:0x80899C20
 
 Engine/GameLogic/GLAPIAudio2.cpp:
 	.text       start:0x80075F70 end:0x80078CF0
 	.ctors      start:0x80585560 end:0x80585564
+	.data       start:0x805C1C20 end:0x805C1C40
+	.sdata      start:0x808961A8 end:0x808961B0
+	.sbss       start:0x80898500 end:0x80898508
+	.sdata2     start:0x80899C20 end:0x80899C30
 
 Engine/GameLogic/GLAPICamera.cpp:
 	.text       start:0x80078CF0 end:0x8007E060
+	.rodata     start:0x80586BA0 end:0x80586BB8
+	.data       start:0x805C1C40 end:0x805C1C60
+	.sdata2     start:0x80899C30 end:0x80899C60
 
 Engine/GameLogic/GLAPIBSpline.cpp:
 	.text       start:0x8007E060 end:0x8007F6A0
+	.rodata     start:0x80586BB8 end:0x80586BC8
+	.data       start:0x805C1C60 end:0x805C1C80
+	.sdata2     start:0x80899C60 end:0x80899C70
 
 Engine/Audio2/ADAudioInput.cpp:
 	.text       start:0x8007F6A0 end:0x8007FC00
 	.ctors      start:0x80585564 end:0x80585568
-	.bss        start:0x806D2108 end:0x806D22D0
+	.rodata     start:0x80586BC8 end:0x80586C08
+	.sbss       start:0x80898508 end:0x80898510
+	.sdata2     start:0x80899C70 end:0x80899C78
 
 Engine/GameLogic/GLAPIDecal.cpp:
 	.text       start:0x8007FC00 end:0x80080250
+	.rodata     start:0x80586C08 end:0x80586C18
+	.data       start:0x805C1C80 end:0x805C1CA0
+	.sdata2     start:0x80899C78 end:0x80899C80
 
 Engine/GameLogic/GLAPICity.cpp:
 	.text       start:0x80080250 end:0x80080DE0
+	.data       start:0x805C1CA0 end:0x805C1CC0
+	.sdata2     start:0x80899C80 end:0x80899C90
 
 Engine/GameLogic/GLAPI3DS.cpp:
 	.text       start:0x80080DE0 end:0x80081390
@@ -272,24 +403,41 @@ Engine/GameLogic/GLAPI3DS.cpp:
 
 Engine/GameLogic/GLAPIEnvironment.cpp:
 	.text       start:0x80081390 end:0x80082BA0
+	.rodata     start:0x80586C18 end:0x80586C28
+	.data       start:0x805C1CE0 end:0x805C1D00
+	.sdata2     start:0x80899CA0 end:0x80899CB8
 
 Engine/GameLogic/GLAPIComScore.cpp:
 	.text       start:0x80082BA0 end:0x80083100
+	.rodata     start:0x80586C28 end:0x80586C38
+	.data       start:0x805C1D00 end:0x805C1D20
 
 Engine/GameLogic/GLAPIGameObj.cpp:
 	.text       start:0x80083100 end:0x8008BC80
+	.rodata     start:0x80586C38 end:0x80586C50
+	.data       start:0x805C1D20 end:0x805C1D40
+	.sdata2     start:0x80899CB8 end:0x80899CD8
 
 Engine/GameLogic/GLAPIGraph.cpp:
 	.text       start:0x8008BC80 end:0x8008C390
+	.rodata     start:0x80586C50 end:0x80586C60
+	.data       start:0x805C1D40 end:0x805C1D60
 
 Engine/GameLogic/GLAPIDurango.cpp:
 	.text       start:0x8008C390 end:0x8008C620
+	.data       start:0x805C1D60 end:0x805C1D80
+	.sdata2     start:0x80899CD8 end:0x80899CE0
 
 Engine/GameLogic/GLAPIContent.cpp:
 	.text       start:0x8008C620 end:0x8008CA40
+	.rodata     start:0x80586C60 end:0x80586C70
+	.data       start:0x805C1D80 end:0x805C1DA0
 
 Engine/GameLogic/GLAPIAnimation.cpp:
 	.text       start:0x8008CA40 end:0x80090D50
+	.rodata     start:0x80586C70 end:0x80586C80
+	.data       start:0x805C1DA0 end:0x805C1DD0
+	.sdata2     start:0x80899CE0 end:0x80899CF8
 
 Engine/GameLogic/GLAPIInstall.cpp:
 	.text       start:0x80090D50 end:0x80090EC0
@@ -299,26 +447,48 @@ Engine/GameLogic/GLAPIInstall.cpp:
 
 Engine/GameLogic/GLAPICurve.cpp:
 	.text       start:0x80090EC0 end:0x80091420
+	.rodata     start:0x80586C90 end:0x80586CA0
+	.data       start:0x805C1DF0 end:0x805C1E10
+	.sdata2     start:0x80899D00 end:0x80899D08
 
 Engine/GameLogic/GLAPILight.cpp:
 	.text       start:0x80091420 end:0x80092C40
+	.rodata     start:0x80586CA0 end:0x80586CB0
+	.data       start:0x805C1E10 end:0x805C1E30
+	.sdata2     start:0x80899D08 end:0x80899D10
 
 Engine/GameLogic/GLAPIGraphics.cpp:
 	.text       start:0x80092C40 end:0x80094FE0
+	.rodata     start:0x80586CB0 end:0x80586CD8
+	.data       start:0x805C1E30 end:0x805C1E50
+	.sdata2     start:0x80899D10 end:0x80899D38
 
 Engine/GameLogic/GLAPIEmitter.cpp:
 	.text       start:0x80094FE0 end:0x80098180
+	.rodata     start:0x80586CD8 end:0x80586CE8
+	.data       start:0x805C1E50 end:0x805C1E70
+	.sdata2     start:0x80899D38 end:0x80899D48
 
 Engine/GameLogic/GLAPIAudio.cpp:
 	.text       start:0x80098180 end:0x80098D50
+	.rodata     start:0x80586CE8 end:0x80586CF8
+	.data       start:0x805C1E70 end:0x805C1E90
+	.sdata2     start:0x80899D48 end:0x80899D50
 
 Engine/Animation/ANAnimationHandler.cpp:
 	.text       start:0x80098D50 end:0x8009CB20
 	.ctors      start:0x80585568 end:0x8058556C
+	.data       start:0x805C1E90 end:0x805C2030
+	.sdata      start:0x808961B0 end:0x808961C8
+	.sdata2     start:0x80899D50 end:0x80899D70
 
 Engine/GameLogic/GLAPICutscene.cpp:
 	.text       start:0x8009CB20 end:0x8009D8D0
 	.ctors      start:0x8058556C end:0x80585570
+	.rodata     start:0x80586CF8 end:0x80586D08
+	.data       start:0x805C2030 end:0x805C2050
+	.sdata      start:0x808961C8 end:0x808961D0
+	.sdata2     start:0x80899D70 end:0x80899D78
 
 Engine/GameLogic/GLAPILogic.cpp:
 	.text       start:0x8009D8D0 end:0x800A09D0
@@ -328,77 +498,136 @@ Engine/GameLogic/GLAPILogic.cpp:
 
 Engine/GameLogic/GLAPIDataMining.cpp:
 	.text       start:0x800A09D0 end:0x800A0BD0
+	.rodata     start:0x80586D18 end:0x80586D28
+	.data       start:0x805C2070 end:0x805C2090
 
 Engine/GameLogic/GLAPIHUD.cpp:
 	.text       start:0x800A0BD0 end:0x800A9070
+	.data       start:0x805C2090 end:0x805C20B0
+	.sdata2     start:0x80899D78 end:0x80899D90
 
 Engine/GameLogic/GLAPIMoodbox.cpp:
 	.text       start:0x800A9070 end:0x800A91E0
+	.rodata     start:0x80586D28 end:0x80586D38
+	.data       start:0x805C20B0 end:0x805C20D0
+	.sdata2     start:0x80899D90 end:0x80899D98
 
 Engine/GameLogic/GLAPIEngine.cpp:
 	.text       start:0x800A91E0 end:0x800A9CE0
+	.rodata     start:0x80586D38 end:0x80586D48
+	.data       start:0x805C20D0 end:0x805C20F0
+	.sdata      start:0x808961D0 end:0x808961D8
+	.sdata2     start:0x80899D98 end:0x80899DA0
 
 Engine/GameLogic/GLAPIMoveRecognition.cpp:
 	.text       start:0x800A9CE0 end:0x800AA210
+	.rodata     start:0x80586D48 end:0x80586D60
+	.data       start:0x805C20F0 end:0x805C2110
 
 Engine/GameLogic/GLAPIOnline.cpp:
 	.text       start:0x800AA210 end:0x800AA620
+	.rodata     start:0x80586D60 end:0x80586D70
+	.data       start:0x805C2110 end:0x805C2130
 
 Engine/GameLogic/GLAPIDebug.cpp:
 	.text       start:0x800AA620 end:0x800AD090
 	.ctors      start:0x80585570 end:0x80585574
-	.bss        start:0x806D23D0 end:0x806D23E8
+	.rodata     start:0x80586D70 end:0x80586D88
+	.data       start:0x805C2130 end:0x805C21B0
+	.sdata2     start:0x80899DA0 end:0x80899DC0
 
 Engine/GameLogic/GLAPIOrbis.cpp:
 	.text       start:0x800AD090 end:0x800AD2F0
+	.data       start:0x805C21B0 end:0x805C21D0
+	.sdata2     start:0x80899DC0 end:0x80899DC8
 
 Engine/GameLogic/GLAPISoftBody.cpp:
 	.text       start:0x800AD2F0 end:0x800AE8A0
+	.rodata     start:0x80586D88 end:0x80586DA8
+	.data       start:0x805C21D0 end:0x805C21F0
+	.sdata2     start:0x80899DC8 end:0x80899DD8
 
 Engine/GameLogic/GLAPIInput.cpp:
 	.text       start:0x800AE8A0 end:0x800B0AE0
 	.ctors      start:0x80585574 end:0x80585578
+	.rodata     start:0x80586DA8 end:0x80586DB8
+	.data       start:0x805C21F0 end:0x805C2210
+	.sbss       start:0x80898510 end:0x80898518
+	.sdata2     start:0x80899DD8 end:0x80899DE8
 
 Engine/GameLogic/GLAPIPS3.cpp:
 	.text       start:0x800B0AE0 end:0x800B0CB0
+	.data       start:0x805C2210 end:0x805C2230
+	.sdata2     start:0x80899DE8 end:0x80899DF0
 
 Engine/GameLogic/GLAPIMovie.cpp:
 	.text       start:0x800B0CB0 end:0x800B1550
+	.rodata     start:0x80586DB8 end:0x80586DC8
+	.data       start:0x805C2230 end:0x805C2250
+	.sdata2     start:0x80899DF0 end:0x80899E00
 
 Engine/GameLogic/GLAPIString.cpp:
 	.text       start:0x800B1550 end:0x800B2F80
+	.rodata     start:0x80586DC8 end:0x80586DD8
+	.data       start:0x805C2250 end:0x805C2270
+	.sdata2     start:0x80899E00 end:0x80899E08
 
 Engine/GameLogic/GLAPIUtil.cpp:
 	.text       start:0x800B2F80 end:0x800B3920
+	.data       start:0x805C2270 end:0x805C2290
+	.sbss       start:0x80898518 end:0x80898520
+	.sdata2     start:0x80899E08 end:0x80899E10
 
 Engine/GameLogic/GLVariable.cpp:
 	.text       start:0x800B3920 end:0x800B3B60
 	.ctors      start:0x80585578 end:0x8058557C
+	.sdata      start:0x808961D8 end:0x808961E0
 
 Engine/GameLogic/GLAPIReplica.cpp:
 	.text       start:0x800B3B60 end:0x800B44E0
+	.rodata     start:0x80586DD8 end:0x80586DE8
+	.data       start:0x805C2290 end:0x805C22B0
 
 Engine/GameLogic/GLAPINavMesh.cpp:
 	.text       start:0x800B44E0 end:0x800B51B0
+	.rodata     start:0x80586DE8 end:0x80586DF8
+	.data       start:0x805C22B0 end:0x805C2328
+	.sdata2     start:0x80899E10 end:0x80899E18
 
 Engine/GameLogic/GLAPIWeb.cpp:
 	.text       start:0x800B51B0 end:0x800B5FC0
+	.data       start:0x805C2328 end:0x805C2348
+	.sdata2     start:0x80899E18 end:0x80899E38
 
 Engine/GameLogic/GLLogicInstance_common.cpp:
 	.text       start:0x800B5FC0 end:0x800B60E0
 
 Engine/GameLogic/GLAPIWii.cpp:
 	.text       start:0x800B60E0 end:0x800B64D0
+	.data       start:0x805C2348 end:0x805C2368
+	.sdata2     start:0x80899E38 end:0x80899E40
 
 Engine/GameObj/GO3dObj.cpp:
 	.text       start:0x800B64D0 end:0x800C3CA0
 	.ctors      start:0x8058557C end:0x80585580
+	.rodata     start:0x80586DF8 end:0x80586FA0
+	.data       start:0x805C2368 end:0x805C23F0
+	.sdata      start:0x808961E0 end:0x80896200
+	.sbss       start:0x80898520 end:0x80898528
+	.sdata2     start:0x80899E40 end:0x80899E90
 
 Engine/GameLogic/GLAPIResource.cpp:
 	.text       start:0x800C3CA0 end:0x800C4FB0
+	.rodata     start:0x80586FA0 end:0x80586FB0
+	.data       start:0x805C23F0 end:0x805C2410
+	.sdata2     start:0x80899E90 end:0x80899E98
 
 Engine/GameLogic/GLAPINetwork.cpp:
 	.text       start:0x800C4FB0 end:0x800C6D20
+	.rodata     start:0x80586FB0 end:0x80586FC0
+	.data       start:0x805C2410 end:0x805C2480
+	.sdata      start:0x80896200 end:0x80896210
+	.sdata2     start:0x80899E98 end:0x80899EA0
 
 Engine/GameLogic/GLAPIWiiU.cpp:
 	.text       start:0x800C6D20 end:0x800C6F00
@@ -408,179 +637,302 @@ Engine/GameLogic/GLAPIWiiU.cpp:
 Engine/GameObj/GOGameObj.cpp:
 	.text       start:0x800C6F00 end:0x800CE730
 	.ctors      start:0x80585580 end:0x80585584
+	.rodata     start:0x80586FC0 end:0x80586FF8
+	.data       start:0x805C24A0 end:0x805C24D8
+	.sdata      start:0x80896210 end:0x80896228
+	.sbss       start:0x80898528 end:0x80898530
+	.sdata2     start:0x80899EA8 end:0x80899EC8
 
 Engine/GameLogic/GLLogicMgr_common.cpp:
 	.text       start:0x800CE730 end:0x800D0160
 	.ctors      start:0x80585584 end:0x80585588
+	.rodata     start:0x80586FF8 end:0x80587058
+	.sdata      start:0x80896228 end:0x80896230
+	.sdata2     start:0x80899EC8 end:0x80899ED0
 
 Engine/GameObj/GO3dObjShadow.cpp:
 	.text       start:0x800D0160 end:0x800D0C10
 	.ctors      start:0x80585588 end:0x8058558C
+	.sdata      start:0x80896230 end:0x80896238
+	.sdata2     start:0x80899ED0 end:0x80899ED8
 
 Engine/GameLogic/GLAPIWindows.cpp:
 	.text       start:0x800D0C10 end:0x800D10C0
+	.rodata     start:0x80587058 end:0x80587068
+	.data       start:0x805C24D8 end:0x805C24F8
 
 Engine/GameObj/GOGameObjMgr.cpp:
 	.text       start:0x800D10C0 end:0x800D9E60
 	.ctors      start:0x8058558C end:0x80585590
+	.rodata     start:0x80587068 end:0x80587128
+	.data       start:0x805C24F8 end:0x805C2540
+	.sdata      start:0x80896238 end:0x80896240
+	.sbss       start:0x80898530 end:0x80898538
+	.sdata2     start:0x80899ED8 end:0x80899F00
 
 Engine/GameLogic/GLAPISaveGame.cpp:
 	.text       start:0x800D9E60 end:0x800DA4E0
+	.rodata     start:0x80587128 end:0x80587138
+	.data       start:0x805C2540 end:0x805C2560
 
 Engine/GameLogic/GLAPIXBOX360.cpp:
 	.text       start:0x800DA4E0 end:0x800DA7B0
+	.rodata     start:0x80587138 end:0x80587148
+	.data       start:0x805C2560 end:0x805C2580
 
 Engine/GameObj/GOGraph.cpp:
 	.text       start:0x800DA7B0 end:0x800DB9B0
 	.ctors      start:0x80585590 end:0x80585594
+	.data       start:0x805C2580 end:0x805C25B8
+	.sdata      start:0x80896240 end:0x80896248
 
 Engine/GameObj/GO3dObjSourceInfo.cpp:
 	.text       start:0x800DB9B0 end:0x800DC230
 	.ctors      start:0x80585594 end:0x80585598
+	.sdata      start:0x80896248 end:0x80896250
+	.sdata2     start:0x80899F00 end:0x80899F10
 
 Engine/GameObj/GOLight.cpp:
 	.text       start:0x800DC230 end:0x800DE0D0
 	.ctors      start:0x80585598 end:0x8058559C
+	.data       start:0x805C25B8 end:0x805C2658
+	.sdata      start:0x80896250 end:0x80896258
+	.sdata2     start:0x80899F10 end:0x80899F48
 
 Engine/GameLogic/GLAPIZone.cpp:
 	.text       start:0x800DE0D0 end:0x800DEAE0
+	.data       start:0x805C2658 end:0x805C2678
+	.sdata2     start:0x80899F48 end:0x80899F58
 
 Engine/GameObj/GOProcMesh.cpp:
 	.text       start:0x800DEAE0 end:0x800E1820
 	.ctors      start:0x8058559C end:0x805855A0
+	.data       start:0x805C2678 end:0x805C26F0
+	.sdata      start:0x80896258 end:0x80896260
+	.sdata2     start:0x80899F58 end:0x80899F88
 
 Engine/GameLogic/GLBaseAPI.cpp:
 	.text       start:0x800E1820 end:0x800E19A0
 
 Engine/GameObj/GOAutoDeactivationMgr.cpp:
 	.text       start:0x800E19A0 end:0x800E2A10
+	.rodata     start:0x80587148 end:0x80587168
+	.sdata2     start:0x80899F88 end:0x80899FA0
 
 Engine/GEUpdateFrequencyData.cpp:
 	.text       start:0x800E2A10 end:0x800E2D30
+	.sdata2     start:0x80899FA0 end:0x80899FB8
 
 Engine/GameObj/GOSpline.cpp:
 	.text       start:0x800E2D30 end:0x800E6320
 	.ctors      start:0x805855A0 end:0x805855A4
+	.rodata     start:0x80587168 end:0x80587180
+	.data       start:0x805C26F0 end:0x805C2728
+	.sdata      start:0x80896260 end:0x80896268
+	.sbss       start:0x80898538 end:0x80898540
+	.sdata2     start:0x80899FB8 end:0x80899FE8
 
 Engine/GameObj/GOGameObjMgr_ms.cpp:
 	.text       start:0x800E6320 end:0x800E6C10
+	.data       start:0x805C2728 end:0x805C2750
+	.sdata2     start:0x80899FE8 end:0x80899FF0
 
 Engine/GameLogic/GLAPIScript.cpp:
 	.text       start:0x800E6C10 end:0x800E7B90
+	.rodata     start:0x80587180 end:0x80587190
+	.data       start:0x805C2750 end:0x805C2770
 
 Engine/GameObj/GOTimer.cpp:
 	.text       start:0x800E7B90 end:0x800E81C0
 	.ctors      start:0x805855A4 end:0x805855A8
+	.sdata      start:0x80896268 end:0x80896270
+	.sdata2     start:0x80899FF0 end:0x8089A000
 
 Engine/GameLogic/GLAPIPackage.cpp:
 	.text       start:0x800E81C0 end:0x800E9200
 	.ctors      start:0x805855A8 end:0x805855AC
+	.rodata     start:0x80587190 end:0x805871A0
+	.data       start:0x805C2770 end:0x805C2790
+	.sbss       start:0x80898540 end:0x80898548
+	.sdata2     start:0x8089A000 end:0x8089A008
 
 Engine/GameObj/GOZone.cpp:
 	.text       start:0x800E9200 end:0x800EB700
 	.ctors      start:0x805855AC end:0x805855B0
+	.data       start:0x805C2790 end:0x805C27C8
+	.sdata      start:0x80896270 end:0x80896278
+	.sdata2     start:0x8089A008 end:0x8089A038
 
 Engine/GameLogic/GLAPISkylanderPortal.cpp:
 	.text       start:0x800EB700 end:0x800EBE50
+	.rodata     start:0x805871A0 end:0x805871B8
+	.data       start:0x805C27C8 end:0x805C27E8
 
 Engine/GameObj/GO3dObjRLESkinning_wii.cpp:
 	.text       start:0x800EBE50 end:0x800EC350
 
 Engine/Graphics/GRLightGrid.cpp:
 	.text       start:0x800EC350 end:0x800ECEE0
+	.sbss       start:0x80898548 end:0x80898550
+	.sdata2     start:0x8089A038 end:0x8089A060
 
 Engine/GameLogic/GLAPIPhysic.cpp:
 	.text       start:0x800ECEE0 end:0x800F7C30
+	.rodata     start:0x805871B8 end:0x805871C8
+	.data       start:0x805C27E8 end:0x805C2850
+	.sdata2     start:0x8089A060 end:0x8089A088
 
 Engine/GameObj/GO3dObj_wii.cpp:
 	.text       start:0x800F7C30 end:0x80103310
+	.data       start:0x805C2850 end:0x805C2890
+	.sdata2     start:0x8089A088 end:0x8089A0D0
 
 Engine/Graphics/GRDelayedDeletion.cpp:
 	.text       start:0x80103310 end:0x801033E0
+	.data       start:0x805C2890 end:0x805C28A0
 
 Engine/Graphics/GRLightGridsMgr.cpp:
 	.text       start:0x801033E0 end:0x801036F0
+	.sbss       start:0x80898550 end:0x80898558
+	.sdata2     start:0x8089A0D0 end:0x8089A0D8
 
 Engine/GameObj/GOCamera_wii.cpp:
 	.text       start:0x801036F0 end:0x80103D80
+	.data       start:0x805C28A0 end:0x805C28D8
+	.sdata2     start:0x8089A0D8 end:0x8089A110
 
 Engine/Graphics/GRLightsMgr.cpp:
 	.text       start:0x80103D80 end:0x80105E00
+	.sbss       start:0x80898558 end:0x80898560
+	.sdata2     start:0x8089A110 end:0x8089A138
 
 Engine/GameObj/GOEmitter_wii.cpp:
 	.text       start:0x80105E00 end:0x80109C10
+	.data       start:0x805C28D8 end:0x805C2910
+	.sbss       start:0x80898560 end:0x80898568
+	.sdata2     start:0x8089A138 end:0x8089A168
 
 Engine/GameLogic/GLAPIProcMesh.cpp:
 	.text       start:0x80109C10 end:0x8010A330
+	.rodata     start:0x805871C8 end:0x805871D8
+	.data       start:0x805C2910 end:0x805C2930
+	.sdata2     start:0x8089A168 end:0x8089A178
 
 Engine/Graphics/GRMaterialAnimation.cpp:
 	.text       start:0x8010A330 end:0x8010ADE0
 	.ctors      start:0x805855B0 end:0x805855B4
+	.rodata     start:0x805871D8 end:0x805871F8
+	.sdata      start:0x80896278 end:0x80896280
+	.sdata2     start:0x8089A178 end:0x8089A198
 
 Engine/Graphics/GRDynMesh.cpp:
 	.text       start:0x8010ADE0 end:0x8010B520
 	.ctors      start:0x805855B4 end:0x805855B8
+	.data       start:0x805C2930 end:0x805C2940
+	.sdata      start:0x80896280 end:0x80896290
 
 Engine/GameObj/GOProcMesh_wii.cpp:
 	.text       start:0x8010B520 end:0x8010C5E0
+	.data       start:0x805C2940 end:0x805C29E0
+	.sdata2     start:0x8089A198 end:0x8089A1A8
 
 Engine/Graphics/GRMaterial.cpp:
 	.text       start:0x8010C5E0 end:0x8010E550
 	.ctors      start:0x805855B8 end:0x805855BC
+	.rodata     start:0x805871F8 end:0x80587230
+	.data       start:0x805C29E0 end:0x805C29F8
+	.sdata      start:0x80896290 end:0x808962B0
+	.sbss       start:0x80898568 end:0x80898570
 
 Engine/Graphics/GRTexture.cpp:
 	.text       start:0x8010E550 end:0x8010EA50
 	.ctors      start:0x805855BC end:0x805855C0
+	.bss        start:0x806D23E8 end:0x806D2430
+	.sdata      start:0x808962B0 end:0x808962B8
+	.sdata2     start:0x8089A1A8 end:0x8089A1B8
 
 Engine/Graphics/GROctree.cpp:
 	.text       start:0x8010EA50 end:0x80110FF0
 	.ctors      start:0x805855C0 end:0x805855C4
+	.rodata     start:0x80587230 end:0x80587248
+	.data       start:0x805C29F8 end:0x805C2A10
+	.sdata      start:0x808962B8 end:0x808962C0
+	.sbss       start:0x80898570 end:0x80898578
+	.sdata2     start:0x8089A1B8 end:0x8089A1C0
 
 Engine/GameObj/GOEmitterBaseField.cpp:
 	.text       start:0x80110FF0 end:0x80111550
+	.data       start:0x805C2A10 end:0x805C2A38
+	.sdata2     start:0x8089A1C0 end:0x8089A1C8
 
 Engine/GameObj/GOCamera.cpp:
 	.text       start:0x80111550 end:0x80111FD0
 	.ctors      start:0x805855C4 end:0x805855C8
+	.data       start:0x805C2A38 end:0x805C2AA0
+	.sdata      start:0x808962C0 end:0x808962C8
+	.sdata2     start:0x8089A1C8 end:0x8089A1E8
 
 Engine/GameObj/GOEmitterField_Drag.cpp:
 	.text       start:0x80111FD0 end:0x80112470
+	.data       start:0x805C2AA0 end:0x805C2AC8
+	.sdata2     start:0x8089A1E8 end:0x8089A1F0
 
 Engine/GameObj/GOComponent.cpp:
 	.text       start:0x80112470 end:0x80112740
 
 Engine/GameObj/GOEmitterField_Fan.cpp:
 	.text       start:0x80112740 end:0x80112BE0
+	.data       start:0x805C2AC8 end:0x805C2AF0
+	.sdata2     start:0x8089A1F0 end:0x8089A1F8
 
 Engine/GameObj/GOCopier.cpp:
 	.text       start:0x80112BE0 end:0x80114410
 
 Engine/GameObj/GOEmitterField_Gravity.cpp:
 	.text       start:0x80114410 end:0x80114860
+	.data       start:0x805C2AF0 end:0x805C2B18
+	.sdata2     start:0x8089A1F8 end:0x8089A200
 
 Engine/GameObj/GOEmitter.cpp:
 	.text       start:0x80114860 end:0x8011C7E0
 	.ctors      start:0x805855C8 end:0x805855CC
+	.data       start:0x805C2B18 end:0x805C2B80
+	.sdata      start:0x808962C8 end:0x808962D8
+	.sdata2     start:0x8089A200 end:0x8089A258
 
 Engine/GameObj/GOEmitterField_Radial.cpp:
 	.text       start:0x8011C7E0 end:0x8011CC30
+	.data       start:0x805C2B80 end:0x805C2BA8
+	.sdata2     start:0x8089A258 end:0x8089A260
 
 Engine/GameObj/GOEmitterUpdate.cpp:
 	.text       start:0x8011CC30 end:0x8011F560
+	.sdata2     start:0x8089A260 end:0x8089A290
 
 Engine/GameLogic/GLCriticalSection.cpp:
 	.text       start:0x8011F560 end:0x8011FA00
 	.ctors      start:0x805855CC end:0x805855D0
+	.sdata      start:0x808962D8 end:0x808962E0
 
 Engine/GameLogic/GLLogicInstance.cpp:
 	.text       start:0x8011FA00 end:0x80123080
 	.ctors      start:0x805855D0 end:0x805855D4
+	.rodata     start:0x80587248 end:0x805872E8
+	.data       start:0x805C2BA8 end:0x805C2BB8
+	.sdata      start:0x808962E0 end:0x808962F0
+	.sbss       start:0x80898578 end:0x80898580
+	.sdata2     start:0x8089A290 end:0x8089A2A0
 
 Engine/Graphics/GRCamera_wii.cpp:
 	.text       start:0x80123080 end:0x80123280
+	.data       start:0x805C2BB8 end:0x805C2BE0
 
 Engine/Graphics/GRCamera.cpp:
 	.text       start:0x80123280 end:0x801245C0
+	.data       start:0x805C2BE0 end:0x805C2BF8
+	.sdata      start:0x808962F0 end:0x808962F8
+	.sbss       start:0x80898580 end:0x80898588
+	.sdata2     start:0x8089A2A0 end:0x8089A2C0
 
 Engine/GameLogic/GLLogicMgr.cpp:
 	.text       start:0x801245C0 end:0x80127FE0
@@ -590,16 +942,10 @@ Engine/GameLogic/GLLogicMgr.cpp:
 	.sbss       start:0x80898588 end:0x80898668
 	.sdata2     start:0x8089A2C0 end:0x8089A2C8
 
-Engine/Profile/PFProfileCounters.cpp:
-	.data       start:0x805CD7F8 end:0x805D39A8
-	.sdata      start:0x80896758 end:0x80896788
-
-Engine/Profile/PFProfileTimers.cpp:
-	.data       start:0x805D3E20 end:0x805D8C90
-	.sdata      start:0x808967C0 end:0x808967E0
-
 Engine/Graphics/GRMainCamera_wii.cpp:
 	.text       start:0x80127FE0 end:0x80128310
+	.data       start:0x805C32A0 end:0x805C32C8
+	.sdata2     start:0x8089A2C8 end:0x8089A2E0
 
 Engine/Graphics/GRCameraFactory.cpp:
 	.text       start:0x80128310 end:0x80128390
@@ -607,29 +953,44 @@ Engine/Graphics/GRCameraFactory.cpp:
 Engine/GameLogic/GLParamBlock.cpp:
 	.text       start:0x80128390 end:0x80129510
 	.ctors      start:0x805855D8 end:0x805855DC
+	.sdata      start:0x80896300 end:0x80896318
 
 Engine/Graphics/GRTextureCamera_wii.cpp:
 	.text       start:0x80129510 end:0x80129D70
+	.data       start:0x805C32C8 end:0x805C32F0
+	.sdata2     start:0x8089A2E0 end:0x8089A2F8
 
 Engine/Graphics/GRCameraMgr.cpp:
 	.text       start:0x80129D70 end:0x8012B4B0
+	.rodata     start:0x805872E8 end:0x80587300
+	.sdata2     start:0x8089A2F8 end:0x8089A300
 
 Engine/GameLogic/GLParamBlockMgr.cpp:
 	.text       start:0x8012B4B0 end:0x8012BD20
 
 Engine/Graphics/GRHudCamera.cpp:
 	.text       start:0x8012BD20 end:0x8012BDE0
+	.data       start:0x805C32F0 end:0x805C3318
+	.sdata2     start:0x8089A300 end:0x8089A308
 
 Engine/GameLogic/GLPostedMessage.cpp:
 	.text       start:0x8012BDE0 end:0x8012CDB0
 	.ctors      start:0x805855DC end:0x805855E0
+	.sdata      start:0x80896318 end:0x80896328
+	.sdata2     start:0x8089A308 end:0x8089A310
 
 Engine/Graphics/GRClipCam.cpp:
 	.text       start:0x8012CDB0 end:0x8012EB20
+	.sdata      start:0x80896328 end:0x80896330
+	.sbss       start:0x80898668 end:0x80898670
+	.sdata2     start:0x8089A310 end:0x8089A330
 
 Engine/Graphics/GRGraphicsMgr.cpp:
 	.text       start:0x8012EB20 end:0x80132480
 	.ctors      start:0x805855E0 end:0x805855E4
+	.data       start:0x805C3318 end:0x805C3368
+	.sdata      start:0x80896330 end:0x80896338
+	.sdata2     start:0x8089A330 end:0x8089A358
 
 Engine/Graphics/GRClippingMgr_gen.cpp:
 	.text       start:0x80132480 end:0x801327E0
@@ -639,70 +1000,105 @@ Engine/Graphics/GRClipCamWorkData.cpp:
 
 Engine/Graphics/GRClipTree_gen.cpp:
 	.text       start:0x80132BD0 end:0x80134420
+	.sdata2     start:0x8089A358 end:0x8089A360
 
 Engine/GameObj/GOEmitterField_Vortex.cpp:
 	.text       start:0x80134420 end:0x801348B0
+	.data       start:0x805C3368 end:0x805C3390
+	.sdata2     start:0x8089A360 end:0x8089A368
 
 Engine/Graphics/GRClipEntry.cpp:
 	.text       start:0x801348B0 end:0x80135C00
 	.ctors      start:0x805855E4 end:0x805855E8
+	.sdata      start:0x80896338 end:0x80896340
+	.sdata2     start:0x8089A368 end:0x8089A370
 
 Engine/Graphics/GRClipOccluder.cpp:
 	.text       start:0x80135C00 end:0x80136700
 	.ctors      start:0x805855E8 end:0x805855EC
+	.sdata2     start:0x8089A370 end:0x8089A380
 
 Engine/Graphics/GRClippingMgr.cpp:
 	.text       start:0x80136700 end:0x80139BE0
+	.sdata2     start:0x8089A380 end:0x8089A390
 
 Engine/Graphics/GRClipTree.cpp:
 	.text       start:0x80139BE0 end:0x8013C6A0
 	.ctors      start:0x805855EC end:0x805855F0
+	.sdata      start:0x80896340 end:0x80896350
+	.sbss       start:0x80898670 end:0x80898688
+	.sdata2     start:0x8089A390 end:0x8089A3A8
 
 Engine/Graphics/GRClipTreeNode.cpp:
 	.text       start:0x8013C6A0 end:0x801439F0
 	.ctors      start:0x805855F0 end:0x805855F4
+	.sdata      start:0x80896350 end:0x80896358
+	.sbss       start:0x80898688 end:0x80898690
+	.sdata2     start:0x8089A3A8 end:0x8089A3C8
 
 Engine/Graphics/GRDecalsMgr_wii.cpp:
 	.text       start:0x801439F0 end:0x80144740
+	.sbss       start:0x80898690 end:0x80898698
+	.sdata2     start:0x8089A3C8 end:0x8089A3D8
 
 Engine/Graphics/GRDecal.cpp:
 	.text       start:0x80144740 end:0x801448C0
+	.sdata2     start:0x8089A3D8 end:0x8089A3E0
 
 Engine/Graphics/GRReflectionMgr.cpp:
 	.text       start:0x801448C0 end:0x80144D10
+	.sdata2     start:0x8089A3E0 end:0x8089A3E8
 
 Engine/Graphics/GRFoliageMgr_wii.cpp:
 	.text       start:0x80144D10 end:0x80145390
+	.sbss       start:0x80898698 end:0x808986A0
+	.sdata2     start:0x8089A3E8 end:0x8089A408
 
 Engine/Graphics/GRDecalsMgr.cpp:
 	.text       start:0x80145390 end:0x80145EC0
+	.sdata2     start:0x8089A408 end:0x8089A418
 
 Engine/Graphics/GRFoliage_wii.cpp:
 	.text       start:0x80145EC0 end:0x801469D0
+	.data       start:0x805C3390 end:0x805C33A0
+	.sdata2     start:0x8089A418 end:0x8089A440
 
 Engine/Graphics/GRMotionTrailMgr_wii.cpp:
 	.text       start:0x801469D0 end:0x80146A90
 
 Engine/Graphics/GRFoliage.cpp:
 	.text       start:0x80146A90 end:0x80147120
+	.data       start:0x805C33A0 end:0x805C33B0
+	.sdata2     start:0x8089A440 end:0x8089A470
 
 Engine/Graphics/GRMotionTrail_wii.cpp:
 	.text       start:0x80147120 end:0x80149220
+	.data       start:0x805C33B0 end:0x805C33C0
+	.sbss       start:0x808986A0 end:0x808986A8
+	.sdata2     start:0x8089A470 end:0x8089A480
 
 Engine/Graphics/GRWeb.cpp:
 	.text       start:0x80149220 end:0x8014A2A0
+	.rodata     start:0x80587300 end:0x80587320
+	.data       start:0x805C33C0 end:0x805C33D8
+	.sbss       start:0x808986A8 end:0x808986B0
+	.sdata2     start:0x8089A480 end:0x8089A4B8
 
 Engine/Graphics/GRReflectionMgr_wii.cpp:
 	.text       start:0x8014A2A0 end:0x8014A570
+	.rodata     start:0x80587320 end:0x80587330
+	.sdata2     start:0x8089A4B8 end:0x8089A4C0
 
 Engine/Graphics/GRProbeSet.cpp:
 	.text       start:0x8014A570 end:0x8014AC70
+	.data       start:0x805C33D8 end:0x805C33E8
 
 Engine/Graphics/GRWebMgr.cpp:
 	.text       start:0x8014AC70 end:0x8014B230
 
 Engine/Graphics/GRWebMgr_wii.cpp:
 	.text       start:0x8014B230 end:0x8014B3C0
+	.sbss       start:0x808986B0 end:0x808986B8
 
 Engine/Graphics/GRImageCodecJpeg_wii.cpp:
 	.text       start:0x8014B3C0 end:0x8014B3C0
@@ -712,65 +1108,101 @@ Engine/Graphics/GRProbeSetMgr.cpp:
 
 Engine/Graphics/GRFoliageMgr.cpp:
 	.text       start:0x8014B480 end:0x8014C770
+	.rodata     start:0x80587330 end:0x80587350
+	.data       start:0x805C33E8 end:0x805C3400
+	.sdata2     start:0x8089A4C0 end:0x8089A4D8
 
 Engine/Graphics/GRWeb_wii.cpp:
 	.text       start:0x8014C770 end:0x8014D4E0
+	.data       start:0x805C3400 end:0x805C3410
+	.sdata2     start:0x8089A4D8 end:0x8089A4E8
 
 Engine/Graphics/GRProbeSetRequest.cpp:
 	.text       start:0x8014D4E0 end:0x8014D7F0
 	.ctors      start:0x805855F4 end:0x805855F8
+	.sdata      start:0x80896358 end:0x80896360
 
 Engine/Graphics/GRWebUtils.cpp:
 	.text       start:0x8014D7F0 end:0x8014F0A0
+	.rodata     start:0x80587350 end:0x80587360
+	.bss        start:0x806D2430 end:0x806D3520
+	.sbss       start:0x808986B8 end:0x808986C0
+	.sdata2     start:0x8089A4E8 end:0x8089A540
 
 Engine/Graphics/GRMotionTrail.cpp:
 	.text       start:0x8014F0A0 end:0x801504F0
+	.data       start:0x805C3410 end:0x805C3428
+	.sdata2     start:0x8089A540 end:0x8089A550
 
 Engine/Graphics/GR3dObjCachedShadowsMgr.cpp:
 	.text       start:0x801504F0 end:0x80150C50
+	.sdata2     start:0x8089A550 end:0x8089A570
 
 Engine/Graphics/GRMotionTrailMgr.cpp:
 	.text       start:0x80150C50 end:0x80151CF0
+	.sdata2     start:0x8089A570 end:0x8089A578
 
 Engine/Graphics/GR3dObjShadowCasterInfos.cpp:
 	.text       start:0x80151CF0 end:0x80152000
 	.ctors      start:0x805855F8 end:0x805855FC
+	.sdata      start:0x80896360 end:0x80896368
 
 Engine/Graphics/GRMotionTrailUpdate.cpp:
 	.text       start:0x80152000 end:0x801546B0
+	.sdata2     start:0x8089A578 end:0x8089A5B0
 
 Engine/Graphics/GR3dObjShadowsMgr.cpp:
 	.text       start:0x801546B0 end:0x80155B60
+	.sdata2     start:0x8089A5B0 end:0x8089A5E0
 
 Engine/Graphics/GR3dObjShadowsMgr_wii.cpp:
 	.text       start:0x80155B60 end:0x80156CF0
+	.sdata2     start:0x8089A5E0 end:0x8089A600
 
 Engine/Graphics/GRProjectedDecal.cpp:
 	.text       start:0x80156CF0 end:0x80157270
+	.data       start:0x805C3428 end:0x805C3448
+	.sdata2     start:0x8089A600 end:0x8089A610
 
 Engine/Graphics/GRTexture_wii.cpp:
 	.text       start:0x80157270 end:0x80157F60
+	.rodata     start:0x80587360 end:0x80587370
+	.sdata2     start:0x8089A610 end:0x8089A628
 
 Engine/Graphics/GRTransparencyList_wii.cpp:
 	.text       start:0x80157F60 end:0x80158830
+	.rodata     start:0x80587370 end:0x80587388
+	.sdata2     start:0x8089A628 end:0x8089A630
 
 Engine/Graphics/GRDynBufferMgr_wii.cpp:
 	.text       start:0x80158830 end:0x80158BD0
+	.sbss       start:0x808986C0 end:0x808986C8
+	.sdata2     start:0x8089A630 end:0x8089A638
 
 Engine/Graphics/GRLightShadowsMgr.cpp:
 	.text       start:0x80158BD0 end:0x80159210
+	.sdata2     start:0x8089A638 end:0x8089A658
 
 Engine/Graphics/GRDynMesh_wii.cpp:
 	.text       start:0x80159210 end:0x80159350
+	.data       start:0x805C3448 end:0x805C3458
 
 Engine/Graphics/GRProjCachedShadowsMgr.cpp:
 	.text       start:0x80159350 end:0x80159D50
+	.sdata2     start:0x8089A658 end:0x8089A670
 
 Engine/Graphics/GRGraphicsMgr_wii.cpp:
 	.text       start:0x80159D50 end:0x80161190
+	.rodata     start:0x80587388 end:0x80587460
+	.data       start:0x805C3458 end:0x805C3560
+	.bss        start:0x806D3520 end:0x806D3560
+	.sbss       start:0x808986C8 end:0x808986E0
+	.sdata2     start:0x8089A670 end:0x8089A6E0
 
 Engine/Graphics/GRLightGridsMgr_wii.cpp:
 	.text       start:0x80161190 end:0x80161C40
+	.sbss       start:0x808986E0 end:0x808986F0
+	.sdata2     start:0x8089A6E0 end:0x8089A710
 
 Engine/Graphics/GRProjShadowCache.cpp:
 	.text       start:0x80161C40 end:0x80161F40
@@ -780,51 +1212,81 @@ Engine/Graphics/GRLightGrid_wii.cpp:
 
 Engine/Graphics/GRLightsMgr_wii.cpp:
 	.text       start:0x80161FD0 end:0x80163C80
+	.sbss       start:0x808986F0 end:0x808986F8
+	.sdata2     start:0x8089A710 end:0x8089A740
 
 Engine/Graphics/GRMaterial_wii.cpp:
 	.text       start:0x80163C80 end:0x8016DC50
+	.rodata     start:0x80587460 end:0x805875E0
+	.data       start:0x805C3560 end:0x805C3570
+	.sbss       start:0x808986F8 end:0x80898700
+	.sdata2     start:0x8089A740 end:0x8089A770
 
 Engine/Graphics/GROctree_wii.cpp:
 	.text       start:0x8016DC50 end:0x80173F80
+	.data       start:0x805C3570 end:0x805C3580
+	.sdata2     start:0x8089A770 end:0x8089A778
 
 Engine/Graphics/GRProjShadowsMgr.cpp:
 	.text       start:0x80173F80 end:0x80173FD0
+	.data       start:0x805C3580 end:0x805C3590
 
 Engine/Graphics/GRRenderStateMgr_wii.cpp:
 	.text       start:0x80173FD0 end:0x801759A0
+	.sbss       start:0x80898700 end:0x80898708
+	.sdata2     start:0x8089A778 end:0x8089A790
 
 Engine/Graphics/GRLightShadowsMgr_wii.cpp:
 	.text       start:0x801759A0 end:0x801763F0
+	.rodata     start:0x805875E0 end:0x80587638
+	.sbss       start:0x80898708 end:0x80898710
+	.sdata2     start:0x8089A790 end:0x8089A7B0
 
 Engine/Graphics/GRRenderPostEffects_wii.cpp:
 	.text       start:0x801763F0 end:0x80177120
+	.sdata2     start:0x8089A7B0 end:0x8089A7D0
 
 Engine/Hud/HUD2DWindow.cpp:
 	.text       start:0x80177120 end:0x80178030
+	.data       start:0x805C3590 end:0x805C35B0
 
 Engine/Graphics/GRPostEffectBloomDoF_wii.cpp:
 	.text       start:0x80178030 end:0x80179890
+	.rodata     start:0x80587638 end:0x80587C90
+	.sdata2     start:0x8089A7D0 end:0x8089A818
 
 Engine/Hud/HUD3DObj.cpp:
 	.text       start:0x80179890 end:0x8017A0E0
+	.data       start:0x805C35B0 end:0x805C35C8
+	.sdata2     start:0x8089A818 end:0x8089A820
 
 Engine/Graphics/GRProjShadowsMgr_wii.cpp:
 	.text       start:0x8017A0E0 end:0x8017CD30
+	.rodata     start:0x80587C90 end:0x80587CB0
+	.data       start:0x805C35C8 end:0x805C35D8
+	.sdata2     start:0x8089A820 end:0x8089A848
+	.sbss2      start:0x8089D480 end:0x8089D488
 
 Engine/Input/INInputMgr.cpp:
 	.text       start:0x8017CD30 end:0x8017D0E0
 
 Engine/Graphics/GRPostEffectColorization_wii.cpp:
 	.text       start:0x8017D0E0 end:0x8017E160
+	.sdata2     start:0x8089A850 end:0x8089A880
 
 Engine/Graphics/GRPostEffectDistortion_wii.cpp:
 	.text       start:0x8017E160 end:0x8017E510
+	.sdata2     start:0x8089A880 end:0x8089A898
 
 Engine/Hud/HUD3DWindow.cpp:
 	.text       start:0x8017E510 end:0x8017F070
+	.data       start:0x805C35D8 end:0x805C35F0
+	.sdata2     start:0x8089A898 end:0x8089A8C0
 
 Engine/Graphics/GRPostEffectEdgeDetect_wii.cpp:
 	.text       start:0x8017F070 end:0x8017FFA0
+	.rodata     start:0x80587CB0 end:0x80587CD0
+	.sdata2     start:0x8089A8C0 end:0x8089A8E8
 
 Engine/Memory/MMAllocDataDebug.cpp:
 	.text       start:0x8017FFA0 end:0x80180770
@@ -832,12 +1294,15 @@ Engine/Memory/MMAllocDataDebug.cpp:
 Engine/Hud/HUDMgr.cpp:
 	.text       start:0x80180770 end:0x80185100
 	.ctors      start:0x805855FC end:0x80585600
+	.sdata      start:0x80896368 end:0x80896370
+	.sdata2     start:0x8089A8E8 end:0x8089A900
 
 Engine/Movie/MVMovieSoundOutput_wii.cpp:
 	.text       start:0x80185100 end:0x801852C0
 
 Engine/Graphics/GRPostEffectGrain_wii.cpp:
 	.text       start:0x801852C0 end:0x801860D0
+	.sdata2     start:0x8089A900 end:0x8089A920
 
 Engine/Input/INInputMgr_wii.cpp:
 	.text       start:0x801860D0 end:0x801875C0
@@ -851,21 +1316,32 @@ Engine/Movie/MVMovieSound_wii.cpp:
 
 Engine/Hud/HUD2DWindow_wii.cpp:
 	.text       start:0x8018BE30 end:0x8018DB90
+	.data       start:0x805C54F0 end:0x805C5508
+	.sdata2     start:0x8089A950 end:0x8089A958
 
 Engine/Graphics/GRPostEffectHalo_wii.cpp:
 	.text       start:0x8018DB90 end:0x8018EDC0
+	.rodata     start:0x80587D30 end:0x80587D70
+	.sdata      start:0x80896648 end:0x80896650
+	.sdata2     start:0x8089A958 end:0x8089A970
 
 Engine/Hud/HUDRootWindow.cpp:
 	.text       start:0x8018EDC0 end:0x8018F120
+	.data       start:0x805C5508 end:0x805C5538
 
 Engine/Movie/MVMovie_wii.cpp:
 	.text       start:0x8018F120 end:0x801902D0
 
 Engine/Hud/HUD3DObj_wii.cpp:
 	.text       start:0x801902D0 end:0x80190620
+	.data       start:0x805C5538 end:0x805C5548
+	.sbss       start:0x80898728 end:0x80898730
+	.sdata2     start:0x8089A9A8 end:0x8089A9B8
 
 Engine/Graphics/GRPostEffectHeatHaze_wii.cpp:
 	.text       start:0x80190620 end:0x80191040
+	.data       start:0x805C5548 end:0x805C5560
+	.sdata2     start:0x8089A9B8 end:0x8089A9C0
 
 Engine/Multithread/MTJobGameObjUpdate.cpp:
 	.text       start:0x80191040 end:0x80191E70
@@ -873,30 +1349,47 @@ Engine/Multithread/MTJobGameObjUpdate.cpp:
 
 Engine/Hud/HUDTextWindow.cpp:
 	.text       start:0x80191E70 end:0x80193A00
+	.data       start:0x805C5590 end:0x805C55A8
+	.sdata2     start:0x8089A9C8 end:0x8089A9F8
 
 Engine/Hud/HUD3DWindow_wii.cpp:
 	.text       start:0x80193A00 end:0x80193FB0
+	.data       start:0x805C55A8 end:0x805C55B8
+	.sbss       start:0x80898730 end:0x80898738
+	.sdata2     start:0x8089A9F8 end:0x8089AA20
 
 Engine/Graphics/GRPostEffectMirror_wii.cpp:
 	.text       start:0x80193FB0 end:0x801942D0
+	.sdata2     start:0x8089AA20 end:0x8089AA28
 
 Engine/Multithread/MTJob.cpp:
 	.text       start:0x801942D0 end:0x80194390
 
 Engine/Hud/HUDMgr_wii.cpp:
 	.text       start:0x80194390 end:0x801948E0
+	.sdata2     start:0x8089AA28 end:0x8089AA30
+	.sbss2      start:0x8089D488 end:0x8089D490
 
 Engine/Graphics/GRPostEffectMotionBlur_wii.cpp:
 	.text       start:0x801948E0 end:0x801954B0
+	.sdata      start:0x80896668 end:0x80896670
+	.sdata2     start:0x8089AA30 end:0x8089AA48
 
 Engine/Hud/HudTxtMgr.cpp:
 	.text       start:0x801954B0 end:0x801991D0
+	.data       start:0x805C55D0 end:0x805C5610
+	.sdata      start:0x80896670 end:0x80896680
+	.sbss       start:0x80898738 end:0x80898740
+	.sdata2     start:0x8089AA48 end:0x8089AA78
 
 Engine/Hud/HUDRootWindow_wii.cpp:
 	.text       start:0x801991D0 end:0x801993F0
+	.data       start:0x805C5610 end:0x805C5628
 
 Engine/Graphics/GRPostEffectRadialBlur_wii.cpp:
 	.text       start:0x801993F0 end:0x8019A310
+	.rodata     start:0x80587DD0 end:0x80588450
+	.sdata2     start:0x8089AA78 end:0x8089AAA0
 
 Engine/Multithread/MTJobCue.cpp:
 	.text       start:0x8019A310 end:0x8019A6A0
@@ -906,21 +1399,38 @@ Engine/Memory/MMMemoryMgrDebug.cpp:
 
 Engine/Hud/HUDTextWindow_wii.cpp:
 	.text       start:0x8019B770 end:0x8019E460
+	.data       start:0x805C5640 end:0x805C5650
+	.sdata2     start:0x8089AAA0 end:0x8089AAC0
 
 Engine/Hud/HUDWindow.cpp:
 	.text       start:0x8019E460 end:0x801A1930
+	.data       start:0x805C5650 end:0x805C5678
+	.sdata2     start:0x8089AAC0 end:0x8089AAF0
 
 Engine/Loading/LDChunk.cpp:
 	.text       start:0x801A1930 end:0x801A2100
 
 Engine/Hud/HudTxtMgr_wii.cpp:
 	.text       start:0x801A2100 end:0x801A43F0
+	.rodata     start:0x80588458 end:0x80588468
+	.sbss       start:0x80898740 end:0x80898748
+	.sdata2     start:0x8089AAF0 end:0x8089AB18
 
 Engine/Memory/MMNodeDebug.cpp:
 	.text       start:0x801A43F0 end:0x801A6F10
 
 Engine/Hud/HUDWindow_wii.cpp:
 	.text       start:0x801A6F10 end:0x801A77A0
+	.data       start:0x805C5DA8 end:0x805C5DC0
+	.sdata2     start:0x8089AB18 end:0x8089AB28
+
+Engine/Profile/PFProfileCounters.cpp:
+	.data       start:0x805CD7F8 end:0x805D39A8
+	.sdata      start:0x80896758 end:0x80896788
+
+Engine/Profile/PFProfileTimers.cpp:
+	.data       start:0x805D3E20 end:0x805D8C90
+	.sdata      start:0x808967C0 end:0x808967E0
 
 Engine/Loading/LDLoader.cpp:
 	.text       start:0x801A77A0 end:0x801A78E0
@@ -1386,6 +1896,10 @@ Engine/Resources//RZHAnim.cpp:
 Engine/wii/GEEngineMgr_wii.cpp:
 	.text       start:0x8025CCF0 end:0x8025EEB0
 	.ctors      start:0x805856D0 end:0x805856D4
+	.rodata     start:0x8058EEC8 end:0x80590550
+	.data       start:0x805D9BE8 end:0x805D9BF8
+	.sbss       start:0x80898818 end:0x80898828
+	.sdata2     start:0x8089B170 end:0x8089B178
 
 Engine/Physic/PSColSweptSphere.cpp:
 	.text       start:0x8025EEB0 end:0x80261B60
@@ -1397,6 +1911,11 @@ Engine/Resources//RZHeightMap.cpp:
 
 Engine/wii/GEErrorHandler_wii.cpp:
 	.text       start:0x802622F0 end:0x80263C60
+	.rodata     start:0x80590550 end:0x80590AB0
+	.data       start:0x805D9C88 end:0x805D9D20
+	.sdata      start:0x808968B0 end:0x808968B8
+	.sbss       start:0x80898828 end:0x80898838
+	.sdata2     start:0x8089B1B0 end:0x8089B1D0
 
 Engine/Network/NWReplicaCollection.cpp:
 	.text       start:0x80263C60 end:0x802650E0
@@ -1407,6 +1926,10 @@ Engine/Resources//RZHierarchy.cpp:
 
 Engine/wii/GEHomeMenu_wii.cpp:
 	.text       start:0x80266FF0 end:0x802680C0
+	.rodata     start:0x80590AB0 end:0x80590AE8
+	.data       start:0x805D9D90 end:0x805D9DB8
+	.sbss       start:0x80898838 end:0x80898870
+	.sdata2     start:0x8089B1D8 end:0x8089B220
 
 Engine/Resources//RZLogicCode.cpp:
 	.text       start:0x802680C0 end:0x80268C50
@@ -1417,6 +1940,7 @@ Engine/Physic/PSEnvColPrim.cpp:
 
 Engine/GELCMemcpy.cpp:
 	.text       start:0x80268CF0 end:0x80269070
+	.bss        start:0x806D48B0 end:0x806D48E8
 
 Engine/Network/NWReplicaSerializer.cpp:
 	.text       start:0x80269070 end:0x802695F0
@@ -1430,9 +1954,11 @@ Engine/Physic/PSEnvColTests.cpp:
 
 Engine/wii/GELockedCache_wii.cpp:
 	.text       start:0x80272FE0 end:0x802732E0
+	.sbss       start:0x80898870 end:0x80898878
 
 Engine/wii/GEWriteGatherPipe_wii.cpp:
 	.text       start:0x802732E0 end:0x80273340
+	.sbss       start:0x80898878 end:0x80898880
 
 Engine/Network/NWNetworkMgr_wii.cpp:
 	.text       start:0x80273340 end:0x802735C0
@@ -1446,6 +1972,8 @@ Engine/Resources//RZParamBlock.cpp:
 
 Engine/wii/GENANDFileMgr_wii.cpp:
 	.text       start:0x802774C0 end:0x80277C30
+	.rodata     start:0x80590BB8 end:0x80590DE8
+	.sbss       start:0x80898880 end:0x80898888
 
 Engine/Network/NWPlatformInit_wii.cpp:
 	.text       start:0x80277C30 end:0x80277F80
