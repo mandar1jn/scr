@@ -200,18 +200,15 @@ asm void PPCSetFpNonIEEEMode() {
 void OSReport(const char* msg, ...); // TODO: Replace with header include
 
 void PPCMthid4(register u32 newhid4) {
-    // clang-format off
-	if((newhid4 & 0x80000000) != 0)
-	{
-		asm {
+    if ((newhid4 & 0x80000000) != 0) {
+        asm {
 			mtspr HID4, newhid4
-		}
-	} else {
-		OSReport("H4A should not be cleared because of Broadway errata.\n");
-		newhid4 |= 0x80000000;
-		asm {
+        }
+    } else {
+        OSReport("H4A should not be cleared because of Broadway errata.\n");
+        newhid4 |= 0x80000000;
+        asm {
 			mtspr HID4, newhid4
-		}
-	}
-    // clang-format on
+        }
+    }
 }
