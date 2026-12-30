@@ -1269,6 +1269,7 @@ Engine/Graphics/GRProjShadowsMgr_wii.cpp:
 
 Engine/Input/INInputMgr.cpp:
 	.text       start:0x8017CD30 end:0x8017D0E0
+	.sdata2     start:0x8089A848 end:0x8089A850
 
 Engine/Graphics/GRPostEffectColorization_wii.cpp:
 	.text       start:0x8017D0E0 end:0x8017E160
@@ -1290,6 +1291,7 @@ Engine/Graphics/GRPostEffectEdgeDetect_wii.cpp:
 
 Engine/Memory/MMAllocDataDebug.cpp:
 	.text       start:0x8017FFA0 end:0x80180770
+	.data       start:0x805C35F0 end:0x805C3608
 
 Engine/Hud/HUDMgr.cpp:
 	.text       start:0x80180770 end:0x80185100
@@ -1306,13 +1308,20 @@ Engine/Graphics/GRPostEffectGrain_wii.cpp:
 
 Engine/Input/INInputMgr_wii.cpp:
 	.text       start:0x801860D0 end:0x801875C0
+	.sdata      start:0x80896370 end:0x80896378
+	.sdata2     start:0x8089A920 end:0x8089A950
 
 Engine/Memory/MMCrashDump.cpp:
 	.text       start:0x801875C0 end:0x8018BD40
 	.ctors      start:0x80585600 end:0x80585604
+	.rodata     start:0x80587CD0 end:0x80587D30
+	.data       start:0x805C3608 end:0x805C54B8
+	.sdata      start:0x80896378 end:0x80896648
+	.sbss       start:0x80898710 end:0x80898720
 
 Engine/Movie/MVMovieSound_wii.cpp:
 	.text       start:0x8018BD40 end:0x8018BE30
+	.data       start:0x805C54B8 end:0x805C54F0
 
 Engine/Hud/HUD2DWindow_wii.cpp:
 	.text       start:0x8018BE30 end:0x8018DB90
@@ -1331,6 +1340,8 @@ Engine/Hud/HUDRootWindow.cpp:
 
 Engine/Movie/MVMovie_wii.cpp:
 	.text       start:0x8018F120 end:0x801902D0
+	.sbss       start:0x80898720 end:0x80898728
+	.sdata2     start:0x8089A970 end:0x8089A9A8
 
 Engine/Hud/HUD3DObj_wii.cpp:
 	.text       start:0x801902D0 end:0x80190620
@@ -1346,6 +1357,9 @@ Engine/Graphics/GRPostEffectHeatHaze_wii.cpp:
 Engine/Multithread/MTJobGameObjUpdate.cpp:
 	.text       start:0x80191040 end:0x80191E70
 	.ctors      start:0x80585604 end:0x80585608
+	.data       start:0x805C5560 end:0x805C5590
+	.sdata      start:0x80896650 end:0x80896668
+	.sdata2     start:0x8089A9C0 end:0x8089A9C8
 
 Engine/Hud/HUDTextWindow.cpp:
 	.text       start:0x80191E70 end:0x80193A00
@@ -1364,6 +1378,8 @@ Engine/Graphics/GRPostEffectMirror_wii.cpp:
 
 Engine/Multithread/MTJob.cpp:
 	.text       start:0x801942D0 end:0x80194390
+	.rodata     start:0x80587D70 end:0x80587DD0
+	.data       start:0x805C55B8 end:0x805C55D0
 
 Engine/Hud/HUDMgr_wii.cpp:
 	.text       start:0x80194390 end:0x801948E0
@@ -1396,6 +1412,8 @@ Engine/Multithread/MTJobCue.cpp:
 
 Engine/Memory/MMMemoryMgrDebug.cpp:
 	.text       start:0x8019A6A0 end:0x8019B770
+	.rodata     start:0x80588450 end:0x80588458
+	.data       start:0x805C5628 end:0x805C5640
 
 Engine/Hud/HUDTextWindow_wii.cpp:
 	.text       start:0x8019B770 end:0x8019E460
@@ -1418,29 +1436,30 @@ Engine/Hud/HudTxtMgr_wii.cpp:
 
 Engine/Memory/MMNodeDebug.cpp:
 	.text       start:0x801A43F0 end:0x801A6F10
+	.rodata     start:0x80588468 end:0x805884C8
+	.data       start:0x805C5678 end:0x805C5DA8
+	.sdata      start:0x80896680 end:0x80896688
+	.sbss       start:0x80898748 end:0x80898750
 
 Engine/Hud/HUDWindow_wii.cpp:
 	.text       start:0x801A6F10 end:0x801A77A0
 	.data       start:0x805C5DA8 end:0x805C5DC0
 	.sdata2     start:0x8089AB18 end:0x8089AB28
 
-Engine/Profile/PFProfileCounters.cpp:
-	.data       start:0x805CD7F8 end:0x805D39A8
-	.sdata      start:0x80896758 end:0x80896788
-
-Engine/Profile/PFProfileTimers.cpp:
-	.data       start:0x805D3E20 end:0x805D8C90
-	.sdata      start:0x808967C0 end:0x808967E0
-
 Engine/Loading/LDLoader.cpp:
 	.text       start:0x801A77A0 end:0x801A78E0
+	.data       start:0x805C5DC0 end:0x805C5DD0
 
 Engine/Memory/MMAlloc.cpp:
 	.text       start:0x801A78E0 end:0x801A7950
 
-Engine/Package//PKPackage.cpp:
+Engine/Package/PKPackage.cpp:
 	.text       start:0x801A7950 end:0x801AEEC0
 	.ctors      start:0x80585608 end:0x8058560C
+	.rodata     start:0x805884C8 end:0x805884F8
+	.data       start:0x805C5DD0 end:0x805C5F08
+	.sdata      start:0x80896688 end:0x80896690
+	.sdata2     start:0x8089AB28 end:0x8089AB38
 
 Engine/Memory/MMAllocType.cpp:
 	.text       start:0x801AEEC0 end:0x801AEED0
@@ -1448,13 +1467,19 @@ Engine/Memory/MMAllocType.cpp:
 Engine/Physic/PSManifoldMgr.cpp:
 	.text       start:0x801AEED0 end:0x801B1C10
 	.ctors      start:0x8058560C end:0x80585610
+	.data       start:0x805C5F08 end:0x805C5F18
+	.sdata      start:0x80896690 end:0x808966A0
+	.sdata2     start:0x8089AB38 end:0x8089AB78
 
 Engine/Memory/MMMemoryMgr_st.cpp:
 	.text       start:0x801B1C10 end:0x801B1DB0
 
-Engine/Package//PKPackageMgr.cpp:
+Engine/Package/PKPackageMgr.cpp:
 	.text       start:0x801B1DB0 end:0x801B3D60
 	.ctors      start:0x80585610 end:0x80585614
+	.rodata     start:0x805884F8 end:0x80588588
+	.data       start:0x805C5F18 end:0x805C5FC8
+	.sdata2     start:0x8089AB78 end:0x8089AB88
 
 Engine/Memory/MMAlloc_wii.cpp:
 	.text       start:0x801B3D60 end:0x801B3FF0
@@ -1464,9 +1489,12 @@ Engine/Physic/PSNarrowPhaseMgr.cpp:
 
 Engine/Memory/MMMemoryMgr_wii.cpp:
 	.text       start:0x801B4FF0 end:0x801B8920
+	.rodata     start:0x80588588 end:0x80588600
+	.data       start:0x805C5FC8 end:0x805C67E8
 
 Engine/Memory/MMBuffer.cpp:
 	.text       start:0x801B8920 end:0x801B8E20
+	.rodata     start:0x80588600 end:0x80588608
 
 BitDemon/Misc/bdDeliveryManager.cpp:
 	.text       start:0x801B8E20 end:0x801B9D50
@@ -1474,216 +1502,330 @@ BitDemon/Misc/bdDeliveryManager.cpp:
 Engine/Profile/PFProfileMgr_wii.cpp:
 	.text       start:0x801B9D50 end:0x801B9EC0
 	.ctors      start:0x80585614 end:0x80585618
+	.data       start:0x805C67E8 end:0x805CC558
 
 Engine/Physic/PSCollidable.cpp:
 	.text       start:0x801B9EC0 end:0x801BA750
+	.data       start:0x805CC558 end:0x805CC5F8
+	.sdata2     start:0x8089AB90 end:0x8089ABA8
 
 Engine/Memory/MMDefragHeap.cpp:
 	.text       start:0x801BA750 end:0x801BCF50
+	.rodata     start:0x80588608 end:0x805886B8
+	.data       start:0x805CC5F8 end:0x805CC680
 
 Engine/Multithread/MTThreadMgr.cpp:
 	.text       start:0x801BCF50 end:0x801BE2A0
 	.ctors      start:0x80585618 end:0x8058561C
+	.rodata     start:0x805886B8 end:0x80588700
+	.sbss       start:0x80898750 end:0x80898758
 
 Engine/Movie/MVCriToWwise.cpp:
 	.text       start:0x801BE2A0 end:0x801BF0D0
 	.ctors      start:0x8058561C end:0x80585620
+	.rodata     start:0x80588700 end:0x80588880
+	.data       start:0x805CC680 end:0x805CC690
+	.sdata      start:0x808966A0 end:0x808966A8
 
 Engine/Physic/SoftBody/SBCloth.cpp:
 	.text       start:0x801BF0D0 end:0x801BFEE0
+	.data       start:0x805CC690 end:0x805CC780
+	.sdata2     start:0x8089ABA8 end:0x8089ABC0
 
 Engine/Physic/PSCollisionWorld.cpp:
 	.text       start:0x801BFEE0 end:0x801C5920
 	.ctors      start:0x80585620 end:0x80585624
+	.sdata      start:0x808966A8 end:0x808966B0
+	.sdata2     start:0x8089ABC0 end:0x8089ABD0
 
 Engine/Memory/MMDefragNode.cpp:
 	.text       start:0x801C5920 end:0x801C6000
 	.ctors      start:0x80585624 end:0x80585628
+	.data       start:0x805CC780 end:0x805CC790
+	.sdata      start:0x808966B0 end:0x808966B8
 
-Engine/Package//PKPackage_st.cpp:
+Engine/Package/PKPackage_st.cpp:
 	.text       start:0x801C6000 end:0x801C6150
+	.sbss       start:0x80898758 end:0x80898760
 
 Engine/Physic/SoftBody/SBMesh.cpp:
 	.text       start:0x801C6150 end:0x801CA230
+	.data       start:0x805CC790 end:0x805CC880
+	.sdata2     start:0x8089ABD0 end:0x8089ABF8
 
 Engine/NavMesh/NMNavMeshMap.cpp:
 	.text       start:0x801CA230 end:0x801CC620
+	.rodata     start:0x80588880 end:0x80588898
+	.sdata2     start:0x8089ABF8 end:0x8089AC10
 
 Engine/Physic/PSColModel.cpp:
 	.text       start:0x801CC620 end:0x801CEC80
+	.sdata2     start:0x8089AC10 end:0x8089AC38
 
 Engine/Physic/SoftBody/SBRope.cpp:
 	.text       start:0x801CEC80 end:0x801CEF80
+	.data       start:0x805CC880 end:0x805CC970
+	.sdata2     start:0x8089AC38 end:0x8089AC50
 
-Engine/Package//PKPackageMgr_wii.cpp:
+Engine/Package/PKPackageMgr_wii.cpp:
 	.text       start:0x801CEF80 end:0x801CF020
+	.data       start:0x805CC970 end:0x805CC980
 
 Engine/NavMesh/NMNavMeshMgr.cpp:
 	.text       start:0x801CF020 end:0x801CFB70
+	.data       start:0x805CC980 end:0x805CC9A0
+	.sdata2     start:0x8089AC50 end:0x8089AC58
 
 Engine/Movie/MVMovieBuffers.cpp:
 	.text       start:0x801CFB70 end:0x801CFD60
+	.data       start:0x805CC9A0 end:0x805CC9B0
 
 Engine/Physic/PSConstraintSolver.cpp:
 	.text       start:0x801CFD60 end:0x801D2CC0
+	.sdata2     start:0x8089AC58 end:0x8089ACA8
 
-Engine/Package//PKPackage_wii.cpp:
+Engine/Package/PKPackage_wii.cpp:
 	.text       start:0x801D2CC0 end:0x801D2D50
 
 Engine/Physic/SoftBody/SBSoftBodyMgr.cpp:
 	.text       start:0x801D2D50 end:0x801D35E0
 	.ctors      start:0x80585628 end:0x8058562C
 
-Engine/Resources//RZAnimationCue.cpp:
+Engine/Resources/RZAnimationCue.cpp:
 	.text       start:0x801D35E0 end:0x801D4220
 	.ctors      start:0x8058562C end:0x80585630
+	.data       start:0x805CC9B0 end:0x805CC9F0
+	.sdata      start:0x808966B8 end:0x808966C0
+	.sdata2     start:0x8089ACA8 end:0x8089ACB8
 
 Engine/Movie/MVMovieCri.cpp:
 	.text       start:0x801D4220 end:0x801D68F0
+	.rodata     start:0x80588898 end:0x805888B8
+	.sdata      start:0x808966C0 end:0x808966C8
+	.sdata2     start:0x8089ACB8 end:0x8089ACE0
 
 Engine/Physic/PSIslandMgr.cpp:
 	.text       start:0x801D68F0 end:0x801D8A10
+	.rodata     start:0x805888B8 end:0x805888C0
 
-Engine/Resources//RZParamTree.cpp:
+Engine/Resources/RZParamTree.cpp:
 	.text       start:0x801D8A10 end:0x801D9470
 	.ctors      start:0x80585630 end:0x80585634
+	.data       start:0x805CC9F0 end:0x805CCA30
+	.sdata      start:0x808966C8 end:0x808966D0
 
 Engine/Physic/SoftBody/SBSpringConstraints.cpp:
 	.text       start:0x801D9470 end:0x801D9670
 	.ctors      start:0x80585634 end:0x80585638
+	.sdata      start:0x808966D0 end:0x808966D8
 
-Engine/Resources//RZAnimationTree.cpp:
+Engine/Resources/RZAnimationTree.cpp:
 	.text       start:0x801D9670 end:0x801DA7A0
 	.ctors      start:0x80585638 end:0x8058563C
+	.data       start:0x805CCA30 end:0x805CCA70
+	.sdata      start:0x808966D8 end:0x808966E0
+	.sdata2     start:0x8089ACE0 end:0x8089ACE8
 
 Engine/Movie/MVMovieCriInterfaces.cpp:
 	.text       start:0x801DA7A0 end:0x801DB390
+	.data       start:0x805CCA70 end:0x805CCAD0
+	.sdata2     start:0x8089ACE8 end:0x8089AD00
 
 Engine/Network/NWCompressMgr.cpp:
 	.text       start:0x801DB390 end:0x801DE3A0
+	.data       start:0x805CCAD0 end:0x805CCD80
+	.sdata2     start:0x8089AD00 end:0x8089AD20
 
 Engine/Physic/PSPhysicMgr.cpp:
 	.text       start:0x801DE3A0 end:0x801E1F20
+	.rodata     start:0x805888C0 end:0x805888D8
+	.data       start:0x805CCD80 end:0x805CCE18
+	.sbss       start:0x80898760 end:0x80898768
+	.sdata2     start:0x8089AD20 end:0x8089AD68
 
-Engine/Resources//RZGeometry_wii.cpp:
+Engine/Resources/RZGeometry_wii.cpp:
 	.text       start:0x801E1F20 end:0x801E3DE0
 	.ctors      start:0x8058563C end:0x80585640
+	.rodata     start:0x805888D8 end:0x805888F0
+	.data       start:0x805CCE18 end:0x805CCE70
+	.sdata      start:0x808966E0 end:0x808966E8
 
 Engine/Physic/PSWindMgr.cpp:
 	.text       start:0x801E3DE0 end:0x801E4820
+	.sdata2     start:0x8089AD68 end:0x8089ADA8
 
-Engine/Resources//RZLogicCode_wii.cpp:
+Engine/Resources/RZLogicCode_wii.cpp:
 	.text       start:0x801E4820 end:0x801E4960
+	.data       start:0x805CCE70 end:0x805CCEB0
 
-Engine/Resources//RZAnimMap.cpp:
+Engine/Resources/RZAnimMap.cpp:
 	.text       start:0x801E4960 end:0x801E4F50
 
 Engine/Movie/MVMovieMgr.cpp:
 	.text       start:0x801E4F50 end:0x801E5730
+	.rodata     start:0x805888F0 end:0x80588900
+	.data       start:0x805CCEB0 end:0x805CCEC0
+	.sbss       start:0x80898768 end:0x80898770
 
 Engine/Network/NWConnectionStateMachine.cpp:
 	.text       start:0x801E5730 end:0x801E7840
+	.rodata     start:0x80588900 end:0x8058D258
+	.data       start:0x805CCEC0 end:0x805CD050
+	.sdata2     start:0x8089ADA8 end:0x8089ADB0
 
 Engine/Physic/PSPhysicResources.cpp:
 	.text       start:0x801E7840 end:0x801E7920
 
-Engine/Resources//RZParticleType_wii.cpp:
+Engine/Resources/RZParticleType_wii.cpp:
 	.text       start:0x801E7920 end:0x801E7C20
+	.sdata2     start:0x8089ADB0 end:0x8089ADB8
 
 Engine/Portal/PPPortalDriver.cpp:
 	.text       start:0x801E7C20 end:0x801E9160
 	.ctors      start:0x80585640 end:0x80585644
+	.rodata     start:0x8058D258 end:0x8058D290
+	.data       start:0x805CD050 end:0x805CD060
+	.sbss       start:0x80898770 end:0x80898778
+	.sdata2     start:0x8089ADB8 end:0x8089ADD0
 
-Engine/Resources//RZAnimProc.cpp:
+Engine/Resources/RZAnimProc.cpp:
 	.text       start:0x801E9160 end:0x801E9610
 	.ctors      start:0x80585644 end:0x80585648
+	.data       start:0x805CD060 end:0x805CD0A0
+	.sdata      start:0x808966E8 end:0x808966F0
 
 BitDemon/Misc/bdPlayer.cpp:
 	.text       start:0x801E9610 end:0x801E9700
 
 Engine/Movie/MVMovieSound.cpp:
 	.text       start:0x801E9700 end:0x801EA370
+	.data       start:0x805CD0B8 end:0x805CD120
+	.sdata2     start:0x8089ADD0 end:0x8089ADE8
 
 Engine/Network/NWDiscoveryMgr.cpp:
 	.text       start:0x801EA370 end:0x801EA690
+	.data       start:0x805CD120 end:0x805CD140
+	.sdata      start:0x808966F0 end:0x808966F8
 
 Engine/Physic/PSPrimGroup.cpp:
 	.text       start:0x801EA690 end:0x801EBB40
+	.sdata2     start:0x8089ADE8 end:0x8089ADF8
 
-Engine/Resources//RZResourceMgr_wii.cpp:
+Engine/Resources/RZResourceMgr_wii.cpp:
 	.text       start:0x801EBB40 end:0x801EBBB0
+	.data       start:0x805CD140 end:0x805CD150
 
 Engine/Portal/PPPortalTag.cpp:
 	.text       start:0x801EBBB0 end:0x801EC930
+	.data       start:0x805CD150 end:0x805CD1A0
 
-Engine/Resources//RZAudioBank.cpp:
+Engine/Resources/RZAudioBank.cpp:
 	.text       start:0x801EC930 end:0x801ECE80
 	.ctors      start:0x80585648 end:0x8058564C
+	.data       start:0x805CD1A0 end:0x805CD1E0
+	.sdata      start:0x808966F8 end:0x80896700
 
 BitDemon/Misc/bdPlayerFactory.cpp:
 	.text       start:0x801ECE80 end:0x801ECF40
 
 Engine/Network/NWGameInfo.cpp:
 	.text       start:0x801ECF40 end:0x801ED4E0
+	.data       start:0x805CD1E0 end:0x805CD1F8
+	.sdata2     start:0x8089ADF8 end:0x8089AE00
 
 Engine/Movie/MVMovieToWwise.cpp:
 	.text       start:0x801ED4E0 end:0x801ED880
+	.rodata     start:0x8058D308 end:0x8058D388
 
 Engine/Physic/PSRaycastMgr.cpp:
 	.text       start:0x801ED880 end:0x801EEF90
+	.data       start:0x805CD1F8 end:0x805CD248
+	.sdata2     start:0x8089AE00 end:0x8089AE18
 
 Engine/Memory/MMMemoryMgr.cpp:
 	.text       start:0x801EEF90 end:0x801F0120
+	.rodata     start:0x8058D388 end:0x8058D400
+	.data       start:0x805CD248 end:0x805CD288
+	.sdata      start:0x80896700 end:0x80896708
+	.sbss       start:0x80898780 end:0x80898790
 
 Engine/Portal/PPPortalDriver_wii.cpp:
 	.text       start:0x801F0120 end:0x801F0D00
 	.ctors      start:0x8058564C end:0x80585650
+	.data       start:0x805CD288 end:0x805CD3D8
+	.bss        start:0x806D3560 end:0x806D3588
+	.sdata      start:0x80896708 end:0x80896710
+	.sbss       start:0x80898790 end:0x808987B0
 
-Engine/Resources//RZAudioBankBase.cpp:
+Engine/Resources/RZAudioBankBase.cpp:
 	.text       start:0x801F0D00 end:0x801F22A0
 	.ctors      start:0x80585650 end:0x80585654
+	.rodata     start:0x8058D400 end:0x8058D468
+	.data       start:0x805CD3D8 end:0x805CD418
+	.sdata      start:0x80896710 end:0x80896718
+	.sbss       start:0x808987B0 end:0x808987C0
+	.sdata2     start:0x8089AE18 end:0x8089AE28
 
 BitDemon/Misc/bdPlayerManager.cpp:
 	.text       start:0x801F22A0 end:0x801F2300
 
 Engine/Physic/PSRequestUtils.cpp:
 	.text       start:0x801F2300 end:0x801F5360
+	.rodata     start:0x8058D468 end:0x8058D4C8
+	.sdata2     start:0x8089AE28 end:0x8089AE60
 
 Engine/Network/NWMatchMakingInfo.cpp:
 	.text       start:0x801F5360 end:0x801F5D50
+	.data       start:0x805CD438 end:0x805CD530
 
 Engine/Memory/MMNode.cpp:
 	.text       start:0x801F5D50 end:0x801F6260
 
 Engine/Physic/PSBody.cpp:
 	.text       start:0x801F6260 end:0x801F63D0
+	.data       start:0x805CD530 end:0x805CD548
+	.sdata2     start:0x8089AE60 end:0x8089AE70
 
 Engine/Memory/MMUser.cpp:
 	.text       start:0x801F63D0 end:0x801F66D0
 
-Engine/Resources//RZParticleType.cpp:
+Engine/Resources/RZParticleType.cpp:
 	.text       start:0x801F66D0 end:0x801F7D90
 	.ctors      start:0x80585654 end:0x80585658
+	.rodata     start:0x8058D4C8 end:0x8058D5E8
+	.data       start:0x805CD548 end:0x805CD5C0
+	.sdata      start:0x80896720 end:0x80896728
+	.sdata2     start:0x8089AE70 end:0x8089AE80
 
 Engine/Physic/PSRigidBody.cpp:
 	.text       start:0x801F7D90 end:0x801FB290
+	.data       start:0x805CD5C0 end:0x805CD5E8
+	.sdata2     start:0x8089AE80 end:0x8089AED8
 
 BitDemon/Misc/bdSession.cpp:
 	.text       start:0x801FB290 end:0x80201220
 
 Engine/SaveGame/SGSaveGameMgr.cpp:
 	.text       start:0x80201220 end:0x80201660
+	.sdata      start:0x80896730 end:0x80896738
 
 Engine/Memory/MMWorkBuffer.cpp:
 	.text       start:0x80201660 end:0x802017F0
+	.rodata     start:0x8058D640 end:0x8058D660
 
-Engine/Resources//RZProjectedDecal.cpp:
+Engine/Resources/RZProjectedDecal.cpp:
 	.text       start:0x802017F0 end:0x80202050
 	.ctors      start:0x80585658 end:0x8058565C
+	.data       start:0x805CD648 end:0x805CD688
+	.sdata      start:0x80896738 end:0x80896740
+	.sdata2     start:0x8089AED8 end:0x8089AEE0
 
 Engine/Physic/PSRigidBodyGO.cpp:
 	.text       start:0x80202050 end:0x80204000
 	.ctors      start:0x8058565C end:0x80585660
+	.data       start:0x805CD688 end:0x805CD7D8
+	.sdata      start:0x80896740 end:0x80896748
+	.sdata2     start:0x8089AEE0 end:0x8089AEF8
 
 BitDemon/Misc/bdSessionData.cpp:
 	.text       start:0x80204000 end:0x802043C0
@@ -1691,34 +1833,56 @@ BitDemon/Misc/bdSessionData.cpp:
 Engine/Streaming/STIOTask.cpp:
 	.text       start:0x802043C0 end:0x80206230
 	.ctors      start:0x80585660 end:0x80585664
+	.rodata     start:0x8058D660 end:0x8058D6F0
+	.sdata      start:0x80896748 end:0x80896750
 
-Engine/Resources//RZResChunkHeader.cpp:
+Engine/Resources/RZResChunkHeader.cpp:
 	.text       start:0x80206230 end:0x80206370
 
 Engine/Physic/PSRigidBodyPrim.cpp:
 	.text       start:0x80206370 end:0x802067F0
 	.ctors      start:0x80585664 end:0x80585668
+	.sdata      start:0x80896750 end:0x80896758
+	.sdata2     start:0x8089AEF8 end:0x8089AF00
+
+Engine/Profile/PFProfileCounters.cpp:
+	.data       start:0x805CD7F8 end:0x805D39A8
+	.sdata      start:0x80896758 end:0x80896788
 
 BitDemon/Misc/bdSessionDataFactory.cpp:
 	.text       start:0x802067F0 end:0x802068D0
 
-Engine/Resources//RZAudioBankCutscene.cpp:
+Engine/Resources/RZAudioBankCutscene.cpp:
 	.text       start:0x802068D0 end:0x80206E20
 	.ctors      start:0x80585668 end:0x8058566C
+	.data       start:0x805D39A8 end:0x805D39E8
+	.sdata      start:0x80896788 end:0x80896790
 
 Engine/Streaming/STStreamMgr.cpp:
 	.text       start:0x80206E20 end:0x80208720
+	.rodata     start:0x8058D778 end:0x8058D7A8
+	.sdata2     start:0x8089AF00 end:0x8089AF10
 
 Engine/SaveGame/SGSaveGameMgr_wii.cpp:
 	.text       start:0x80208720 end:0x8020B220
+	.rodata     start:0x8058D7A8 end:0x8058D928
+	.data       start:0x805D39E8 end:0x805D3A28
+	.sdata      start:0x80896790 end:0x80896798
 
-Engine/Resources//RZResource.cpp:
+Engine/Resources/RZResource.cpp:
 	.text       start:0x8020B220 end:0x8020EC60
 	.ctors      start:0x8058566C end:0x80585670
+	.data       start:0x805D3A28 end:0x805D3A78
+	.sdata      start:0x80896798 end:0x808967A8
+	.sbss       start:0x808987C8 end:0x808987F8
 
 Engine/Physic/PSSoftBody.cpp:
 	.text       start:0x8020EC60 end:0x80214750
 	.ctors      start:0x80585670 end:0x80585674
+	.rodata     start:0x8058D928 end:0x8058D9A0
+	.data       start:0x805D3A78 end:0x805D3B68
+	.sdata      start:0x808967A8 end:0x808967B0
+	.sdata2     start:0x8089AF10 end:0x8089AF80
 
 BitDemon/Misc/bdSessionHandler.cpp:
 	.text       start:0x80214750 end:0x802147B0
@@ -1726,172 +1890,285 @@ BitDemon/Misc/bdSessionHandler.cpp:
 Engine/Profile/PFProfileMgr.cpp:
 	.text       start:0x802147B0 end:0x80218050
 	.ctors      start:0x80585674 end:0x80585678
+	.rodata     start:0x8058D9A0 end:0x8058DFF8
+	.data       start:0x805D3B78 end:0x805D3D58
+	.bss        start:0x806D3588 end:0x806D35A0
+	.sdata      start:0x808967B0 end:0x808967B8
+	.sdata2     start:0x8089AF80 end:0x8089AF90
 
-Engine/Resources//RZAudioEvent.cpp:
+Engine/Resources/RZAudioEvent.cpp:
 	.text       start:0x80218050 end:0x80218BA0
 	.ctors      start:0x80585678 end:0x8058567C
+	.rodata     start:0x8058DFF8 end:0x8058E0B0
+	.data       start:0x805D3D58 end:0x805D3D98
+	.sdata      start:0x808967B8 end:0x808967C0
+	.sdata2     start:0x8089AF90 end:0x8089AF98
 
 Engine/Streaming/STStreamRingBuffer.cpp:
 	.text       start:0x80218BA0 end:0x80219B40
+	.data       start:0x805D3D98 end:0x805D3DA8
 
-Engine/Resources//RZResourceDiscardable.cpp:
+Engine/Resources/RZResourceDiscardable.cpp:
 	.text       start:0x80219B40 end:0x80219BF0
+	.data       start:0x805D3DA8 end:0x805D3DF8
 
 Engine/Physic/PSBroadPhase.cpp:
 	.text       start:0x80219BF0 end:0x80219CE0
 
 Engine/Network/NWMatchMakingQuery.cpp:
 	.text       start:0x80219CE0 end:0x80219E30
+	.data       start:0x805D3DF8 end:0x805D3E20
+
+Engine/Profile/PFProfileTimers.cpp:
+	.data       start:0x805D3E20 end:0x805D8C90
+	.sdata      start:0x808967C0 end:0x808967E0
 
 BitDemon/Misc/bdSessionInfo.cpp:
 	.text       start:0x80219E30 end:0x80219E40
 
-Engine/Resources//RZAudioSample.cpp:
+Engine/Resources/RZAudioSample.cpp:
 	.text       start:0x80219E40 end:0x8021B350
 	.ctors      start:0x8058567C end:0x80585680
+	.rodata     start:0x8058E0B0 end:0x8058E140
+	.data       start:0x805D8C90 end:0x805D8CE0
+	.sdata      start:0x808967E0 end:0x808967E8
 
-Engine/Resources//RZResourceMgr.cpp:
+Engine/Resources/RZResourceMgr.cpp:
 	.text       start:0x8021B350 end:0x80220690
 	.ctors      start:0x80585680 end:0x80585684
+	.rodata     start:0x8058E140 end:0x8058E438
+	.data       start:0x805D8CE0 end:0x805D92B8
+	.sdata      start:0x808967E8 end:0x808967F0
+	.sbss       start:0x808987F8 end:0x80898808
+	.sdata2     start:0x8089AF98 end:0x8089AFA0
 
 Engine/Physic/PSBroadPhaseMgr.cpp:
 	.text       start:0x80220690 end:0x80223560
+	.rodata     start:0x8058E438 end:0x8058E478
+	.sdata2     start:0x8089AFA0 end:0x8089AFD0
 
 Engine/Network/NWMatchMakingStateMachine.cpp:
 	.text       start:0x80223560 end:0x80229770
+	.rodata     start:0x8058E478 end:0x8058E480
+	.data       start:0x805D92B8 end:0x805D93C0
+	.sdata      start:0x808967F0 end:0x808967F8
+	.sdata2     start:0x8089AFD0 end:0x8089AFE0
 
 Engine/Streaming/STWorkerThread.cpp:
 	.text       start:0x80229770 end:0x8022A620
+	.data       start:0x805D93C0 end:0x805D93D0
 
 Engine/Profile/PFStatsToFileMgr.cpp:
 	.text       start:0x8022A620 end:0x8022BC10
+	.rodata     start:0x8058E480 end:0x8058E740
+	.data       start:0x805D93D0 end:0x805D9450
+	.sdata2     start:0x8089AFE0 end:0x8089AFF0
 
-Engine/Resources//RZBinaryData.cpp:
+Engine/Resources/RZBinaryData.cpp:
 	.text       start:0x8022BC10 end:0x8022C390
 	.ctors      start:0x80585684 end:0x80585688
+	.data       start:0x805D9450 end:0x805D94A0
+	.sdata      start:0x808967F8 end:0x80896800
 
-Engine/Resources//RZResourcesList.cpp:
+Engine/Resources/RZResourcesList.cpp:
 	.text       start:0x8022C390 end:0x8022C8E0
 	.ctors      start:0x80585688 end:0x8058568C
+	.data       start:0x805D94A0 end:0x805D94E0
+	.sdata      start:0x80896800 end:0x80896808
 
 Engine/Script/SCLuaHooks.cpp:
 	.text       start:0x8022C8E0 end:0x8022CA40
+	.rodata     start:0x8058E740 end:0x8058E798
 
 Engine/Physic/PSOverlappingPairCache.cpp:
 	.text       start:0x8022CA40 end:0x8022D990
+	.data       start:0x805D94E0 end:0x805D9520
 
 Engine/Network/NWNetworkMgr.cpp:
 	.text       start:0x8022D990 end:0x8022EC20
+	.rodata     start:0x8058E798 end:0x8058E7A0
+	.data       start:0x805D9520 end:0x805D9588
+	.sbss       start:0x80898808 end:0x80898810
 
 BitDemon/Misc/bdSessionListener.cpp:
 	.text       start:0x8022EC20 end:0x8022ED00
 
-Engine/Resources//RZSequence.cpp:
+Engine/Resources/RZSequence.cpp:
 	.text       start:0x8022ED00 end:0x8022F6C0
 	.ctors      start:0x8058568C end:0x80585690
+	.data       start:0x805D95B8 end:0x805D95F8
+	.sdata      start:0x80896808 end:0x80896810
 
 Engine/Physic/PSColBox.cpp:
 	.text       start:0x8022F6C0 end:0x80233E70
 	.ctors      start:0x80585690 end:0x80585694
+	.rodata     start:0x8058E7A0 end:0x8058E7B8
+	.data       start:0x805D95F8 end:0x805D9638
+	.sdata      start:0x80896810 end:0x80896818
+	.sdata2     start:0x8089AFF0 end:0x8089B050
 
 Engine/Network/NWPeerToPeer.cpp:
 	.text       start:0x80233E70 end:0x80234380
 
-Engine/Resources//RZCurve.cpp:
+Engine/Resources/RZCurve.cpp:
 	.text       start:0x80234380 end:0x80235010
 	.ctors      start:0x80585694 end:0x80585698
+	.data       start:0x805D9638 end:0x805D9678
+	.sdata      start:0x80896818 end:0x80896820
+	.sdata2     start:0x8089B050 end:0x8089B068
 
-Engine/Network/NWComScoreEventSystem.cpp:
+Engine/Network/ComScore/NWComScoreEventSystem.cpp:
 	.text       start:0x80235010 end:0x80235540
+	.rodata     start:0x8058E7B8 end:0x8058E820
+	.sbss       start:0x80898810 end:0x80898818
+	.sdata2     start:0x8089B068 end:0x8089B070
 
-Engine/Resources//RZTextStyle.cpp:
+Engine/Resources/RZTextStyle.cpp:
 	.text       start:0x80235540 end:0x80235DA0
 	.ctors      start:0x80585698 end:0x8058569C
+	.data       start:0x805D9678 end:0x805D96B8
+	.sdata      start:0x80896820 end:0x80896828
+	.sdata2     start:0x8089B070 end:0x8089B080
 
 Engine/Script/SCScriptMgr.cpp:
 	.text       start:0x80235DA0 end:0x80237510
+	.rodata     start:0x8058E820 end:0x8058E950
+	.data       start:0x805D96B8 end:0x805D96E0
+	.sdata      start:0x80896828 end:0x80896830
+	.sdata2     start:0x8089B080 end:0x8089B088
 
 Engine/Physic/PSColConvexHull.cpp:
 	.text       start:0x80237510 end:0x80239610
 	.ctors      start:0x8058569C end:0x805856A0
+	.data       start:0x805D96E0 end:0x805D9720
+	.sdata      start:0x80896830 end:0x80896838
+	.sdata2     start:0x8089B088 end:0x8089B0C0
 
 Engine/Network/NWPlayer.cpp:
 	.text       start:0x80239610 end:0x80239900
+	.data       start:0x805D9720 end:0x805D9738
 
-Engine/Resources//RZCutScene.cpp:
+Engine/Resources/RZCutScene.cpp:
 	.text       start:0x80239900 end:0x8023BD90
 	.ctors      start:0x805856A0 end:0x805856A4
+	.rodata     start:0x8058E950 end:0x8058E9D0
+	.data       start:0x805D9738 end:0x805D9788
+	.sdata      start:0x80896838 end:0x80896840
+	.sdata2     start:0x8089B0C0 end:0x8089B0C8
 
 Engine/Streaming/STCachedFile.cpp:
 	.text       start:0x8023BD90 end:0x8023C170
 	.ctors      start:0x805856A4 end:0x805856A8
+	.rodata     start:0x8058E9D0 end:0x8058EA50
+	.sdata      start:0x80896840 end:0x80896848
 
 Engine/Streaming/STFile_wii.cpp:
 	.text       start:0x8023C170 end:0x8023C6F0
+	.data       start:0x805D9788 end:0x805D97C0
+	.sdata2     start:0x8089B0C8 end:0x8089B0D0
 
-Engine/Network/NWJSONSerializer.cpp:
+Engine/Network/ComScore/NWJSONSerializer.cpp:
 	.text       start:0x8023C6F0 end:0x8023E1C0
+	.rodata     start:0x8058EA50 end:0x8058EBB8
 
-Engine/Resources//RZTexture.cpp:
+Engine/Resources/RZTexture.cpp:
 	.text       start:0x8023E1C0 end:0x8023EA20
 	.ctors      start:0x805856A8 end:0x805856AC
+	.data       start:0x805D97C0 end:0x805D9860
+	.sdata      start:0x80896848 end:0x80896850
 
 Engine/Streaming/STFile.cpp:
 	.text       start:0x8023EA20 end:0x802403A0
 	.ctors      start:0x805856AC end:0x805856B0
+	.rodata     start:0x8058EBB8 end:0x8058EBD8
+	.data       start:0x805D9860 end:0x805D98E0
+	.sdata      start:0x80896850 end:0x80896858
 
 Engine/Physic/PSCollisionMap.cpp:
 	.text       start:0x802403A0 end:0x80245B80
 	.ctors      start:0x805856B0 end:0x805856B4
+	.rodata     start:0x8058EBD8 end:0x8058EC18
+	.sdata      start:0x80896858 end:0x80896860
+	.sdata2     start:0x8089B0D0 end:0x8089B0F8
 
 Engine/Streaming/STStreamMgr_wii.cpp:
 	.text       start:0x80245B80 end:0x80245CC0
+	.rodata     start:0x8058EC18 end:0x8058EC60
 
 Engine/Network/NWSession.cpp:
 	.text       start:0x80245CC0 end:0x8024D4B0
+	.rodata     start:0x8058EC60 end:0x8058EDE0
+	.data       start:0x805D98E0 end:0x805D99C0
+	.sdata      start:0x80896860 end:0x80896868
+	.sdata2     start:0x8089B0F8 end:0x8089B108
 
-Engine/Resources//RZDiscardableDataLoading.cpp:
+Engine/Resources/RZDiscardableDataLoading.cpp:
 	.text       start:0x8024D4B0 end:0x80250730
 	.ctors      start:0x805856B4 end:0x805856B8
+	.rodata     start:0x8058EDE0 end:0x8058EDF0
+	.data       start:0x805D99C0 end:0x805D99E0
+	.sdata      start:0x80896868 end:0x80896870
+	.sdata2     start:0x8089B108 end:0x8089B110
 
 Engine/Physic/PSCollisionSolver.cpp:
 	.text       start:0x80250730 end:0x80250B60
 
 Engine/Streaming/STIOStream.cpp:
 	.text       start:0x80250B60 end:0x80253BE0
+	.rodata     start:0x8058EDF0 end:0x8058EE30
+	.data       start:0x805D99E0 end:0x805D9A08
 
 Engine/Physic/PSColPlane.cpp:
 	.text       start:0x80253BE0 end:0x802542F0
 	.ctors      start:0x805856B8 end:0x805856BC
+	.data       start:0x805D9A08 end:0x805D9A40
+	.sdata      start:0x80896870 end:0x80896878
+	.sdata2     start:0x8089B110 end:0x8089B118
 
 Engine/Network/NWStorageFile.cpp:
 	.text       start:0x802542F0 end:0x802548B0
+	.rodata     start:0x8058EE30 end:0x8058EE60
+	.data       start:0x805D9A40 end:0x805D9A60
 
-Engine/Network/NWReplica.cpp:
+Engine/Network/Replica/NWReplica.cpp:
 	.text       start:0x802548B0 end:0x80254C70
 
-Engine/Resources//RZFont.cpp:
+Engine/Resources/RZFont.cpp:
 	.text       start:0x80254C70 end:0x80255FA0
 	.ctors      start:0x805856BC end:0x805856C0
+	.data       start:0x805D9A60 end:0x805D9AA0
+	.sdata      start:0x80896878 end:0x80896880
+	.sdata2     start:0x8089B118 end:0x8089B120
 
 Engine/Physic/PSColPrimCache.cpp:
 	.text       start:0x80255FA0 end:0x80257560
+	.sdata2     start:0x8089B120 end:0x8089B130
 
-Engine/Resources//RZGeometry.cpp:
+Engine/Resources/RZGeometry.cpp:
 	.text       start:0x80257560 end:0x80258FC0
 	.ctors      start:0x805856C0 end:0x805856C4
+	.data       start:0x805D9AA0 end:0x805D9B48
+	.sdata      start:0x80896880 end:0x80896888
+	.sdata2     start:0x8089B130 end:0x8089B138
 
-Engine/Network/NWReplicaClass.cpp:
+Engine/Network/Replica/NWReplicaClass.cpp:
 	.text       start:0x80258FC0 end:0x80259350
 	.ctors      start:0x805856C4 end:0x805856C8
 
 Engine/Physic/PSColSphere.cpp:
 	.text       start:0x80259350 end:0x8025B680
 	.ctors      start:0x805856C8 end:0x805856CC
+	.rodata     start:0x8058EE60 end:0x8058EEC8
+	.data       start:0x805D9B48 end:0x805D9B88
+	.sdata      start:0x80896888 end:0x80896890
+	.sdata2     start:0x8089B138 end:0x8089B168
 
-Engine/Resources//RZHAnim.cpp:
+Engine/Resources/RZHAnim.cpp:
 	.text       start:0x8025B680 end:0x8025CCF0
 	.ctors      start:0x805856CC end:0x805856D0
+	.data       start:0x805D9B88 end:0x805D9BE8
+	.sdata      start:0x80896890 end:0x808968A0
+	.sdata2     start:0x8089B168 end:0x8089B170
 
 Engine/wii/GEEngineMgr_wii.cpp:
 	.text       start:0x8025CCF0 end:0x8025EEB0
@@ -1904,10 +2181,15 @@ Engine/wii/GEEngineMgr_wii.cpp:
 Engine/Physic/PSColSweptSphere.cpp:
 	.text       start:0x8025EEB0 end:0x80261B60
 	.ctors      start:0x805856D4 end:0x805856D8
+	.data       start:0x805D9BF8 end:0x805D9C38
+	.sdata      start:0x808968A0 end:0x808968A8
+	.sdata2     start:0x8089B178 end:0x8089B1B0
 
-Engine/Resources//RZHeightMap.cpp:
+Engine/Resources/RZHeightMap.cpp:
 	.text       start:0x80261B60 end:0x802622F0
 	.ctors      start:0x805856D8 end:0x805856DC
+	.data       start:0x805D9C38 end:0x805D9C88
+	.sdata      start:0x808968A8 end:0x808968B0
 
 Engine/wii/GEErrorHandler_wii.cpp:
 	.text       start:0x802622F0 end:0x80263C60
@@ -1917,12 +2199,15 @@ Engine/wii/GEErrorHandler_wii.cpp:
 	.sbss       start:0x80898828 end:0x80898838
 	.sdata2     start:0x8089B1B0 end:0x8089B1D0
 
-Engine/Network/NWReplicaCollection.cpp:
+Engine/Network/Replica/NWReplicaCollection.cpp:
 	.text       start:0x80263C60 end:0x802650E0
 
-Engine/Resources//RZHierarchy.cpp:
+Engine/Resources/RZHierarchy.cpp:
 	.text       start:0x802650E0 end:0x80266FF0
 	.ctors      start:0x805856DC end:0x805856E0
+	.data       start:0x805D9D20 end:0x805D9D90
+	.sdata      start:0x808968B8 end:0x808968C8
+	.sdata2     start:0x8089B1D0 end:0x8089B1D8
 
 Engine/wii/GEHomeMenu_wii.cpp:
 	.text       start:0x80266FF0 end:0x802680C0
@@ -1931,9 +2216,11 @@ Engine/wii/GEHomeMenu_wii.cpp:
 	.sbss       start:0x80898838 end:0x80898870
 	.sdata2     start:0x8089B1D8 end:0x8089B220
 
-Engine/Resources//RZLogicCode.cpp:
+Engine/Resources/RZLogicCode.cpp:
 	.text       start:0x802680C0 end:0x80268C50
 	.ctors      start:0x805856E0 end:0x805856E4
+	.data       start:0x805D9DB8 end:0x805D9DF8
+	.sdata      start:0x808968C8 end:0x808968D0
 
 Engine/Physic/PSEnvColPrim.cpp:
 	.text       start:0x80268C50 end:0x80268CF0
@@ -1942,15 +2229,20 @@ Engine/GELCMemcpy.cpp:
 	.text       start:0x80268CF0 end:0x80269070
 	.bss        start:0x806D48B0 end:0x806D48E8
 
-Engine/Network/NWReplicaSerializer.cpp:
+Engine/Network/Replica/NWReplicaSerializer.cpp:
 	.text       start:0x80269070 end:0x802695F0
+	.rodata     start:0x80590AE8 end:0x80590B88
 
-Engine/Resources//RZMotionTrail.cpp:
+Engine/Resources/RZMotionTrail.cpp:
 	.text       start:0x802695F0 end:0x80269F30
 	.ctors      start:0x805856E4 end:0x805856E8
+	.data       start:0x805D9DF8 end:0x805D9E38
+	.sdata      start:0x808968D0 end:0x808968D8
+	.sdata2     start:0x8089B220 end:0x8089B230
 
 Engine/Physic/PSEnvColTests.cpp:
 	.text       start:0x80269F30 end:0x80272FE0
+	.sdata2     start:0x8089B230 end:0x8089B2A0
 
 Engine/wii/GELockedCache_wii.cpp:
 	.text       start:0x80272FE0 end:0x802732E0
@@ -1965,10 +2257,14 @@ Engine/Network/NWNetworkMgr_wii.cpp:
 
 Engine/Physic/PSGJK.cpp:
 	.text       start:0x802735C0 end:0x80276EA0
+	.rodata     start:0x80590B88 end:0x80590BB8
+	.sdata2     start:0x8089B2A0 end:0x8089B2D8
 
-Engine/Resources//RZParamBlock.cpp:
+Engine/Resources/RZParamBlock.cpp:
 	.text       start:0x80276EA0 end:0x802774C0
 	.ctors      start:0x805856E8 end:0x805856EC
+	.data       start:0x805D9E38 end:0x805D9E78
+	.sdata      start:0x808968D8 end:0x808968E0
 
 Engine/wii/GENANDFileMgr_wii.cpp:
 	.text       start:0x802774C0 end:0x80277C30
@@ -1981,77 +2277,115 @@ Engine/Network/NWPlatformInit_wii.cpp:
 Engine/Physic/PSObjColPrim.cpp:
 	.text       start:0x80277F80 end:0x80278C50
 	.ctors      start:0x805856EC end:0x805856F0
+	.data       start:0x805D9E78 end:0x805D9E88
+	.sdata      start:0x808968E0 end:0x808968F0
+	.sdata2     start:0x8089B2D8 end:0x8089B2E0
 
-Engine/Resources//RZParamGraph.cpp:
+Engine/Resources/RZParamGraph.cpp:
 	.text       start:0x80278C50 end:0x80279890
 	.ctors      start:0x805856F0 end:0x805856F4
+	.data       start:0x805D9E88 end:0x805D9EC8
+	.sdata      start:0x808968F0 end:0x808968F8
 
 Engine/wii/XFont/xfont.c:
 	.text       start:0x80279890 end:0x80279C20
 	.data       start:0x805D9EC8 end:0x805D9F28
 	.sbss       start:0x80898888 end:0x80898898
 
-Engine/wii/XFont/xfontdata.c:
-	.data       start:0x805D9FA0 end:0x805DABA0
-
 Engine/Physic/PSShape.cpp:
 	.text       start:0x80279C20 end:0x8027B2A0
+	.data       start:0x805D9F28 end:0x805D9FA0
+	.sdata2     start:0x8089B2E0 end:0x8089B308
+
+Engine/wii/XFont/xfontdata.c:
+	.data       start:0x805D9FA0 end:0x805DABA0
 
 Engine/Physic/PSSparseSDF.cpp:
 	.text       start:0x8027B2A0 end:0x8027B4A0
 	.ctors      start:0x805856F4 end:0x805856F8
+	.sdata      start:0x808968F8 end:0x80896900
 
 Engine/Physic/PSVoronoiSimplexSolver.cpp:
 	.text       start:0x8027B4A0 end:0x8027CAC0
+	.sdata2     start:0x8089B308 end:0x8089B320
 
 Engine/Physic/PSConstraint.cpp:
 	.text       start:0x8027CAC0 end:0x8027CC90
+	.data       start:0x805DABA0 end:0x805DABB8
+	.sdata2     start:0x8089B320 end:0x8089B328
 
 Engine/Physic/PSConstraintCone.cpp:
 	.text       start:0x8027CC90 end:0x8027DC70
+	.data       start:0x805DABB8 end:0x805DABD0
+	.sdata2     start:0x8089B328 end:0x8089B360
 
 Engine/Physic/PSConstraintHinge.cpp:
 	.text       start:0x8027DC70 end:0x8027E750
+	.data       start:0x805DABD0 end:0x805DABE8
+	.sdata2     start:0x8089B360 end:0x8089B388
 
 Engine/Physic/PSConstraintPointToPoint.cpp:
 	.text       start:0x8027E750 end:0x8027EBA0
+	.data       start:0x805DABE8 end:0x805DAC00
+	.sdata2     start:0x8089B388 end:0x8089B390
 
 Engine/Physic/PSAirGrip.cpp:
 	.text       start:0x8027EBA0 end:0x8027EC40
+	.data       start:0x805DAC00 end:0x805DAC30
 
 Engine/Physic/PSBSplineMove.cpp:
 	.text       start:0x8027EC40 end:0x8027EEA0
+	.data       start:0x805DAC30 end:0x805DAC60
+	.sdata2     start:0x8089B390 end:0x8089B398
 
 Engine/Physic/PSCamera.cpp:
 	.text       start:0x8027EEA0 end:0x8027EFD0
+	.data       start:0x805DAC60 end:0x805DAC90
 
 Engine/Physic/PSCollisionDamper.cpp:
 	.text       start:0x8027EFD0 end:0x8027F550
+	.data       start:0x805DAC90 end:0x805DACC0
+	.sdata2     start:0x8089B398 end:0x8089B3A8
 
 Engine/Physic/PSFollowPosition.cpp:
 	.text       start:0x8027F550 end:0x8027F990
+	.data       start:0x805DACC0 end:0x805DACF0
+	.sdata2     start:0x8089B3A8 end:0x8089B3C0
 
 Engine/Physic/PSGroundGrip.cpp:
 	.text       start:0x8027F990 end:0x8027FD70
+	.data       start:0x805DACF0 end:0x805DAD20
+	.sdata2     start:0x8089B3C0 end:0x8089B3D8
 
 Engine/Physic/PSModule.cpp:
 	.text       start:0x8027FD70 end:0x8027FF30
 	.ctors      start:0x805856F8 end:0x805856FC
+	.data       start:0x805DAD20 end:0x805DAD50
 
 Engine/Physic/PSMoveByAnimation.cpp:
 	.text       start:0x8027FF30 end:0x80280850
+	.data       start:0x805DAD50 end:0x805DAD98
+	.sdata2     start:0x8089B3D8 end:0x8089B3F0
 
 Engine/Physic/PSRagdollToBasePosition.cpp:
 	.text       start:0x80280850 end:0x80280930
+	.data       start:0x805DAD98 end:0x805DADC8
 
 Engine/Physic/PSRedirector.cpp:
 	.text       start:0x80280930 end:0x80280DA0
+	.data       start:0x805DADC8 end:0x805DADF8
+	.sdata2     start:0x8089B3F0 end:0x8089B3F8
 
 Engine/Physic/PSVehicleSuspension.cpp:
 	.text       start:0x80280DA0 end:0x80281FD0
+	.data       start:0x805DADF8 end:0x805DAE28
+	.sdata      start:0x80896900 end:0x80896908
+	.sdata2     start:0x8089B3F8 end:0x8089B430
 
 Engine/Physic/PSWave.cpp:
 	.text       start:0x80281FD0 end:0x802822C4
+	.data       start:0x805DAE28 end:0x805DAE58
+	.sdata2     start:0x8089B430 end:0x8089B440
 
 MetroTRK/targsupp.s:
 	.text       start:0x802822C4 end:0x802822E4
@@ -4464,18 +4798,6 @@ BaseUtils/BUCrc.cpp:
 	.text       start:0x804E2860 end:0x804E2D90
 	.bss        start:0x8077A868 end:0x8077B468
 
-LibTom/Crypt/src/misc/crypt/crypt_cipher_descriptor.c:
-	.bss        start:0x8077B4B0 end:0x8077BF30
-
-LibTom/Crypt/src/misc/crypt/crypt_hash_descriptor.c:
-	.bss        start:0x8077BF30 end:0x8077CC30
-
-LibTom/Crypt/src/misc/crypt/crypt_ltc_mp_descriptor.c:
-	.bss        start:0x8077CC30 end:0x8077CCE8
-
-LibTom/Crypt/src/misc/crypt/crypt_prng_descriptor.c:
-	.bss        start:0x8077CCE8 end:0x8077D1E8
-
 BaseUtils/BUL/BULPacket.cpp:
 	.text       start:0x804E2D90 end:0x804E3A94
 	.data       start:0x8060EAA8 end:0x8060EAE8
@@ -5635,6 +5957,23 @@ BitDemon/Socket/bdDTLSAssociation.cpp:
 	extabindex  start:0x80019CA0 end:0x80019DFC
 	.text       start:0x8054BB88 end:0x8054E0E8
 	.ctors      start:0x8058577C end:0x80585780
+	.rodata     start:0x805AB8C8 end:0x805AC1D0
+	.data       start:0x80610110 end:0x80610128
+	.bss        start:0x8077B488 end:0x8077B498
+	.sdata      start:0x808982C8 end:0x808982E0
+	.sdata2     start:0x8089D3B0 end:0x8089D3B8
+
+LibTom/Crypt/src/misc/crypt/crypt_cipher_descriptor.c:
+	.bss        start:0x8077B4B0 end:0x8077BF30
+
+LibTom/Crypt/src/misc/crypt/crypt_hash_descriptor.c:
+	.bss        start:0x8077BF30 end:0x8077CC30
+
+LibTom/Crypt/src/misc/crypt/crypt_ltc_mp_descriptor.c:
+	.bss        start:0x8077CC30 end:0x8077CCE8
+
+LibTom/Crypt/src/misc/crypt/crypt_prng_descriptor.c:
+	.bss        start:0x8077CCE8 end:0x8077D1E8
 
 BitDemon/Socket/bdDTLSCookieAck.cpp:
 	extab       start:0x80011958 end:0x800119B8
